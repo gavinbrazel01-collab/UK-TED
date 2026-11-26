@@ -1,74 +1,45 @@
 {
   "buyer": {
-    "id": "GB-FTS-2023",
-    "name": "University Of Edinburgh"
+    "id": "GB-PPON-PWXH-3837-PDTD",
+    "name": "Bristol City Council"
   },
-  "date": "2026-11-26T11:20:14Z",
-  "description": "The buyer is using PCS-Tender to conduct this ITT exercise. The Project code is 66318. For more information see: http://www.publiccontractsscotland.gov.uk/info/InfoCentre.aspx?ID=2343\nCommunity benefits are included in this requirement. For more information see: https://www.gov.scot/policies/public-sector-procurement/community-benefits-in-procurement/\nA summary of the expected community benefits has been provided as follows:\nThe University is seeking a partnership with a supplier who is committed to delivering community benefits for this contract in the Edinburgh city region.\n(SC Ref:849517)",
-  "id": "112039-2026",
+  "buyerID": [],
+  "date": "2026-11-26T13:12:09Z",
+  "id": "112126-2026",
   "initiationType": "tender",
   "language": "en",
-  "links": [
-    {
-      "href": "https://api.publiccontractsscotland.gov.uk/v1/Notice?id=ocds-r6ebe6-0000849517",
-      "rel": "canonical"
-    }
-  ],
-  "ocid": "ocds-h6vhtk-07c479",
+  "ocid": "ocds-h6vhtk-06a0ae",
   "parties": [
     {
       "address": {
+        "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Edinburgh",
-        "postalCode": "EH1 1HT",
-        "region": "UKM75",
-        "streetAddress": "Charles Stewart House, 9-16 Chambers Street"
+        "locality": "Bristol",
+        "postalCode": "BS1 5TR",
+        "region": "UKK11",
+        "streetAddress": "City Hall, College Green"
       },
       "contactPoint": {
-        "email": "rsharp4@ed.ac.uk",
-        "name": "Ross Sharp",
-        "url": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/"
+        "email": "penny.sharp@bristol.gov.uk"
       },
       "details": {
-        "buyerProfile": "https://www.publiccontractsscotland.gov.uk/search/Search_AuthProfile.aspx?ID=AA00107",
         "classifications": [
           {
-            "description": "Body governed by public law",
-            "id": "BODY_PUBLIC",
-            "scheme": "TED_CA_TYPE"
-          },
-          {
-            "description": "Education",
-            "id": "09",
-            "scheme": "COFOG"
+            "description": "Public authority - sub-central government",
+            "id": "publicAuthoritySubCentralGovernment",
+            "scheme": "UK_CA_TYPE"
           }
         ],
-        "url": "http://www.ed.ac.uk"
+        "url": "http://www.bristol.gov.uk"
       },
-      "id": "GB-FTS-2023",
+      "id": "GB-PPON-PWXH-3837-PDTD",
       "identifier": {
-        "legalName": "University Of Edinburgh"
+        "id": "PWXH-3837-PDTD",
+        "scheme": "GB-PPON"
       },
-      "name": "University Of Edinburgh",
+      "name": "Bristol City Council",
       "roles": [
-        "buyer",
-        "centralPurchasingBody"
-      ]
-    },
-    {
-      "address": {
-        "countryName": "United Kingdom",
-        "locality": "Edinburgh",
-        "postalCode": "EH11LB",
-        "streetAddress": "27 Chambers Street"
-      },
-      "id": "GB-FTS-139305",
-      "identifier": {
-        "legalName": "Edinburgh Sherrif Court"
-      },
-      "name": "Edinburgh Sherrif Court",
-      "roles": [
-        "reviewBody"
+        "buyer"
       ]
     }
   ],
@@ -76,45 +47,46 @@
     "tender"
   ],
   "tender": {
+    "aboveThreshold": true,
     "awardPeriod": {
-      "startDate": "2027-01-06T12:00:00Z"
+      "endDate": "2027-02-26T23:59:59Z"
     },
-    "bidOpening": {
-      "date": "2027-01-06T12:00:00Z"
-    },
-    "classification": {
-      "description": "Public relations consultancy services",
-      "id": "79416200",
-      "scheme": "CPV"
-    },
-    "coveredBy": [
-      "GPA"
-    ],
-    "description": "For Public Affairs Services, covering both ongoing retainer activity and the delivery of events.",
+    "description": "The purpose of this contract is to provide the supply and maintenance of the Urban Traffic Management & Control (UTMC) systems (software) that controls our intelligent transport (ITS) equipment in Bristol.\nUTC/SCOOT and UTMC systems are essential for the control, monitoring, and optimisation of Bristol's traffic signals and information signs. SCOOT coordinates signal operations across the network to improve traffic flow and maximise highway capacity, while the UTMC Common Database integrates data from UTC and other external systems to collect, manage, and disseminate traffic and transport information. Together, these systems enable Traffic Engineers to develop and implement integrated traffic and transport control strategies that align with national and local transport policies. Without them, the highway network would quickly become over capacity, resulting in severe congestion, increased pollution, and significant disruption. As such, these systems are critical to both the efficient operation of the highway network and the wider economic wellbeing of Bristol.",
     "documents": [
       {
-        "documentType": "economicSelectionCriteria",
-        "id": "economic"
+        "description": "Not published",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
       },
       {
-        "documentType": "technicalSelectionCriteria",
-        "id": "technical"
+        "datePublished": "2026-11-26T13:12:09Z",
+        "description": "Tender notice on Find a Tender",
+        "documentType": "tenderNotice",
+        "format": "text/html",
+        "id": "112126-2026",
+        "noticeType": "UK4",
+        "url": "https://www.find-tender.service.gov.uk/Notice/112126-2026"
       }
     ],
-    "hasRecurrence": false,
-    "id": "EC1096",
+    "enquiryPeriod": {
+      "endDate": "2026-12-23T12:00:00Z"
+    },
+    "hasRecurrence": true,
+    "id": "DN834871",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Public relations consultancy services",
-            "id": "79416200",
+            "description": "Traffic control services",
+            "id": "63712700",
             "scheme": "CPV"
           }
         ],
         "deliveryAddresses": [
           {
-            "region": "UKM75"
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKK1"
           }
         ],
         "id": "1",
@@ -122,70 +94,97 @@
       }
     ],
     "legalBasis": {
-      "id": "32014L0024",
-      "scheme": "CELEX"
+      "id": "2023/54",
+      "scheme": "UKPGA",
+      "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
     "lots": [
       {
         "awardCriteria": {
           "criteria": [
             {
-              "description": "70",
+              "description": "Please refer to ITT Appendix 1 for further details",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 60,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "Please refer to ITT Appendix 1 for further details",
               "name": "Quality",
+              "numbers": [
+                {
+                  "number": 38,
+                  "weight": "percentageExact"
+                }
+              ],
               "type": "quality"
             },
             {
-              "description": "30",
-              "type": "price"
+              "description": "Please refer to ITT Appendix 1 for further details",
+              "name": "Social Value",
+              "numbers": [
+                {
+                  "number": 2,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
             }
           ]
         },
         "contractPeriod": {
-          "durationInDays": 720
+          "endDate": "2032-07-31T23:59:59+01:00",
+          "maxExtentDate": "2036-07-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
         },
-        "description": "The Data Lab (TDL) is Scotland’s innovation centre for data and AI, hosted by the University of Edinburgh and part of the National Innovation Centre Programme funded by the Scottish Funding Council. The Data Lab would like to invite proposals for Public Affairs Services to create high levels of political engagement between TDL and the Scottish and Westminster Governments.\nThe Contract requires a Public Affairs agency to provide high levels of political engagement to enable TDL to:\n1. Lobby and influence policies and decisions of the government related to key areas of data and AI innovation and skills\n2. Facilitate our input, contributions and responses to new policies and national strategies developed by the UK and Scottish Governments in data and AI\n3. Support us in accessing funding opportunities, bids, and grants.\n4. Help us position TDL as a policy and thought leader in data and AI in Scotland and the UK.\n5. Understand and meet the requirements of the Lobbying (Scotland) Act 2016.",
-        "hasOptions": false,
+        "description": null,
+        "hasOptions": true,
         "hasRenewal": true,
         "id": "1",
+        "options": {
+          "description": "The Supplier will make available to the Council during the Term, as this becomes available, an Adaptive AI Multi Modal Traffic Control system."
+        },
         "renewal": {
-          "description": "Initial contract term is 24 Months with 1 x 24-month extension available."
+          "description": "Option to extend the initial period by up to a further 4 years - 2 x 2 year extensions.\nContract includes an annual CPI lift commencing on 1st April 2029."
         },
         "status": "active",
-        "submissionTerms": {
-          "variantPolicy": "notAllowed"
+        "value": {
+          "amount": 900000,
+          "amountGross": 1080000,
+          "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
-    "participationFees": [
-      {
-        "id": "1",
-        "type": [
-          "document"
-        ]
-      }
-    ],
     "procurementMethod": "open",
     "procurementMethodDetails": "Open procedure",
+    "recurrence": {
+      "dates": [
+        {
+          "startDate": "2031-10-06T23:59:59+01:00"
+        }
+      ]
+    },
     "status": "active",
-    "submissionMethod": [
-      "electronicSubmission"
-    ],
-    "submissionMethodDetails": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/",
+    "submissionMethodDetails": "Tenders must be submitted via ProContract BCC's e-tendering system (https://procontract.due-north.com).\nPlease follow below link to register your interest in this project and access associated tender documentation: - \nhttps://procontract.due-north.com/Advert?advertId=8cf2b5e5-8fe9-f111-8142-6045bdf14b1f",
     "submissionTerms": {
-      "bidValidityPeriod": {
-        "durationInDays": 120
-      },
+      "electronicSubmissionPolicy": "allowed",
       "languages": [
         "en"
       ]
     },
     "tenderPeriod": {
-      "endDate": "2027-01-06T12:00:00Z"
+      "endDate": "2027-01-12T12:00:00Z"
     },
-    "title": "PUBLIC AFFAIRS SERVICES – DATA LAB",
+    "title": "Supply and Maintenance of Urban Traffic Management and Control Systems",
     "value": {
-      "amount": 280000,
+      "amount": 900000,
+      "amountGross": 1080000,
       "currency": "GBP"
     }
   }

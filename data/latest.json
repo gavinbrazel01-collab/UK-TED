@@ -1,8 +1,357 @@
 {
   "lookback_days": 5,
-  "new_notices": [],
-  "releases_scanned": 15,
+  "new_notices": [
+    {
+      "buyer": "Cardiff and Vale College",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000"
+      ],
+      "deadline": "2027-01-11T12:00:00+00:00",
+      "description": "The purchase of Automation, Renewable Energy and Green technology Training Systems for Cardiff and Vale new campuses",
+      "id": "112102-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07c4a1",
+      "publication_date": "2026-11-26T12:38:02Z",
+      "status": "active",
+      "title": "Automation, Renewable Energy and Green technology Training Systems",
+      "url": "https://www.find-tender.service.gov.uk/Notice/112102-2026",
+      "value": "1024000.0 GBP"
+    },
+    {
+      "buyer": "Cardiff and Vale College",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000"
+      ],
+      "deadline": "2027-01-11T12:00:00+00:00",
+      "description": "The purchase of Robotic items under 3 lots for Cardiff and Vale New campus",
+      "id": "112008-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07c468",
+      "publication_date": "2026-11-26T10:51:56Z",
+      "status": "active",
+      "title": "Robotics Equipment",
+      "url": "https://www.find-tender.service.gov.uk/Notice/112008-2026",
+      "value": "960000.0 GBP"
+    },
+    {
+      "buyer": "SUPPLY CHAIN COORDINATION LIMITED",
+      "country": "United Kingdom",
+      "cpv": [
+        "48180000"
+      ],
+      "deadline": "2027-01-07T15:00:00+00:00",
+      "description": "The contracting authority intends to establish a framework for Technology Enabled Community Care, aimed at facilitating the provision of products and services that enhance independence, safety, accessibility, and communication for individuals with diverse needs, structured across the following lots:\nLot 1 - Environmental Controls, Interface Devices and Augmentative & Alternative Communication (ACC",
+      "id": "111769-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-05ae7d",
+      "publication_date": "2026-11-25T15:27:51Z",
+      "status": "active",
+      "title": "Technology Enabled Community Care (TECC)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111769-2026",
+      "value": "38000000 GBP"
+    },
+    {
+      "buyer": "Sport Wales",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000"
+      ],
+      "deadline": "2026-12-16T12:00:00+00:00",
+      "description": "Mae Chwaraeon Cymru wedi datblygu diffiniad cyffredin o wasanaeth, tacsonomeg ar draws y sefydliad, tirlun gwasanaethau gweledol a fframwaith cardiau gwasanaeth. Mae'r gwaith yn darparu sylfaen ar gyfer cynllunio strategol, blaenoriaethu, gwella gwasanaethau a gwneud penderfyniadau’n seiliedig ar dystiolaeth. Cynhelir y tirlun gweledol presennol yn Miro. Mae'n ddefnyddiol ar gyfer gweithdai a goly",
+      "id": "111603-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tenderUpdate",
+      "ocid": "ocds-h6vhtk-07be14",
+      "publication_date": "2026-11-25T12:17:33Z",
+      "status": "active",
+      "title": "Dangosfwrdd Map Gwasanaethau Chwaraeon / Sport Wales Service Map Dashboard",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111603-2026",
+      "value": "40000.0 GBP"
+    },
+    {
+      "buyer": "COTTSWAY HOUSING ASSOCIATION LIMITED",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000"
+      ],
+      "deadline": "2026-12-21T12:00:00Z",
+      "description": "Our Microsoft Enterprise Agreement ends in April 2027. We are looking for a Microsoft licensing partner to quote for its renewal for the next three years.\nThe main purpose of this exercise is value for money. We want to be confident that we pay a fair and competitive price for our Microsoft licences.\nWe are not tied to an Enterprise Agreement. If another way of buying Microsoft licences would cost",
+      "id": "111589-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07c370",
+      "publication_date": "2026-11-25T12:06:17Z",
+      "status": "active",
+      "title": "Renewal of our Microsoft Enterprise Agreement and licensing",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111589-2026",
+      "value": "200000 GBP"
+    },
+    {
+      "buyer": "North Hertfordshire District Council",
+      "country": "United Kingdom",
+      "cpv": [
+        "48100000",
+        "72267100"
+      ],
+      "deadline": "2027-01-25T12:00:00+00:00",
+      "description": "This is for a replacement Alarm Receiving Centre (ARC) platform supporting the Herts Careline service.\nNorth Hertfordshire District Council (NHDC) has previously undertaken Preliminary Market Engagement to inform this procurement.\nThe ARC forms a critical component of the Council’s telecare infrastructure, providing 24/7 monitoring and response capability for vulnerable residents and partner organ",
+      "id": "111556-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-065ed5",
+      "publication_date": "2026-11-25T11:43:14Z",
+      "status": "active",
+      "title": "Alarm Receiving Centre Call Handling System_",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111556-2026",
+      "value": "2000000 GBP"
+    },
+    {
+      "buyer": "London Borough of Barking and Dagenham",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000"
+      ],
+      "deadline": "2026-12-18T12:00:00+00:00",
+      "description": "The London Borough of Barking and Dagenham (“the Council”) invite providers of a secure online system to manage criminal record checks for Council Employees, School Employees, volunteers and other workers. The system must connect to the Disclosure and Barring Service through its e-Bulk service. \nFurther information and tender documents are available on our e-tendering portal https://lbbd.bravosolu",
+      "id": "111361-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07c2e9",
+      "publication_date": "2026-11-24T18:26:45Z",
+      "status": "active",
+      "title": "Online Disclosure and Barring Service (DBS)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111361-2026",
+      "value": "120000 GBP"
+    },
+    {
+      "buyer": "West Midlands Employers",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000"
+      ],
+      "deadline": "2026-12-21T12:00:00+00:00",
+      "description": "West Midlands Employers (WME) is procuring a fully managed, secure, accessible and scalable white-label Software as a Service recruitment platform to support the continued operation, development and growth of WMJobs.co.uk. The appointed supplier will be responsible for implementation, hosting, maintenance, integrations, data migration, support and ongoing service improvement, enabling WME’s small ",
+      "id": "111276-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-0778e6",
+      "publication_date": "2026-11-24T15:22:33Z",
+      "status": "active",
+      "title": "Provision of a White Label Jobs Board Solution for WMjobs.co.uk (W198)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111276-2026",
+      "value": null
+    },
+    {
+      "buyer": "Mayor's Office For Policing And Crime",
+      "country": "United Kingdom",
+      "cpv": [
+        "85000000"
+      ],
+      "deadline": "2026-12-21T17:00:00+00:00",
+      "description": "About the VRU\nThe London Violence Reduction Unit (VRU), hosted within the Mayor's Office for Policing and Crime (MOPAC), pioneers a partnership-based public health approach to tackling violence rooted in prevention and early intervention. Since 2019, the VRU has invested in over 550,000 targeted interventions for young people across London.\nProject Background\nThe VRU takes a public health approach",
+      "id": "111254-2026",
+      "matched_keywords": [
+        "systems integration"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "tenderUpdate",
+      "ocid": "ocds-h6vhtk-078cd2",
+      "publication_date": "2026-11-24T14:52:43Z",
+      "status": "active",
+      "title": "London's Violence Reduction Unit - Pan London Tertiary Service",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111254-2026",
+      "value": null
+    },
+    {
+      "buyer": "The Office for Legal Complaints",
+      "country": "United Kingdom",
+      "cpv": [
+        "72212440",
+        "72212460"
+      ],
+      "deadline": "2026-11-30T16:00:00Z",
+      "description": "A fit-for-purpose budgeting, forecasting and financial reporting solution that automates LeO's existing Finance processes, integrates with relevant source systems and can be operated by Finance following implementation.",
+      "id": "110850-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tenderUpdate",
+      "ocid": "ocds-h6vhtk-07956a",
+      "publication_date": "2026-11-23T21:54:46Z",
+      "status": "active",
+      "title": "LEGO299 End-to-End Reporting, Budgeting, Forecasting and Financial Reporting Solution",
+      "url": "https://www.find-tender.service.gov.uk/Notice/110850-2026",
+      "value": "100000 GBP"
+    },
+    {
+      "buyer": "Brighton and Hove City Council",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000"
+      ],
+      "deadline": "2027-01-11T12:00:00Z",
+      "description": "Brighton & Hove City Council is procuring five complementary managed service contracts across three lots to support its on-street and off-street paid parking services. The procurement covers off-street car park equipment and management systems (Lot 1), cashless on-street parking payment services (Lot 2, three contracts), and on-street parking payment machines (Lot 3). The contracts will provide so",
+      "id": "110814-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-05fa28",
+      "publication_date": "2026-11-23T17:26:23Z",
+      "status": "active",
+      "title": "Paid Parking 2027",
+      "url": "https://www.find-tender.service.gov.uk/Notice/110814-2026",
+      "value": "14099000 GBP"
+    },
+    {
+      "buyer": "Milton Keynes City Council",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000",
+        "48100000",
+        "48190000",
+        "72212190"
+      ],
+      "deadline": "2027-01-08T12:00:00+00:00",
+      "description": "Milton Keynes City Council are currently out to tender for the provision of Education Software. \nMilton Keynes City Council requires an integrated, secure, accessible, scalable and cloud-hosted education software solution to support statutory and operational delivery across eight service areas:\n•\tAdmissions\n•\tChildren Missing Education (CME)\n•\tEarly Years Education Outcomes\n•\tEarly Years Payments\n",
+      "id": "110730-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-0694ca",
+      "publication_date": "2026-11-23T15:54:10Z",
+      "status": "active",
+      "title": "Education Software",
+      "url": "https://www.find-tender.service.gov.uk/Notice/110730-2026",
+      "value": "1018000 GBP"
+    },
+    {
+      "buyer": "Trafford Council",
+      "country": "United Kingdom",
+      "cpv": [
+        "80530000"
+      ],
+      "deadline": "2027-01-05T23:59:59Z",
+      "description": "Trafford Council is seeking to appoint apprenticeship training providers across a number of lots to deliver apprenticeship programmes for Trafford Council employees and employees of Trafford schools. The lots cover Digital and Data, Social Care, Management & Leadership Apprenticeships and Social Work and Teaching and Schools apprenticeship provision. The Council anticipates significant apprentices",
+      "id": "110639-2026",
+      "matched_keywords": [
+        "software development"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07c16b",
+      "publication_date": "2026-11-23T14:46:24Z",
+      "status": "active",
+      "title": "Apprenticeship Training Providers",
+      "url": "https://www.find-tender.service.gov.uk/Notice/110639-2026",
+      "value": null
+    },
+    {
+      "buyer": "Belfast City Council",
+      "country": "United Kingdom",
+      "cpv": [
+        "72210000",
+        "72212222",
+        "72262000"
+      ],
+      "deadline": "2026-11-25T12:00:00+00:00",
+      "description": "Belfast Stories is seeking to procure an experienced supplier to design, build and support a digital platform known as the ‘Stories Engine’ that supports:\n•\tStory collection and preservation\n•\tCommunity participation\n•\tArchive integration\n•\tSearch and discovery\n•\tInformation management including consent and participation considerations\n•\tGovernance on data management\n•\tPublic access points and sat",
+      "id": "110441-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tenderUpdate",
+      "ocid": "ocds-h6vhtk-0781f6",
+      "publication_date": "2026-11-23T10:25:00Z",
+      "status": "active",
+      "title": "Belfast Stories – Story Engine",
+      "url": "https://www.find-tender.service.gov.uk/Notice/110441-2026",
+      "value": "550000 GBP"
+    },
+    {
+      "buyer": "Hywel Dda University Health Board",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000"
+      ],
+      "deadline": "2026-12-18T12:00:00+00:00",
+      "description": "Hywel Dda University Health Board (HDUHB) is looking to award a contract to appoint one (1) suitably qualified provider to replace their current corporate risk management system. The system has historically been managed by all Health Boards within NHS Wales individually, with the contract due to expire in November 2027. The proposed procurement presents an opportunity to modernise and future-proof",
+      "id": "110422-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-06bbe9",
+      "publication_date": "2026-11-23T09:56:52Z",
+      "status": "active",
+      "title": "P0402 - Provision of a Risk Management System",
+      "url": "https://www.find-tender.service.gov.uk/Notice/110422-2026",
+      "value": "300000.0 GBP"
+    },
+    {
+      "buyer": "LONDON NORTH EASTERN RAILWAY LIMITED",
+      "country": "United Kingdom",
+      "cpv": [
+        "72212222",
+        "72230000"
+      ],
+      "deadline": null,
+      "description": "LNER is seeking to procure a replacement contract for the ongoing support, maintenance and development of its customer-facing Website and Mobile App platforms. The current contract commenced in August 2023 and expires in March 2027 following a one-year extension. The Website and App are critical retail channels that support revenue generation, customer self-service and delivery of LNER's digital s",
+      "id": "110406-2026",
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07c0ec",
+      "publication_date": "2026-11-23T09:32:40Z",
+      "status": "active",
+      "title": "Web and App Development, Support and Maintenance",
+      "url": "https://www.find-tender.service.gov.uk/Notice/110406-2026",
+      "value": null
+    }
+  ],
+  "releases_scanned": 294,
   "run_date": "2026-11-26",
   "source": "UK Find a Tender Service",
-  "total_matches_this_run": 0
+  "total_matches_this_run": 16
 }
