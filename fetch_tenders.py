@@ -210,22 +210,45 @@ def match(release: dict):
     return via, hit_cpvs, hit_kws
 
 
+def get_deadline(release: dict):
+    """Return (deadline, deadline_type) or (None, None).
+
+    Open procedures put the bid deadline in tender.tenderPeriod.endDate.
+    Selective procedures (e.g. "Competitive flexible procedure") have no
+    tenderPeriod; the live deadline is tender.expressionOfInterestDeadline
+    (the date to apply to take part). Some notices only give per-lot periods,
+    so fall back to the earliest lot deadline.
+    """
+    tender = release.get("tender") or {}
+    end = (tender.get("tenderPeriod") or {}).get("endDate")
+    if end:
+        return end, "tender submission"
+    eoi = tender.get("expressionOfInterestDeadline")
+    if eoi:
+        return eoi, "request to participate"
+    lot_ends = [(lot.get("tenderPeriod") or {}).get("endDate") for lot in tender.get("lots") or []]
+    lot_ends = [e for e in lot_ends if e]
+    if lot_ends:
+        return min(lot_ends), "tender submission (earliest lot)"
+    return None, None
+
+
+def _parse_dt(value):
+    try:
+        dt = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+
+
 def is_dead(release: dict) -> bool:
     """True if the tender is cancelled/finished or its deadline has passed."""
     tender = release.get("tender") or {}
     if str(tender.get("status") or "").lower() in DEAD_STATUSES:
         return True
-    end = (tender.get("tenderPeriod") or {}).get("endDate")
-    if end:
-        try:
-            deadline = datetime.fromisoformat(end.replace("Z", "+00:00"))
-            if deadline.tzinfo is None:
-                deadline = deadline.replace(tzinfo=timezone.utc)
-            if deadline < datetime.now(timezone.utc):
-                return True
-        except ValueError:
-            pass  # unparseable date: keep it, let the AI step judge
-    return False
+    end, _ = get_deadline(release)
+    deadline = _parse_dt(end) if end else None  # unparseable: keep, let the AI judge
+    return bool(deadline and deadline < datetime.now(timezone.utc))
 
 
 # ---------------------------------------------------------------------------
@@ -252,6 +275,7 @@ def compact(release: dict, via, cpvs, kws) -> dict:
     name, country = _buyer(release)
     value = tender.get("value") or {}
     notice_id = release.get("id")
+    deadline, deadline_type = get_deadline(release)
     return {
         "id": notice_id,
         "ocid": release.get("ocid"),
@@ -263,7 +287,10 @@ def compact(release: dict, via, cpvs, kws) -> dict:
         "notice_type": ",".join(release.get("tag") or []),
         "status": tender.get("status"),
         "publication_date": release.get("date"),
-        "deadline": (tender.get("tenderPeriod") or {}).get("endDate"),
+        "deadline": deadline,
+        "deadline_type": deadline_type,
+        "enquiry_deadline": (tender.get("enquiryPeriod") or {}).get("endDate"),
+        "procedure": tender.get("procurementMethodDetails") or tender.get("procurementMethod"),
         "value": f"{value.get('amount')} {value.get('currency')}" if value.get("amount") else None,
         "url": NOTICE_URL.format(notice_id) if notice_id else None,
         "matched_via": sorted(via),
