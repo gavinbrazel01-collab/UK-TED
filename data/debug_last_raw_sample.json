@@ -1,84 +1,78 @@
 {
   "buyer": {
-    "id": "GB-PPON-PWXH-3837-PDTD",
-    "name": "Bristol City Council"
+    "id": "GB-PPON-PVRL-5831-GLMM",
+    "name": "Defence Equipment and Support"
   },
   "buyerID": [],
-  "date": "2026-11-26T13:12:09Z",
-  "id": "112126-2026",
+  "date": "2026-11-26T14:59:53Z",
+  "id": "112199-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-06a0ae",
+  "ocid": "ocds-h6vhtk-07c4d8",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
         "locality": "Bristol",
-        "postalCode": "BS1 5TR",
-        "region": "UKK11",
-        "streetAddress": "City Hall, College Green"
+        "postalCode": "BS34 8JH",
+        "region": "UKK12",
+        "streetAddress": "MOD Abbey Wood"
       },
       "contactPoint": {
-        "email": "penny.sharp@bristol.gov.uk"
+        "email": "carrie-anne.morgan159@mod.gov.uk",
+        "name": "Carrie-Anne Morgan"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - sub-central government",
-            "id": "publicAuthoritySubCentralGovernment",
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
         ],
-        "url": "http://www.bristol.gov.uk"
+        "url": "https://www.gov.uk/government/organisations/defence-equipment-and-support"
       },
-      "id": "GB-PPON-PWXH-3837-PDTD",
+      "id": "GB-PPON-PVRL-5831-GLMM",
       "identifier": {
-        "id": "PWXH-3837-PDTD",
+        "id": "PVRL-5831-GLMM",
         "scheme": "GB-PPON"
       },
-      "name": "Bristol City Council",
+      "name": "Defence Equipment and Support",
       "roles": [
         "buyer"
       ]
     }
   ],
+  "planning": {
+    "documents": [
+      {
+        "datePublished": "2026-11-26T14:59:53Z",
+        "description": "Pipeline notice on Find a Tender",
+        "documentType": "plannedProcurementNotice",
+        "format": "text/html",
+        "id": "112199-2026",
+        "noticeType": "UK1",
+        "url": "https://www.find-tender.service.gov.uk/Notice/112199-2026"
+      }
+    ]
+  },
   "tag": [
-    "tender"
+    "planning"
   ],
   "tender": {
     "aboveThreshold": true,
-    "awardPeriod": {
-      "endDate": "2027-02-26T23:59:59Z"
+    "communication": {
+      "futureNoticeDate": "2026-11-26T23:59:59+00:00"
     },
-    "description": "The purpose of this contract is to provide the supply and maintenance of the Urban Traffic Management & Control (UTMC) systems (software) that controls our intelligent transport (ITS) equipment in Bristol.\nUTC/SCOOT and UTMC systems are essential for the control, monitoring, and optimisation of Bristol's traffic signals and information signs. SCOOT coordinates signal operations across the network to improve traffic flow and maximise highway capacity, while the UTMC Common Database integrates data from UTC and other external systems to collect, manage, and disseminate traffic and transport information. Together, these systems enable Traffic Engineers to develop and implement integrated traffic and transport control strategies that align with national and local transport policies. Without them, the highway network would quickly become over capacity, resulting in severe congestion, increased pollution, and significant disruption. As such, these systems are critical to both the efficient operation of the highway network and the wider economic wellbeing of Bristol.",
-    "documents": [
-      {
-        "description": "Not published",
-        "documentType": "conflictOfInterest",
-        "id": "conflictOfInterest"
-      },
-      {
-        "datePublished": "2026-11-26T13:12:09Z",
-        "description": "Tender notice on Find a Tender",
-        "documentType": "tenderNotice",
-        "format": "text/html",
-        "id": "112126-2026",
-        "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/112126-2026"
-      }
-    ],
-    "enquiryPeriod": {
-      "endDate": "2026-12-23T12:00:00Z"
-    },
-    "hasRecurrence": true,
-    "id": "DN834871",
+    "description": "Out of Service Date Extension Programme Demonstration & Manufacture LH",
+    "id": "716015523",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Traffic control services",
-            "id": "63712700",
+            "description": "Military transport helicopters",
+            "id": "35612400",
             "scheme": "CPV"
           }
         ],
@@ -86,7 +80,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKK1"
+            "region": "UK"
           }
         ],
         "id": "1",
@@ -100,91 +94,28 @@
     },
     "lots": [
       {
-        "awardCriteria": {
-          "criteria": [
-            {
-              "description": "Please refer to ITT Appendix 1 for further details",
-              "name": "Price",
-              "numbers": [
-                {
-                  "number": 60,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "price"
-            },
-            {
-              "description": "Please refer to ITT Appendix 1 for further details",
-              "name": "Quality",
-              "numbers": [
-                {
-                  "number": 38,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Please refer to ITT Appendix 1 for further details",
-              "name": "Social Value",
-              "numbers": [
-                {
-                  "number": 2,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            }
-          ]
-        },
         "contractPeriod": {
-          "endDate": "2032-07-31T23:59:59+01:00",
-          "maxExtentDate": "2036-07-31T23:59:59+01:00",
-          "startDate": "2027-04-01T00:00:00+01:00"
+          "endDate": "2035-03-31T23:59:59+01:00",
+          "maxExtentDate": "2040-03-31T23:59:59+01:00",
+          "startDate": "2027-06-01T00:00:00+01:00"
         },
         "description": null,
-        "hasOptions": true,
         "hasRenewal": true,
         "id": "1",
-        "options": {
-          "description": "The Supplier will make available to the Council during the Term, as this becomes available, an Adaptive AI Multi Modal Traffic Control system."
-        },
-        "renewal": {
-          "description": "Option to extend the initial period by up to a further 4 years - 2 x 2 year extensions.\nContract includes an annual CPI lift commencing on 1st April 2029."
-        },
-        "status": "active",
-        "value": {
-          "amount": 900000,
-          "amountGross": 1080000,
-          "currency": "GBP"
-        }
+        "status": "planned"
       }
     ],
-    "mainProcurementCategory": "services",
-    "procurementMethod": "open",
-    "procurementMethodDetails": "Open procedure",
-    "recurrence": {
-      "dates": [
-        {
-          "startDate": "2031-10-06T23:59:59+01:00"
-        }
-      ]
-    },
-    "status": "active",
-    "submissionMethodDetails": "Tenders must be submitted via ProContract BCC's e-tendering system (https://procontract.due-north.com).\nPlease follow below link to register your interest in this project and access associated tender documentation: - \nhttps://procontract.due-north.com/Advert?advertId=8cf2b5e5-8fe9-f111-8142-6045bdf14b1f",
-    "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed",
-      "languages": [
-        "en"
-      ]
-    },
-    "tenderPeriod": {
-      "endDate": "2027-01-12T12:00:00Z"
-    },
-    "title": "Supply and Maintenance of Urban Traffic Management and Control Systems",
+    "mainProcurementCategory": "goods",
+    "procurementMethod": "direct",
+    "procurementMethodDetails": "Direct award",
+    "specialRegime": [
+      "defenceSecurity"
+    ],
+    "status": "planned",
+    "title": "Out of Service Date Extension Programme D&M LH",
     "value": {
-      "amount": 900000,
-      "amountGross": 1080000,
+      "amount": 232920000,
+      "amountGross": 279504000,
       "currency": "GBP"
     }
   }
