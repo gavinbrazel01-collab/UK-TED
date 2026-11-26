@@ -1,5 +1,3 @@
-
- · PY
 #!/usr/bin/env python3
 """
 Daily UK Find a Tender Service (FTS) watcher for OSINT / link-analysis /
