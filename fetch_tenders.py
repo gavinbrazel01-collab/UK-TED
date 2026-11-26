@@ -42,7 +42,10 @@ LOOKBACK_DAYS = 5
 PAGE_LIMIT = 100          # API maximum
 MAX_PAGES = 200           # 200 x 100 = 20,000 releases per run, far above normal volume
 MAX_RETRIES = 5
-TEXT_FIELD_MAX_CHARS = 400
+TEXT_FIELD_MAX_CHARS = 400      # short fields (titles, names)
+DESCRIPTION_MAX_CHARS = 4000    # full tender description, for the AI steps
+LOT_DESCRIPTION_MAX_CHARS = 1500
+MAX_LOTS = 15
 
 # ---------------------------------------------------------------------------
 # Search criteria (same brief as the TED version)
@@ -84,6 +87,17 @@ KEYWORDS = [
     "software solution", "software platform", "web application",
     "mobile application", "app development", "API*", "system integration",
     "systems integration", "digital platform", "digital transformation",
+    # Crypto / blockchain
+    "crypto*", "blockchain", "digital asset*", "virtual asset*", "bitcoin",
+    "wallet tracing", "transaction tracing",
+    # Financial crime
+    "financial crime", "fincrime", "economic crime", "money laundering",
+    "anti-money laundering", "AML", "sanction*", "asset recovery",
+    "asset tracing", "proceeds of crime", "suspicious activity", "illicit finance",
+    "financial intelligence",
+    # Web / OSINT / single view
+    "web intelligence", "social media intelligence", "SOCMINT", "dark web",
+    "single view", "multiple data sources", "intelligence picture",
 ]
 
 KEYWORD_RES = [
@@ -185,6 +199,52 @@ def _cpv_codes(release: dict) -> list:
     return sorted(set(codes))
 
 
+def _cpv_details(release: dict) -> list:
+    """Every CPV code with its plain-English name, e.g. '72000000 IT services'."""
+    tender = release.get("tender") or {}
+    found = {}
+
+    def add(cls):
+        if isinstance(cls, dict) and str(cls.get("scheme", "CPV")).upper() == "CPV" and cls.get("id"):
+            code = str(cls["id"]).split("-")[0]
+            found.setdefault(code, cls.get("description") or "")
+
+    add(tender.get("classification"))
+    for item in tender.get("items") or []:
+        add(item.get("classification"))
+        for c in item.get("additionalClassifications") or []:
+            add(c)
+    for lot in tender.get("lots") or []:
+        add(lot.get("classification"))
+    return [f"{code} {desc}".strip() for code, desc in sorted(found.items())]
+
+
+def _money(v):
+    v = v or {}
+    if v.get("amount") is None:
+        return None
+    try:
+        return f"{v.get('currency') or ''} {float(v['amount']):,.0f}".strip()
+    except (TypeError, ValueError):
+        return f"{v.get('amount')} {v.get('currency') or ''}".strip()
+
+
+def _lots(release: dict) -> list:
+    tender = release.get("tender") or {}
+    out = []
+    for lot in (tender.get("lots") or [])[:MAX_LOTS]:
+        out.append({
+            "id": lot.get("id"),
+            "title": _trim(lot.get("title")),
+            "description": (lot.get("description") or "")[:LOT_DESCRIPTION_MAX_CHARS] or None,
+            "value": _money(lot.get("value")),
+            "deadline": (lot.get("tenderPeriod") or {}).get("endDate"),
+            "contract_start": (lot.get("contractPeriod") or {}).get("startDate"),
+            "contract_end": (lot.get("contractPeriod") or {}).get("endDate"),
+        })
+    return out
+
+
 def _search_text(release: dict) -> str:
     tender = release.get("tender") or {}
     parts = [tender.get("title"), tender.get("description"), release.get("description")]
@@ -270,30 +330,45 @@ def _buyer(release: dict):
     return name, country
 
 
+def _days_left(deadline):
+    dt = _parse_dt(deadline) if deadline else None
+    if not dt:
+        return None
+    return (dt - datetime.now(timezone.utc)).days
+
+
 def compact(release: dict, via, cpvs, kws) -> dict:
     tender = release.get("tender") or {}
     name, country = _buyer(release)
-    value = tender.get("value") or {}
     notice_id = release.get("id")
     deadline, deadline_type = get_deadline(release)
+    techniques = tender.get("techniques") or {}
+    is_framework = bool(techniques.get("hasFrameworkAgreement") or techniques.get("hasDynamicPurchasingSystem")
+                        or "framework" in (tender.get("title") or "").lower())
     return {
         "id": notice_id,
         "ocid": release.get("ocid"),
+        "url": NOTICE_URL.format(notice_id) if notice_id else None,
         "title": _trim(tender.get("title")),
-        "description": _trim(tender.get("description")),
         "buyer": _trim(name),
         "country": country,
-        "cpv": cpvs or _cpv_codes(release)[:10],
+        "publication_date": release.get("date"),
         "notice_type": ",".join(release.get("tag") or []),
         "status": tender.get("status"),
-        "publication_date": release.get("date"),
+        "procedure": tender.get("procurementMethodDetails") or tender.get("procurementMethod"),
+        "category": tender.get("mainProcurementCategory"),
+        "framework_or_dps": is_framework,
         "deadline": deadline,
         "deadline_type": deadline_type,
+        "days_left": _days_left(deadline),
         "enquiry_deadline": (tender.get("enquiryPeriod") or {}).get("endDate"),
-        "procedure": tender.get("procurementMethodDetails") or tender.get("procurementMethod"),
-        "value": f"{value.get('amount')} {value.get('currency')}" if value.get("amount") else None,
-        "url": NOTICE_URL.format(notice_id) if notice_id else None,
+        "value": _money(tender.get("value")),
+        "description": (tender.get("description") or "")[:DESCRIPTION_MAX_CHARS] or None,
+        "lots": _lots(release),
+        "cpv": _cpv_details(release),
+        "submission_details": _trim(tender.get("submissionMethodDetails")),
         "matched_via": sorted(via),
+        "matched_cpvs": cpvs,
         "matched_keywords": kws,
     }
 
