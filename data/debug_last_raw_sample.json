@@ -1,0 +1,192 @@
+{
+  "buyer": {
+    "id": "GB-FTS-2023",
+    "name": "University Of Edinburgh"
+  },
+  "date": "2026-11-26T11:20:14Z",
+  "description": "The buyer is using PCS-Tender to conduct this ITT exercise. The Project code is 66318. For more information see: http://www.publiccontractsscotland.gov.uk/info/InfoCentre.aspx?ID=2343\nCommunity benefits are included in this requirement. For more information see: https://www.gov.scot/policies/public-sector-procurement/community-benefits-in-procurement/\nA summary of the expected community benefits has been provided as follows:\nThe University is seeking a partnership with a supplier who is committed to delivering community benefits for this contract in the Edinburgh city region.\n(SC Ref:849517)",
+  "id": "112039-2026",
+  "initiationType": "tender",
+  "language": "en",
+  "links": [
+    {
+      "href": "https://api.publiccontractsscotland.gov.uk/v1/Notice?id=ocds-r6ebe6-0000849517",
+      "rel": "canonical"
+    }
+  ],
+  "ocid": "ocds-h6vhtk-07c479",
+  "parties": [
+    {
+      "address": {
+        "countryName": "United Kingdom",
+        "locality": "Edinburgh",
+        "postalCode": "EH1 1HT",
+        "region": "UKM75",
+        "streetAddress": "Charles Stewart House, 9-16 Chambers Street"
+      },
+      "contactPoint": {
+        "email": "rsharp4@ed.ac.uk",
+        "name": "Ross Sharp",
+        "url": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/"
+      },
+      "details": {
+        "buyerProfile": "https://www.publiccontractsscotland.gov.uk/search/Search_AuthProfile.aspx?ID=AA00107",
+        "classifications": [
+          {
+            "description": "Body governed by public law",
+            "id": "BODY_PUBLIC",
+            "scheme": "TED_CA_TYPE"
+          },
+          {
+            "description": "Education",
+            "id": "09",
+            "scheme": "COFOG"
+          }
+        ],
+        "url": "http://www.ed.ac.uk"
+      },
+      "id": "GB-FTS-2023",
+      "identifier": {
+        "legalName": "University Of Edinburgh"
+      },
+      "name": "University Of Edinburgh",
+      "roles": [
+        "buyer",
+        "centralPurchasingBody"
+      ]
+    },
+    {
+      "address": {
+        "countryName": "United Kingdom",
+        "locality": "Edinburgh",
+        "postalCode": "EH11LB",
+        "streetAddress": "27 Chambers Street"
+      },
+      "id": "GB-FTS-139305",
+      "identifier": {
+        "legalName": "Edinburgh Sherrif Court"
+      },
+      "name": "Edinburgh Sherrif Court",
+      "roles": [
+        "reviewBody"
+      ]
+    }
+  ],
+  "tag": [
+    "tender"
+  ],
+  "tender": {
+    "awardPeriod": {
+      "startDate": "2027-01-06T12:00:00Z"
+    },
+    "bidOpening": {
+      "date": "2027-01-06T12:00:00Z"
+    },
+    "classification": {
+      "description": "Public relations consultancy services",
+      "id": "79416200",
+      "scheme": "CPV"
+    },
+    "coveredBy": [
+      "GPA"
+    ],
+    "description": "For Public Affairs Services, covering both ongoing retainer activity and the delivery of events.",
+    "documents": [
+      {
+        "documentType": "economicSelectionCriteria",
+        "id": "economic"
+      },
+      {
+        "documentType": "technicalSelectionCriteria",
+        "id": "technical"
+      }
+    ],
+    "hasRecurrence": false,
+    "id": "EC1096",
+    "items": [
+      {
+        "additionalClassifications": [
+          {
+            "description": "Public relations consultancy services",
+            "id": "79416200",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "region": "UKM75"
+          }
+        ],
+        "id": "1",
+        "relatedLot": "1"
+      }
+    ],
+    "legalBasis": {
+      "id": "32014L0024",
+      "scheme": "CELEX"
+    },
+    "lots": [
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "70",
+              "name": "Quality",
+              "type": "quality"
+            },
+            {
+              "description": "30",
+              "type": "price"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "durationInDays": 720
+        },
+        "description": "The Data Lab (TDL) is Scotland’s innovation centre for data and AI, hosted by the University of Edinburgh and part of the National Innovation Centre Programme funded by the Scottish Funding Council. The Data Lab would like to invite proposals for Public Affairs Services to create high levels of political engagement between TDL and the Scottish and Westminster Governments.\nThe Contract requires a Public Affairs agency to provide high levels of political engagement to enable TDL to:\n1. Lobby and influence policies and decisions of the government related to key areas of data and AI innovation and skills\n2. Facilitate our input, contributions and responses to new policies and national strategies developed by the UK and Scottish Governments in data and AI\n3. Support us in accessing funding opportunities, bids, and grants.\n4. Help us position TDL as a policy and thought leader in data and AI in Scotland and the UK.\n5. Understand and meet the requirements of the Lobbying (Scotland) Act 2016.",
+        "hasOptions": false,
+        "hasRenewal": true,
+        "id": "1",
+        "renewal": {
+          "description": "Initial contract term is 24 Months with 1 x 24-month extension available."
+        },
+        "status": "active",
+        "submissionTerms": {
+          "variantPolicy": "notAllowed"
+        }
+      }
+    ],
+    "mainProcurementCategory": "services",
+    "participationFees": [
+      {
+        "id": "1",
+        "type": [
+          "document"
+        ]
+      }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "status": "active",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "submissionMethodDetails": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/",
+    "submissionTerms": {
+      "bidValidityPeriod": {
+        "durationInDays": 120
+      },
+      "languages": [
+        "en"
+      ]
+    },
+    "tenderPeriod": {
+      "endDate": "2027-01-06T12:00:00Z"
+    },
+    "title": "PUBLIC AFFAIRS SERVICES – DATA LAB",
+    "value": {
+      "amount": 280000,
+      "currency": "GBP"
+    }
+  }
+}
