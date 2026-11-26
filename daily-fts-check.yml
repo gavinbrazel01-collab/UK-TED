@@ -1,0 +1,35 @@
+name: Daily Find a Tender check
+
+on:
+  schedule:
+    # 05:00 UTC daily = 06:00 Europe/Dublin during summer time / 05:00 in winter.
+    - cron: "0 5 * * *"
+  workflow_dispatch: {}   # lets you trigger a run manually from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Find a Tender fetch + filter
+        run: python fetch_tenders.py
+
+      - name: Commit updated data files
+        run: |
+          git config user.name "fts-tender-watch-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/latest.json data/seen.json data/debug_last_raw_sample.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Daily Find a Tender data update ($(date -u +%Y-%m-%d))"
+            git push
+          fi
