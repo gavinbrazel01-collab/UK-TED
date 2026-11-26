@@ -31,8 +31,15 @@ NOTICE_URL = "https://www.find-tender.service.gov.uk/Notice/{}"
 # own `stages=tender` filter: tested Nov 2026, it silently drops many releases
 # whose tag is "tender". Instead we download every release in the window and
 # filter on the release's own tag here.
-# Add "planning" to also catch pipeline / preliminary market engagement notices.
-WANTED_TAGS = {"tender", "tenderUpdate", "tenderAmendment"}
+TENDER_TAGS = {"tender", "tenderUpdate", "tenderAmendment"}
+
+# Planning-stage notices = early warning, often months before the tender:
+#   UK1 pipeline notice, UK2 preliminary market engagement, UK3 planned procurement.
+# They go into a separate "upcoming_notices" list in latest.json.
+PLANNING_TAGS = {"planning", "planningUpdate"}
+INCLUDE_PLANNING = True
+
+WANTED_TAGS = TENDER_TAGS | (PLANNING_TAGS if INCLUDE_PLANNING else set())
 
 # How many days back to ask for on each run. Overlap is deliberate; real
 # "new" filtering happens via data/seen.json.
@@ -172,7 +179,7 @@ def fetch_releases() -> list:
         print(f"WARNING: stopped at MAX_PAGES={MAX_PAGES}; results incomplete.", file=sys.stderr)
     wanted = [r for r in releases if WANTED_TAGS & set(r.get("tag") or [])]
     print(f"Fetched {len(releases)} releases over {pages} page(s); "
-          f"{len(wanted)} are tender-stage.")
+          f"{len(wanted)} are tender or planning notices.")
     return wanted
 
 
@@ -301,11 +308,20 @@ def _parse_dt(value):
     return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
 
 
+def stage_of(release: dict) -> str:
+    tags = set(release.get("tag") or [])
+    return "tender" if tags & TENDER_TAGS else "planning"
+
+
 def is_dead(release: dict) -> bool:
-    """True if the tender is cancelled/finished or its deadline has passed."""
+    """True if the tender is cancelled/finished or its deadline has passed.
+    Planning notices are only dropped if cancelled/withdrawn: their dates are
+    forecasts, and a passed date usually means the tender is imminent."""
     tender = release.get("tender") or {}
     if str(tender.get("status") or "").lower() in DEAD_STATUSES:
         return True
+    if stage_of(release) == "planning":
+        return False
     end, _ = get_deadline(release)
     deadline = _parse_dt(end) if end else None  # unparseable: keep, let the AI judge
     return bool(deadline and deadline < datetime.now(timezone.utc))
@@ -328,6 +344,21 @@ def _buyer(release: dict):
             country = (p.get("address") or {}).get("countryName")
             break
     return name, country
+
+
+def _planning_info(release: dict) -> dict:
+    """Extra fields for planning-stage (UK1/UK2/UK3) notices."""
+    planning = release.get("planning") or {}
+    tender = release.get("tender") or {}
+    codes = sorted({d.get("noticeType") for d in planning.get("documents") or [] if d.get("noticeType")})
+    engagement = [m.get("dueDate") for m in planning.get("milestones") or []
+                  if (m.get("type") or m.get("id")) == "engagement" and m.get("dueDate")]
+    names = {"UK1": "pipeline", "UK2": "preliminary market engagement", "UK3": "planned procurement"}
+    return {
+        "planning_notice": ", ".join(f"{c} {names.get(c, '')}".strip() for c in codes) or None,
+        "engagement_deadline": min(engagement) if engagement else None,
+        "expected_tender_date": (tender.get("communication") or {}).get("futureNoticeDate"),
+    }
 
 
 def _days_left(deadline):
@@ -367,6 +398,7 @@ def compact(release: dict, via, cpvs, kws) -> dict:
         "lots": _lots(release),
         "cpv": _cpv_details(release),
         "submission_details": _trim(tender.get("submissionMethodDetails")),
+        **(_planning_info(release) if stage_of(release) == "planning" else {}),
         "matched_via": sorted(via),
         "matched_cpvs": cpvs,
         "matched_keywords": kws,
@@ -391,31 +423,42 @@ def main():
     if releases:
         save_json(DEBUG_SAMPLE_PATH, releases[0])
 
-    # Keep only the newest release per procurement (ocid), so an amended
-    # notice doesn't show up twice in one run.
-    latest_by_ocid = {}
+    # Keep only the newest release per procurement (ocid) AND stage, so an
+    # amended notice doesn't show up twice, but a tender that follows a
+    # planning notice for the same procurement is still reported.
+    latest = {}
     for r in releases:
-        key = r.get("ocid") or r.get("id")
-        if key and (key not in latest_by_ocid or (r.get("date") or "") > (latest_by_ocid[key].get("date") or "")):
-            latest_by_ocid[key] = r
+        ocid = r.get("ocid") or r.get("id")
+        if not ocid:
+            continue
+        key = (ocid, stage_of(r))
+        if key not in latest or (r.get("date") or "") > (latest[key].get("date") or ""):
+            latest[key] = r
 
     seen = load_seen()
     today = date.today().isoformat()
-    matches, dead, new = 0, 0, []
-    for ocid, r in latest_by_ocid.items():
+    counts = {"tender": 0, "planning": 0}
+    dead = 0
+    out = {"tender": [], "planning": []}
+    for (ocid, stage), r in latest.items():
         if is_dead(r):
             dead += 1
             continue
         via, cpvs, kws = match(r)
         if not via:
             continue
-        matches += 1
-        # Dedupe on ocid: each procurement is reported once, not again on every amendment.
-        if ocid not in seen:
-            new.append(compact(r, via, cpvs, kws))
-        seen[ocid] = today
+        counts[stage] += 1
+        # seen.json keys: "<ocid>" for tenders (kept for compatibility with
+        # earlier runs) and "<ocid>:planning" for planning notices.
+        seen_key = ocid if stage == "tender" else f"{ocid}:planning"
+        if seen_key not in seen:
+            n = compact(r, via, cpvs, kws)
+            n["stage"] = stage
+            out[stage].append(n)
+        seen[seen_key] = today
 
-    new.sort(key=lambda n: n.get("publication_date") or "", reverse=True)
+    for lst in out.values():
+        lst.sort(key=lambda n: n.get("publication_date") or "", reverse=True)
 
     cutoff = (date.today() - timedelta(days=120)).isoformat()
     seen = {k: d for k, d in seen.items() if d >= cutoff}
@@ -425,13 +468,16 @@ def main():
         "run_date": today,
         "source": "UK Find a Tender Service",
         "lookback_days": LOOKBACK_DAYS,
-        "releases_scanned": len(latest_by_ocid),
+        "releases_scanned": len(latest),
         "dropped_closed_or_cancelled": dead,
-        "total_matches_this_run": matches,
-        "new_notices": new,
+        "total_matches_this_run": counts["tender"],
+        "total_planning_matches_this_run": counts["planning"],
+        "new_notices": out["tender"],
+        "upcoming_notices": out["planning"],
     })
-    print(f"{len(latest_by_ocid)} procurements scanned, {dead} closed/cancelled dropped, "
-          f"{matches} matched, {len(new)} new since last run.")
+    print(f"{len(latest)} notices scanned, {dead} closed/cancelled dropped, "
+          f"{counts['tender']} tenders matched ({len(out['tender'])} new), "
+          f"{counts['planning']} planning notices matched ({len(out['planning'])} new).")
 
 
 if __name__ == "__main__":
