@@ -3,7 +3,7 @@ name: Daily Find a Tender check
 on:
   schedule:
     # 05:00 UTC daily = 06:00 Europe/Dublin during summer time / 05:00 in winter.
-    - cron: "0 5 * * *"
+    - cron: "17 5 * * *"
   workflow_dispatch: {}   # lets you trigger a run manually from the Actions tab
 
 permissions:
