@@ -1,27 +1,25 @@
 {
   "buyer": {
-    "id": "GB-PPON-PQYQ-3841-BHTP",
-    "name": "Llywodraeth Cymru / Welsh Government"
+    "id": "GB-PPON-PDTR-3338-MNPG",
+    "name": "Science Museum Group"
   },
-  "buyerID": [],
-  "date": "2026-11-27T09:33:27Z",
-  "id": "112413-2026",
+  "date": "2026-11-28T12:24:38Z",
+  "id": "112826-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-06a0a9",
+  "ocid": "ocds-h6vhtk-07c63c",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Cardiff",
-        "postalCode": "CF10 3NQ",
-        "region": "UKL22",
-        "streetAddress": "Gwasanaethau Caffael Corfforaethol / Corporate Procurement Services"
+        "locality": "London",
+        "postalCode": "SW7 2DD",
+        "region": "UKI33",
+        "streetAddress": "The Science Museum"
       },
       "contactPoint": {
-        "email": "CommercialProcurement.PeopleCorporate@gov.wales",
-        "name": "Adrianne Griffiths "
+        "email": "procurement@sciencemuseum.ac.uk"
       },
       "details": {
         "classifications": [
@@ -29,77 +27,45 @@
             "description": "Public authority - central government",
             "id": "publicAuthorityCentralGovernment",
             "scheme": "UK_CA_TYPE"
-          },
-          {
-            "description": "Welsh devolved regulations apply",
-            "id": "GB-WLS",
-            "scheme": "UK_CA_DEVOLVED_REGULATIONS"
           }
-        ],
-        "url": "http://gov.wales"
+        ]
       },
-      "id": "GB-PPON-PQYQ-3841-BHTP",
+      "id": "GB-PPON-PDTR-3338-MNPG",
       "identifier": {
-        "id": "PQYQ-3841-BHTP",
+        "id": "PDTR-3338-MNPG",
         "scheme": "GB-PPON"
       },
-      "name": "Llywodraeth Cymru / Welsh Government",
+      "name": "Science Museum Group",
       "roles": [
         "buyer"
       ]
     }
   ],
-  "planning": {
-    "documents": [
-      {
-        "datePublished": "2026-11-27T09:33:27Z",
-        "description": "Preliminary market engagement notice on Find a Tender",
-        "documentType": "marketEngagementNotice",
-        "format": "text/html",
-        "id": "112413-2026",
-        "noticeType": "UK2",
-        "url": "https://www.find-tender.service.gov.uk/Notice/112413-2026"
-      }
-    ],
-    "milestones": [
-      {
-        "dateMet": "2026-11-26T00:00:00+00:00",
-        "description": "The Commercial Procurement Delivery Team at the Welsh Government is beginning preparations for the renewal of the Temporary Workers and Supply Teachers Framework and would greatly value your feedback.\nThis is an opportunity to tell us what is working well, highlight any areas for improvement, and suggest any changes or additional requirements you would like us to consider. All feedback will be reviewed as part of the renewal process, with the aim of ensuring the framework remains fit for purpose and continues to meet the needs of both customers and suppliers across Wales.\nThe survey will take no longer than 5-10 minutes to complete, and your contribution will be invaluable in helping shape the future of the framework. Thank you in advance for taking the time to share your views.\nThe survey is available in Welsh and English.\nPlease click on the link below to complete the survey-:\nhttps://ymateb.gov.wales/s/QM6Y8R/ ",
-        "id": "engagement",
-        "status": "met",
-        "type": "engagement"
-      }
-    ]
-  },
   "tag": [
-    "planning"
+    "tender"
   ],
   "tender": {
-    "aboveThreshold": true,
-    "communication": {
-      "futureNoticeDate": "2027-01-18T23:59:59+00:00"
-    },
-    "description": "C081/2026/2027 \nCollaborative Agreement for Temporary Workers and Supply Teacher Framework  (Fourth Iteration)",
-    "id": "C081/2026/2027",
+    "aboveThreshold": false,
+    "description": "Station Hall is a grade II listed building and permanent exhibition space. Following extensive construction works and a new permanent exhibition, the gallery re-opened in September 2025. We want to evaluate how well the redeveloped Station Hall meets its aims and intended outcomes, understand visitor responses and identify priorities for future development. The research will have two strands:\n•\tSummative evaluation of the existing exhibition and visitor experience.\n•\tFront-end research to inform future public programme activities and interactive exhibits.\nFindings should help identify gaps in the current visitor offer and support the museum’s audience growth. The evaluation should encompass responses to the content, interpretive methods and spatial environment of the galleries. The soundscape, gallery interpretation and engagement activities should have particular attention paid to them.",
+    "documents": [
+      {
+        "datePublished": "2026-11-28T12:24:38Z",
+        "description": "Tender notice on Find a Tender",
+        "documentType": "tenderNotice",
+        "format": "text/html",
+        "id": "112826-2026",
+        "noticeType": "UK4",
+        "url": "https://www.find-tender.service.gov.uk/Notice/112826-2026"
+      }
+    ],
+    "id": "NRM4307M",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Recruitment services",
-            "id": "79600000",
+            "description": "Research consultancy services",
+            "id": "73210000",
             "scheme": "CPV"
-          },
-          {
-            "description": "Education and training services",
-            "id": "80000000",
-            "scheme": "CPV"
-          }
-        ],
-        "deliveryAddresses": [
-          {
-            "country": "GB",
-            "countryName": "United Kingdom",
-            "region": "UK"
           }
         ],
         "id": "1",
@@ -113,27 +79,41 @@
     },
     "lots": [
       {
+        "awardCriteria": {
+          "description": "Please see tender documents for full details"
+        },
         "contractPeriod": {
-          "endDate": "2031-07-31T23:59:59+01:00",
-          "startDate": "2027-08-01T00:00:00+01:00"
+          "endDate": "2027-04-16T23:59:59+01:00",
+          "startDate": "2027-01-11T00:00:00+00:00"
         },
         "description": null,
         "id": "1",
-        "status": "planned",
+        "status": "active",
         "suitability": {
           "sme": true
+        },
+        "value": {
+          "amount": 30000,
+          "amountGross": 36000,
+          "currency": "AED"
         }
       }
     ],
     "mainProcurementCategory": "services",
-    "status": "planned",
-    "techniques": {
-      "hasFrameworkAgreement": true
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Below threshold - open competition",
+    "status": "active",
+    "submissionMethodDetails": "You must be registered and logged in on our portal here to view tender documents: https://supplier.in-tend.co.uk/sciencemuseumgroup/home",
+    "submissionTerms": {
+      "electronicSubmissionPolicy": "allowed"
     },
-    "title": "Copy of C081/2026/2027 Temporary Workers and Supply Teacher Framework ",
+    "tenderPeriod": {
+      "endDate": "2026-12-18T23:59:59+00:00"
+    },
+    "title": "Station Hall Evaluation Services",
     "value": {
-      "amount": 800000000.0,
-      "amountGross": 960000000.0,
+      "amount": 30000,
+      "amountGross": 36000,
       "currency": "GBP"
     }
   }
