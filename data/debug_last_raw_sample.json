@@ -1,41 +1,48 @@
 {
   "buyer": {
-    "id": "GB-PPON-PDTR-3338-MNPG",
-    "name": "Science Museum Group"
+    "id": "GB-UKPRN-102840",
+    "name": "Barley Lane Primary School"
   },
-  "date": "2026-11-28T12:24:38Z",
-  "id": "112826-2026",
+  "buyerID": [],
+  "date": "2026-11-29T12:00:18Z",
+  "id": "112830-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07c63c",
+  "ocid": "ocds-h6vhtk-07c63d",
   "parties": [
     {
+      "additionalIdentifiers": [
+        {
+          "id": "PCGX-6376-QTNV",
+          "scheme": "GB-PPON"
+        }
+      ],
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "London",
-        "postalCode": "SW7 2DD",
-        "region": "UKI33",
-        "streetAddress": "The Science Museum"
+        "locality": "Chadwell Heath",
+        "postalCode": "RM6 4RJ",
+        "region": "UKI53",
+        "streetAddress": "Huxley Drive"
       },
       "contactPoint": {
-        "email": "procurement@sciencemuseum.ac.uk"
+        "email": "nwarry@barleylane.redbridge.sch.uk"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
+            "description": "Public authority - sub-central government",
+            "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
         ]
       },
-      "id": "GB-PPON-PDTR-3338-MNPG",
+      "id": "GB-UKPRN-102840",
       "identifier": {
-        "id": "PDTR-3338-MNPG",
-        "scheme": "GB-PPON"
+        "id": "102840",
+        "scheme": "GB-UKPRN"
       },
-      "name": "Science Museum Group",
+      "name": "Barley Lane Primary School",
       "roles": [
         "buyer"
       ]
@@ -45,27 +52,68 @@
     "tender"
   ],
   "tender": {
-    "aboveThreshold": false,
-    "description": "Station Hall is a grade II listed building and permanent exhibition space. Following extensive construction works and a new permanent exhibition, the gallery re-opened in September 2025. We want to evaluate how well the redeveloped Station Hall meets its aims and intended outcomes, understand visitor responses and identify priorities for future development. The research will have two strands:\n•\tSummative evaluation of the existing exhibition and visitor experience.\n•\tFront-end research to inform future public programme activities and interactive exhibits.\nFindings should help identify gaps in the current visitor offer and support the museum’s audience growth. The evaluation should encompass responses to the content, interpretive methods and spatial environment of the galleries. The soundscape, gallery interpretation and engagement activities should have particular attention paid to them.",
+    "aboveThreshold": true,
+    "awardPeriod": {
+      "endDate": "2027-04-15T23:59:59+01:00"
+    },
+    "coveredBy": [
+      "GPA"
+    ],
+    "description": "Food services to 870 pupils plus school staff.  Annual turnover currently is c £270k.",
     "documents": [
       {
-        "datePublished": "2026-11-28T12:24:38Z",
+        "description": "Not published",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
+      },
+      {
+        "documentType": "technicalSpecifications",
+        "id": "L-1",
+        "url": "https://www.gy5.co.uk/catering-tender-barley-lane-primary-romford/"
+      },
+      {
+        "documentType": "technicalSpecifications",
+        "id": "L-2",
+        "url": "https://www.gy5.co.uk/catering-tender-barley-lane-primary-romford/"
+      },
+      {
+        "description": "Best Value Tender.",
+        "documentType": "biddingDocuments",
+        "format": "application/msword",
+        "id": "A-26491",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-26491"
+      },
+      {
+        "accessDetails": "Provided by email directly to tenderers.",
+        "documentType": "biddingDocuments",
+        "id": "future"
+      },
+      {
+        "datePublished": "2026-11-29T12:00:18Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "112826-2026",
+        "id": "112830-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/112826-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/112830-2026"
       }
     ],
-    "id": "NRM4307M",
+    "expressionOfInterestDeadline": "2027-01-11T12:00:00Z",
+    "id": "ocds-h6vhtk-07c63d",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Research consultancy services",
-            "id": "73210000",
+            "description": "Catering services",
+            "id": "55520000",
             "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKJ"
           }
         ],
         "id": "1",
@@ -80,40 +128,73 @@
     "lots": [
       {
         "awardCriteria": {
-          "description": "Please see tender documents for full details"
+          "criteria": [
+            {
+              "description": "Quality 82%\nPrice 18%",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 100,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
         },
         "contractPeriod": {
-          "endDate": "2027-04-16T23:59:59+01:00",
-          "startDate": "2027-01-11T00:00:00+00:00"
+          "endDate": "2030-08-31T23:59:59+01:00",
+          "maxExtentDate": "2032-08-31T23:59:59+01:00",
+          "startDate": "2027-09-01T00:00:00+01:00"
         },
         "description": null,
+        "hasRenewal": true,
         "id": "1",
+        "renewal": {
+          "description": "Subject to absolute client satisfaction the contract can be extended for up to 2 years."
+        },
+        "secondStage": {
+          "maximumCandidates": 10,
+          "minimumCandidates": 3
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Pass/ Fail and Quality Criteria.",
+              "forReduction": true
+            }
+          ]
+        },
         "status": "active",
         "suitability": {
-          "sme": true
+          "sme": true,
+          "vcse": true
         },
         "value": {
-          "amount": 30000,
-          "amountGross": 36000,
-          "currency": "AED"
+          "amount": 1350000,
+          "amountGross": 1350000,
+          "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
-    "procurementMethod": "open",
-    "procurementMethodDetails": "Below threshold - open competition",
+    "procedure": {
+      "features": "SQ shortlisting to full tender based on Best Value."
+    },
+    "procurementMethod": "selective",
+    "procurementMethodDetails": "Competitive flexible procedure",
     "status": "active",
-    "submissionMethodDetails": "You must be registered and logged in on our portal here to view tender documents: https://supplier.in-tend.co.uk/sciencemuseumgroup/home",
+    "submissionMethodDetails": "Submissions by post to School and By email as instructed in the tender documents.",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed"
+      "electronicSubmissionPolicy": "notAllowed",
+      "languages": [
+        "en"
+      ]
     },
-    "tenderPeriod": {
-      "endDate": "2026-12-18T23:59:59+00:00"
-    },
-    "title": "Station Hall Evaluation Services",
+    "title": "Catering Tender Barley Lane Primary School",
     "value": {
-      "amount": 30000,
-      "amountGross": 36000,
+      "amount": 1350000,
+      "amountGross": 1350000,
       "currency": "GBP"
     }
   }
