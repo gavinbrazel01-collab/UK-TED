@@ -1,50 +1,80 @@
 {
   "buyer": {
-    "id": "GB-UKPRN-102840",
-    "name": "Barley Lane Primary School"
+    "id": "GB-NHS-RJL",
+    "name": "NORTHERN LINCOLNSHIRE AND GOOLE NHS FOUNDATION TRUST"
   },
   "buyerID": [],
-  "date": "2026-11-29T12:00:18Z",
-  "id": "112830-2026",
+  "date": "2026-11-30T16:54:57Z",
+  "id": "113240-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07c63d",
+  "ocid": "ocds-h6vhtk-07c722",
   "parties": [
     {
       "additionalIdentifiers": [
         {
-          "id": "PCGX-6376-QTNV",
+          "id": "PDBX-2232-TZVV",
           "scheme": "GB-PPON"
         }
       ],
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Chadwell Heath",
-        "postalCode": "RM6 4RJ",
-        "region": "UKI53",
-        "streetAddress": "Huxley Drive"
+        "locality": "Grimsby",
+        "postalCode": "DN33 2BA",
+        "region": "UKE13",
+        "streetAddress": "Diana Princess Of Wales Hospital, Scartho Road"
       },
       "contactPoint": {
-        "email": "nwarry@barleylane.redbridge.sch.uk"
+        "email": "lifecycleeoi@lifecycle.co.uk"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - sub-central government",
-            "id": "publicAuthoritySubCentralGovernment",
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
         ]
       },
-      "id": "GB-UKPRN-102840",
+      "id": "GB-NHS-RJL",
       "identifier": {
-        "id": "102840",
-        "scheme": "GB-UKPRN"
+        "id": "RJL",
+        "scheme": "GB-NHS"
       },
-      "name": "Barley Lane Primary School",
+      "name": "NORTHERN LINCOLNSHIRE AND GOOLE NHS FOUNDATION TRUST",
       "roles": [
         "buyer"
+      ]
+    },
+    {
+      "additionalIdentifiers": [
+        {
+          "id": "PYCX-4938-CCHM",
+          "scheme": "GB-PPON"
+        }
+      ],
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "West Malling",
+        "postalCode": "ME19 4YT",
+        "region": "UKJ46",
+        "streetAddress": "1 Abbey Wood Road"
+      },
+      "contactPoint": {
+        "email": "lifecycleeoi@lifecycle.co.uk"
+      },
+      "id": "GB-COH-05858177",
+      "identifier": {
+        "id": "05858177",
+        "scheme": "GB-COH"
+      },
+      "name": "Procurement Services Lifecycle on behalf of COMMERCIAL SERVICES KENT LIMITED",
+      "roleDetails": "Procurement Consultancy Services",
+      "roles": [
+        "procuringEntity",
+        "processContactPoint"
       ]
     }
   ],
@@ -54,12 +84,9 @@
   "tender": {
     "aboveThreshold": true,
     "awardPeriod": {
-      "endDate": "2027-04-15T23:59:59+01:00"
+      "endDate": "2027-02-10T23:59:59Z"
     },
-    "coveredBy": [
-      "GPA"
-    ],
-    "description": "Food services to 870 pupils plus school staff.  Annual turnover currently is c £270k.",
+    "description": "Northern Lincolnshire and Goole NHS Foundation Trust is looking to procure verification of critical plant, standard Theatres, Isolation Rooms & Ultraclean Ventilation Systems \nacross the Trust for a maximum period of six years (3+2+1).",
     "documents": [
       {
         "description": "Not published",
@@ -69,43 +96,40 @@
       {
         "documentType": "technicalSpecifications",
         "id": "L-1",
-        "url": "https://www.gy5.co.uk/catering-tender-barley-lane-primary-romford/"
+        "url": "https://www.procurementservices.co.uk/our-solutions/lifecycle/current-tenders"
       },
       {
-        "documentType": "technicalSpecifications",
+        "documentType": "biddingDocuments",
         "id": "L-2",
-        "url": "https://www.gy5.co.uk/catering-tender-barley-lane-primary-romford/"
+        "url": "https://www.procurementservices.co.uk/our-solutions/lifecycle/current-tenders"
       },
       {
-        "description": "Best Value Tender.",
-        "documentType": "biddingDocuments",
-        "format": "application/msword",
-        "id": "A-26491",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-26491"
-      },
-      {
-        "accessDetails": "Provided by email directly to tenderers.",
-        "documentType": "biddingDocuments",
-        "id": "future"
-      },
-      {
-        "datePublished": "2026-11-29T12:00:18Z",
+        "datePublished": "2026-11-30T16:54:57Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "112830-2026",
+        "id": "113240-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/112830-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/113240-2026"
       }
     ],
-    "expressionOfInterestDeadline": "2027-01-11T12:00:00Z",
-    "id": "ocds-h6vhtk-07c63d",
+    "id": "LGM31285",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Catering services",
-            "id": "55520000",
+            "description": "Repair and maintenance services of mechanical building installations",
+            "id": "50712000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Inspection of ventilation system",
+            "id": "71315410",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Technical inspection and testing services",
+            "id": "71630000",
             "scheme": "CPV"
           }
         ],
@@ -113,7 +137,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKJ"
+            "region": "UKE"
           }
         ],
         "id": "1",
@@ -130,11 +154,31 @@
         "awardCriteria": {
           "criteria": [
             {
-              "description": "Quality 82%\nPrice 18%",
-              "name": "Quality",
+              "name": "Commercial",
               "numbers": [
                 {
-                  "number": 100,
+                  "number": 40,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "Service Delivery\t70%\nSpare Parts Availability\t30%\nSpare Parts Quality\tPass/Fail",
+              "name": "Technical",
+              "numbers": [
+                {
+                  "number": 50,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Social Value",
+              "numbers": [
+                {
+                  "number": 10,
                   "weight": "percentageExact"
                 }
               ],
@@ -143,58 +187,45 @@
           ]
         },
         "contractPeriod": {
-          "endDate": "2030-08-31T23:59:59+01:00",
-          "maxExtentDate": "2032-08-31T23:59:59+01:00",
-          "startDate": "2027-09-01T00:00:00+01:00"
+          "endDate": "2030-03-25T23:59:59Z",
+          "maxExtentDate": "2033-03-25T23:59:59Z",
+          "startDate": "2027-03-26T00:00:00Z"
         },
         "description": null,
         "hasRenewal": true,
         "id": "1",
         "renewal": {
-          "description": "Subject to absolute client satisfaction the contract can be extended for up to 2 years."
-        },
-        "secondStage": {
-          "maximumCandidates": 10,
-          "minimumCandidates": 3
-        },
-        "selectionCriteria": {
-          "criteria": [
-            {
-              "description": "Pass/ Fail and Quality Criteria.",
-              "forReduction": true
-            }
-          ]
+          "description": "The contract is for a three plus two plus one with the option to extend based on satisfactory supplier performance."
         },
         "status": "active",
         "suitability": {
-          "sme": true,
-          "vcse": true
+          "sme": true
         },
         "value": {
-          "amount": 1350000,
-          "amountGross": 1350000,
+          "amount": 440826,
+          "amountGross": 528991.2,
           "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
-    "procedure": {
-      "features": "SQ shortlisting to full tender based on Best Value."
-    },
-    "procurementMethod": "selective",
-    "procurementMethodDetails": "Competitive flexible procedure",
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
     "status": "active",
-    "submissionMethodDetails": "Submissions by post to School and By email as instructed in the tender documents.",
+    "submissionMethodDetails": "https://www.procurementservices.co.uk/our-solutions/lifecycle/current-tenders",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "notAllowed",
+      "electronicSubmissionPolicy": "allowed",
       "languages": [
         "en"
       ]
     },
-    "title": "Catering Tender Barley Lane Primary School",
+    "tenderPeriod": {
+      "endDate": "2027-01-06T14:00:00Z"
+    },
+    "title": "Verification of Critical Plant, Standard Theatres, Isolation Rooms & Ultraclean Ventilation Systems",
     "value": {
-      "amount": 1350000,
-      "amountGross": 1350000,
+      "amount": 440826,
+      "amountGross": 528991.2,
       "currency": "GBP"
     }
   }
