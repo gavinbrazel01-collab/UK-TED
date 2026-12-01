@@ -1,32 +1,26 @@
 {
   "buyer": {
-    "id": "GB-NHS-RJL",
-    "name": "NORTHERN LINCOLNSHIRE AND GOOLE NHS FOUNDATION TRUST"
+    "id": "GB-PPON-PWGC-6513-PQLZ",
+    "name": "Home Office"
   },
   "buyerID": [],
-  "date": "2026-11-30T16:54:57Z",
-  "id": "113240-2026",
+  "date": "2026-12-01T23:13:24Z",
+  "id": "113853-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07c722",
+  "ocid": "ocds-h6vhtk-07c869",
   "parties": [
     {
-      "additionalIdentifiers": [
-        {
-          "id": "PDBX-2232-TZVV",
-          "scheme": "GB-PPON"
-        }
-      ],
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Grimsby",
-        "postalCode": "DN33 2BA",
-        "region": "UKE13",
-        "streetAddress": "Diana Princess Of Wales Hospital, Scartho Road"
+        "locality": "London",
+        "postalCode": "SW1P 4DF",
+        "region": "UKI32",
+        "streetAddress": "2 Marsham Street"
       },
       "contactPoint": {
-        "email": "lifecycleeoi@lifecycle.co.uk"
+        "email": "maritimeprocurement@homeoffice.gov.uk"
       },
       "details": {
         "classifications": [
@@ -37,44 +31,14 @@
           }
         ]
       },
-      "id": "GB-NHS-RJL",
+      "id": "GB-PPON-PWGC-6513-PQLZ",
       "identifier": {
-        "id": "RJL",
-        "scheme": "GB-NHS"
+        "id": "PWGC-6513-PQLZ",
+        "scheme": "GB-PPON"
       },
-      "name": "NORTHERN LINCOLNSHIRE AND GOOLE NHS FOUNDATION TRUST",
+      "name": "Home Office",
       "roles": [
         "buyer"
-      ]
-    },
-    {
-      "additionalIdentifiers": [
-        {
-          "id": "PYCX-4938-CCHM",
-          "scheme": "GB-PPON"
-        }
-      ],
-      "address": {
-        "country": "GB",
-        "countryName": "United Kingdom",
-        "locality": "West Malling",
-        "postalCode": "ME19 4YT",
-        "region": "UKJ46",
-        "streetAddress": "1 Abbey Wood Road"
-      },
-      "contactPoint": {
-        "email": "lifecycleeoi@lifecycle.co.uk"
-      },
-      "id": "GB-COH-05858177",
-      "identifier": {
-        "id": "05858177",
-        "scheme": "GB-COH"
-      },
-      "name": "Procurement Services Lifecycle on behalf of COMMERCIAL SERVICES KENT LIMITED",
-      "roleDetails": "Procurement Consultancy Services",
-      "roles": [
-        "procuringEntity",
-        "processContactPoint"
       ]
     }
   ],
@@ -82,54 +46,45 @@
     "tender"
   ],
   "tender": {
-    "aboveThreshold": true,
-    "awardPeriod": {
-      "endDate": "2027-02-10T23:59:59Z"
-    },
-    "description": "Northern Lincolnshire and Goole NHS Foundation Trust is looking to procure verification of critical plant, standard Theatres, Isolation Rooms & Ultraclean Ventilation Systems \nacross the Trust for a maximum period of six years (3+2+1).",
+    "aboveThreshold": false,
+    "description": "This is notice of a Tender opportunity to perform the annual MCA Workboat survey and issue of MCA Workboat Code 3 certifications for each Border Security Command (BSC) RHIB for a full five-year certification period. The work should begin on 1st February 2027\nThe full package of works required is detailed in the Statement of Requirements and Pricing Tool available via the ITT.\nThe RHIBs are built in accordance with MCA Work Boat Code Edition 2 Amendment 1 and hold current certification for operation category 4/3R 10 Nautical Miles\nThe full package of works required is detailed in the Statement of Requirements and Pricing Tool available via the ITT. This is includes the location information for the site of the works. Please ensure you are familiar with thelocation requirements before bidding\nThe Buyer is using Jaggaer for this procurement which means the Tender is available only in electronic form. https://homeoffice.app.jaggaer.com/\nPlease note: A guide to Jaggaer has been attached to this ITT. It refers to RFx. This a term for ITT, and is otherwise still accurate.\nThe Invitation to Tender (ITT) can be viewed from the login page by anyone. However, you need to register and login to express interest and participate in the ITT. \nBidders are required to complete the Qualification, Technical and Commercial Envelopes.\nTo Prepare and Submit an ITT Response Supplier responses can be configured within JAGGAER ONE, to do so: \nNavigate to Sourcing > ITT.\nSelect from the sub-menu items:- ITTs Open to All Suppliers\nBidders will also need to be registered on the UK Government's Central Digital Platform (Find a Tender Service). This is known as GOV.UK One Login and can be accessed at https://signin.account.gov.uk/sign-in-or-create\nFor more guidance, please see the attached document Project_20940 Instructions to Bidderse",
     "documents": [
       {
-        "description": "Not published",
-        "documentType": "conflictOfInterest",
-        "id": "conflictOfInterest"
-      },
-      {
-        "documentType": "technicalSpecifications",
-        "id": "L-1",
-        "url": "https://www.procurementservices.co.uk/our-solutions/lifecycle/current-tenders"
-      },
-      {
         "documentType": "biddingDocuments",
-        "id": "L-2",
-        "url": "https://www.procurementservices.co.uk/our-solutions/lifecycle/current-tenders"
+        "format": "application/pdf",
+        "id": "A-23669",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-23669"
       },
       {
-        "datePublished": "2026-11-30T16:54:57Z",
+        "datePublished": "2026-12-01T23:13:24Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "113240-2026",
+        "id": "113853-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/113240-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/113853-2026"
       }
     ],
-    "id": "LGM31285",
+    "enquiryPeriod": {
+      "endDate": "2026-12-18T17:00:00+00:00"
+    },
+    "id": "ocds-h6vhtk-07c869",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Repair and maintenance services of mechanical building installations",
-            "id": "50712000",
+            "description": "Marine patrol vessels",
+            "id": "34511100",
             "scheme": "CPV"
           },
           {
-            "description": "Inspection of ventilation system",
-            "id": "71315410",
+            "description": "Survey vessels",
+            "id": "34513550",
             "scheme": "CPV"
           },
           {
-            "description": "Technical inspection and testing services",
-            "id": "71630000",
+            "description": "Vessel repair services",
+            "id": "50241100",
             "scheme": "CPV"
           }
         ],
@@ -137,7 +92,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKE"
+            "region": "UK"
           }
         ],
         "id": "1",
@@ -154,78 +109,59 @@
         "awardCriteria": {
           "criteria": [
             {
-              "name": "Commercial",
+              "name": "Technical Assessment",
               "numbers": [
                 {
                   "number": 40,
                   "weight": "percentageExact"
                 }
               ],
-              "type": "price"
-            },
-            {
-              "description": "Service Delivery\t70%\nSpare Parts Availability\t30%\nSpare Parts Quality\tPass/Fail",
-              "name": "Technical",
-              "numbers": [
-                {
-                  "number": 50,
-                  "weight": "percentageExact"
-                }
-              ],
               "type": "quality"
             },
             {
-              "name": "Social Value",
+              "name": "Commercial Assessment",
               "numbers": [
                 {
-                  "number": 10,
+                  "number": 60,
                   "weight": "percentageExact"
                 }
               ],
-              "type": "quality"
+              "type": "cost"
             }
           ]
         },
         "contractPeriod": {
-          "endDate": "2030-03-25T23:59:59Z",
-          "maxExtentDate": "2033-03-25T23:59:59Z",
-          "startDate": "2027-03-26T00:00:00Z"
+          "endDate": "2029-12-31T23:59:59+00:00",
+          "startDate": "2027-01-04T00:00:00+00:00"
         },
         "description": null,
-        "hasRenewal": true,
         "id": "1",
-        "renewal": {
-          "description": "The contract is for a three plus two plus one with the option to extend based on satisfactory supplier performance."
-        },
         "status": "active",
         "suitability": {
           "sme": true
         },
         "value": {
-          "amount": 440826,
-          "amountGross": 528991.2,
+          "amount": 40000,
+          "amountGross": 40000,
           "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Open procedure",
+    "procurementMethodDetails": "Below threshold - open competition",
     "status": "active",
-    "submissionMethodDetails": "https://www.procurementservices.co.uk/our-solutions/lifecycle/current-tenders",
+    "submissionMethodDetails": "https://homeoffice.app.jaggaer.com/",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed",
-      "languages": [
-        "en"
-      ]
+      "electronicSubmissionPolicy": "allowed"
     },
     "tenderPeriod": {
-      "endDate": "2027-01-06T14:00:00Z"
+      "endDate": "2026-12-24T17:00:00+00:00"
     },
-    "title": "Verification of Critical Plant, Standard Theatres, Isolation Rooms & Ultraclean Ventilation Systems",
+    "title": "Survey and Coding Certification for BSC RHIBs",
     "value": {
-      "amount": 440826,
-      "amountGross": 528991.2,
+      "amount": 40000,
+      "amountGross": 40000,
       "currency": "GBP"
     }
   }
