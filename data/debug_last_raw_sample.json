@@ -1,42 +1,42 @@
 {
   "buyer": {
-    "id": "GB-PPON-PWGC-6513-PQLZ",
-    "name": "Home Office"
+    "id": "GB-UKPRN-10024962",
+    "name": "Luminate Education Group"
   },
-  "buyerID": [],
-  "date": "2026-12-01T23:13:24Z",
-  "id": "113853-2026",
+  "date": "2026-12-02T20:11:23Z",
+  "id": "114393-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07c869",
+  "ocid": "ocds-h6vhtk-07c9a1",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "London",
-        "postalCode": "SW1P 4DF",
-        "region": "UKI32",
-        "streetAddress": "2 Marsham Street"
+        "locality": "Leeds",
+        "postalCode": "LS3 1AA",
+        "region": "UKE42",
+        "streetAddress": "Leeds City College, Park Lane"
       },
       "contactPoint": {
-        "email": "maritimeprocurement@homeoffice.gov.uk"
+        "email": "procurement@luminate.ac.uk"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
+            "description": "Public authority - sub-central government",
+            "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ]
+        ],
+        "url": "https://luminate.ac.uk/"
       },
-      "id": "GB-PPON-PWGC-6513-PQLZ",
+      "id": "GB-UKPRN-10024962",
       "identifier": {
-        "id": "PWGC-6513-PQLZ",
-        "scheme": "GB-PPON"
+        "id": "10024962",
+        "scheme": "GB-UKPRN"
       },
-      "name": "Home Office",
+      "name": "Luminate Education Group",
       "roles": [
         "buyer"
       ]
@@ -46,45 +46,40 @@
     "tender"
   ],
   "tender": {
-    "aboveThreshold": false,
-    "description": "This is notice of a Tender opportunity to perform the annual MCA Workboat survey and issue of MCA Workboat Code 3 certifications for each Border Security Command (BSC) RHIB for a full five-year certification period. The work should begin on 1st February 2027\nThe full package of works required is detailed in the Statement of Requirements and Pricing Tool available via the ITT.\nThe RHIBs are built in accordance with MCA Work Boat Code Edition 2 Amendment 1 and hold current certification for operation category 4/3R 10 Nautical Miles\nThe full package of works required is detailed in the Statement of Requirements and Pricing Tool available via the ITT. This is includes the location information for the site of the works. Please ensure you are familiar with thelocation requirements before bidding\nThe Buyer is using Jaggaer for this procurement which means the Tender is available only in electronic form. https://homeoffice.app.jaggaer.com/\nPlease note: A guide to Jaggaer has been attached to this ITT. It refers to RFx. This a term for ITT, and is otherwise still accurate.\nThe Invitation to Tender (ITT) can be viewed from the login page by anyone. However, you need to register and login to express interest and participate in the ITT. \nBidders are required to complete the Qualification, Technical and Commercial Envelopes.\nTo Prepare and Submit an ITT Response Supplier responses can be configured within JAGGAER ONE, to do so: \nNavigate to Sourcing > ITT.\nSelect from the sub-menu items:- ITTs Open to All Suppliers\nBidders will also need to be registered on the UK Government's Central Digital Platform (Find a Tender Service). This is known as GOV.UK One Login and can be accessed at https://signin.account.gov.uk/sign-in-or-create\nFor more guidance, please see the attached document Project_20940 Instructions to Bidderse",
+    "aboveThreshold": true,
+    "awardPeriod": {
+      "endDate": "2027-01-25T23:59:59+00:00"
+    },
+    "contractTerms": {
+      "financialTerms": "30 days"
+    },
+    "description": "Leeds Conservatoire invites tenders from suitably qualified and experienced suppliers for the design, supply, limited installation and commissioning, training and support of specialist theatre, live performance, accessibility and production technology infrastructure within its principal performance venue and associated teaching spaces. The project is funded through an Office for Students (OfS) Capital Grant award and forms part of a strategic investment programme designed to enhance the student experience, graduate employability, accessibility, sustainability and operational resilience of the institution's performance infrastructure.\nThe Schools of Popular Music and Voice and Drama, also perform music and theatre events in local venues across Leeds, on varying stages with a varied level of technical facilities. It is important for these performances, that the technical infrastructure of the venues are supported by the injection of a professional level touring equipment operated by Conservatoire technical teams.",
     "documents": [
       {
-        "documentType": "biddingDocuments",
-        "format": "application/pdf",
-        "id": "A-23669",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-23669"
+        "description": "Not published",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
       },
       {
-        "datePublished": "2026-12-01T23:13:24Z",
+        "datePublished": "2026-12-02T20:11:23Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "113853-2026",
+        "id": "114393-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/113853-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/114393-2026"
       }
     ],
     "enquiryPeriod": {
-      "endDate": "2026-12-18T17:00:00+00:00"
+      "endDate": "2026-12-18T12:00:00+00:00"
     },
-    "id": "ocds-h6vhtk-07c869",
+    "id": "ocds-h6vhtk-07c9a1",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Marine patrol vessels",
-            "id": "34511100",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Survey vessels",
-            "id": "34513550",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Vessel repair services",
-            "id": "50241100",
+            "description": "Audio-visual equipment",
+            "id": "32321200",
             "scheme": "CPV"
           }
         ],
@@ -92,11 +87,29 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UK"
+            "region": "UKE"
           }
         ],
         "id": "1",
         "relatedLot": "1"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Microphones and loudspeakers",
+            "id": "32340000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKE"
+          }
+        ],
+        "id": "2",
+        "relatedLot": "2"
       }
     ],
     "legalBasis": {
@@ -104,25 +117,30 @@
       "scheme": "UKPGA",
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
+    "lotDetails": {
+      "awardCriteria": {
+        "description": "Tenderers may submit a proposal for a single, or both Lots."
+      }
+    },
     "lots": [
       {
         "awardCriteria": {
           "criteria": [
             {
-              "name": "Technical Assessment",
+              "name": "Technical",
               "numbers": [
                 {
-                  "number": 40,
+                  "number": 70,
                   "weight": "percentageExact"
                 }
               ],
               "type": "quality"
             },
             {
-              "name": "Commercial Assessment",
+              "name": "Price",
               "numbers": [
                 {
-                  "number": 60,
+                  "number": 30,
                   "weight": "percentageExact"
                 }
               ],
@@ -131,37 +149,99 @@
           ]
         },
         "contractPeriod": {
-          "endDate": "2029-12-31T23:59:59+00:00",
-          "startDate": "2027-01-04T00:00:00+00:00"
+          "endDate": "2027-04-05T23:59:59+01:00",
+          "startDate": "2027-02-08T00:00:00+00:00"
         },
-        "description": null,
+        "description": "Upgrade of existing infrastructure from traditional tungsten powered assets to the new industry standard LED lighting",
         "id": "1",
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Track Record and",
+              "type": "technical"
+            }
+          ]
+        },
         "status": "active",
         "suitability": {
           "sme": true
         },
+        "title": "LOT 1 – The Venue and Touring Lighting Infrastructure",
         "value": {
-          "amount": 40000,
-          "amountGross": 40000,
+          "amount": 330000,
+          "amountGross": 396000,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "name": "Technical",
+              "numbers": [
+                {
+                  "number": 70,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 30,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "cost"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2027-04-05T23:59:59+01:00",
+          "startDate": "2027-02-08T00:00:00+00:00"
+        },
+        "description": "Upgrade of Digital Audio Production systems, audio reinforcement and centre cluster loudspeaker",
+        "id": "2",
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Track Record and",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true
+        },
+        "title": "Digital Audio & Accessibility Infrastructure",
+        "value": {
+          "amount": 184000,
+          "amountGross": 220800,
           "currency": "GBP"
         }
       }
     ],
-    "mainProcurementCategory": "services",
+    "mainProcurementCategory": "goods",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Below threshold - open competition",
+    "procurementMethodDetails": "Open procedure",
     "status": "active",
-    "submissionMethodDetails": "https://homeoffice.app.jaggaer.com/",
+    "submissionMethodDetails": "https://in-tendhost.co.uk/educationportal/aspx/Home",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed"
+      "electronicSubmissionPolicy": "allowed",
+      "languages": [
+        "en"
+      ]
     },
     "tenderPeriod": {
-      "endDate": "2026-12-24T17:00:00+00:00"
+      "endDate": "2027-01-08T12:00:00+00:00"
     },
-    "title": "Survey and Coding Certification for BSC RHIBs",
+    "title": "LEG T225 Tender for Performance Venue, Audio, Lighting, Accessibility and Production Infrastructure",
     "value": {
-      "amount": 40000,
-      "amountGross": 40000,
+      "amount": 514000,
+      "amountGross": 616800,
       "currency": "GBP"
     }
   }
