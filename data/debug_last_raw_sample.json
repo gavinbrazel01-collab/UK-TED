@@ -1,25 +1,26 @@
 {
   "buyer": {
-    "id": "GB-UKPRN-10024962",
-    "name": "Luminate Education Group"
+    "id": "GB-PPON-PZNW-8281-MHNM",
+    "name": "Oxfordshire County Council"
   },
-  "date": "2026-12-02T20:11:23Z",
-  "id": "114393-2026",
+  "buyerID": [],
+  "date": "2026-12-03T21:29:47Z",
+  "id": "114901-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07c9a1",
+  "ocid": "ocds-h6vhtk-07cab6",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Leeds",
-        "postalCode": "LS3 1AA",
-        "region": "UKE42",
-        "streetAddress": "Leeds City College, Park Lane"
+        "locality": "Oxford",
+        "postalCode": "OX1 1ND",
+        "region": "UKJ14",
+        "streetAddress": "County Hall, New Rd"
       },
       "contactPoint": {
-        "email": "procurement@luminate.ac.uk"
+        "email": "ProcurementandContractManagement.Enquiries@Oxfordshire.gov.uk"
       },
       "details": {
         "classifications": [
@@ -29,57 +30,54 @@
             "scheme": "UK_CA_TYPE"
           }
         ],
-        "url": "https://luminate.ac.uk/"
+        "url": "http://oxfordshire.gov.uk/"
       },
-      "id": "GB-UKPRN-10024962",
+      "id": "GB-PPON-PZNW-8281-MHNM",
       "identifier": {
-        "id": "10024962",
-        "scheme": "GB-UKPRN"
+        "id": "PZNW-8281-MHNM",
+        "scheme": "GB-PPON"
       },
-      "name": "Luminate Education Group",
+      "name": "Oxfordshire County Council",
       "roles": [
         "buyer"
       ]
     }
   ],
+  "planning": {
+    "documents": [
+      {
+        "datePublished": "2026-12-03T21:29:47Z",
+        "description": "Preliminary market engagement notice on Find a Tender",
+        "documentType": "marketEngagementNotice",
+        "format": "text/html",
+        "id": "114901-2026",
+        "noticeType": "UK2",
+        "url": "https://www.find-tender.service.gov.uk/Notice/114901-2026"
+      }
+    ],
+    "milestones": [
+      {
+        "description": "Please email Procurementandcontractenquiries@oxfordshire.gov.uk if you are interested in speaking to Oxfordshire County Council about this possible future opportunity and a meeting will be arranged for you with the relevant representatives.",
+        "dueDate": "2027-01-04T23:59:59Z",
+        "id": "engagement",
+        "status": "scheduled",
+        "type": "engagement"
+      }
+    ]
+  },
   "tag": [
-    "tender"
+    "planning"
   ],
   "tender": {
     "aboveThreshold": true,
-    "awardPeriod": {
-      "endDate": "2027-01-25T23:59:59+00:00"
-    },
-    "contractTerms": {
-      "financialTerms": "30 days"
-    },
-    "description": "Leeds Conservatoire invites tenders from suitably qualified and experienced suppliers for the design, supply, limited installation and commissioning, training and support of specialist theatre, live performance, accessibility and production technology infrastructure within its principal performance venue and associated teaching spaces. The project is funded through an Office for Students (OfS) Capital Grant award and forms part of a strategic investment programme designed to enhance the student experience, graduate employability, accessibility, sustainability and operational resilience of the institution's performance infrastructure.\nThe Schools of Popular Music and Voice and Drama, also perform music and theatre events in local venues across Leeds, on varying stages with a varied level of technical facilities. It is important for these performances, that the technical infrastructure of the venues are supported by the injection of a professional level touring equipment operated by Conservatoire technical teams.",
-    "documents": [
-      {
-        "description": "Not published",
-        "documentType": "conflictOfInterest",
-        "id": "conflictOfInterest"
-      },
-      {
-        "datePublished": "2026-12-02T20:11:23Z",
-        "description": "Tender notice on Find a Tender",
-        "documentType": "tenderNotice",
-        "format": "text/html",
-        "id": "114393-2026",
-        "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/114393-2026"
-      }
-    ],
-    "enquiryPeriod": {
-      "endDate": "2026-12-18T12:00:00+00:00"
-    },
-    "id": "ocds-h6vhtk-07c9a1",
+    "description": "Oxfordshire County Council is undertaking preliminary market engagement in relation to its future arrangements for the reception, treatment and processing of garden/green waste.\nThis engagement relates only to green/garden waste treatment. Food waste treatment does not form part of this market engagement and is being considered separately.\nOCC's current food and garden waste treatment arrangements expire on 30 November 2029, with replacement arrangements therefore required from 1 December 2029.\nThe purpose of this engagement is to help OCC understand:\n•\tcurrent and future market capacity for green waste treatment;\n•\tsupplier appetite for a standalone green waste opportunity;\n•\tavailable treatment solutions, including open windrow composting and other appropriate treatment methods;\n•\tsuitable contract structures and contract durations;\n•\tthe impact of treatment location, haulage and reception arrangements on the commercial model;\n•\toptions concerning the use, operation or provision of treatment infrastructure;\n•\tappropriate approaches to managing seasonal and annual variations in green waste tonnage;\n•\tappropriate pricing and indexation mechanisms;\n•\tmobilisation requirements and timescales;\n•\topportunities for environmental improvement, carbon reduction and social value; and\n•\tany barriers to competition or other factors OCC should consider when designing a future procurement.\nThis engagement will inform OCC's development of its procurement strategy and specification. No final decision has yet been taken on the procurement or contractual model.",
+    "id": "ocds-h6vhtk-07cab6",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Audio-visual equipment",
-            "id": "32321200",
+            "description": "Refuse recycling services",
+            "id": "90514000",
             "scheme": "CPV"
           }
         ],
@@ -87,29 +85,11 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKE"
+            "region": "UKJ14"
           }
         ],
         "id": "1",
         "relatedLot": "1"
-      },
-      {
-        "additionalClassifications": [
-          {
-            "description": "Microphones and loudspeakers",
-            "id": "32340000",
-            "scheme": "CPV"
-          }
-        ],
-        "deliveryAddresses": [
-          {
-            "country": "GB",
-            "countryName": "United Kingdom",
-            "region": "UKE"
-          }
-        ],
-        "id": "2",
-        "relatedLot": "2"
       }
     ],
     "legalBasis": {
@@ -117,131 +97,27 @@
       "scheme": "UKPGA",
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
-    "lotDetails": {
-      "awardCriteria": {
-        "description": "Tenderers may submit a proposal for a single, or both Lots."
-      }
-    },
     "lots": [
       {
-        "awardCriteria": {
-          "criteria": [
-            {
-              "name": "Technical",
-              "numbers": [
-                {
-                  "number": 70,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "name": "Price",
-              "numbers": [
-                {
-                  "number": 30,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "cost"
-            }
-          ]
-        },
         "contractPeriod": {
-          "endDate": "2027-04-05T23:59:59+01:00",
-          "startDate": "2027-02-08T00:00:00+00:00"
+          "endDate": "2039-11-30T23:59:59Z",
+          "startDate": "2029-12-01T00:00:00Z"
         },
-        "description": "Upgrade of existing infrastructure from traditional tungsten powered assets to the new industry standard LED lighting",
+        "description": null,
         "id": "1",
-        "selectionCriteria": {
-          "criteria": [
-            {
-              "description": "Track Record and",
-              "type": "technical"
-            }
-          ]
-        },
-        "status": "active",
+        "status": "planning",
         "suitability": {
-          "sme": true
-        },
-        "title": "LOT 1 – The Venue and Touring Lighting Infrastructure",
-        "value": {
-          "amount": 330000,
-          "amountGross": 396000,
-          "currency": "GBP"
-        }
-      },
-      {
-        "awardCriteria": {
-          "criteria": [
-            {
-              "name": "Technical",
-              "numbers": [
-                {
-                  "number": 70,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "name": "Price",
-              "numbers": [
-                {
-                  "number": 30,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "cost"
-            }
-          ]
-        },
-        "contractPeriod": {
-          "endDate": "2027-04-05T23:59:59+01:00",
-          "startDate": "2027-02-08T00:00:00+00:00"
-        },
-        "description": "Upgrade of Digital Audio Production systems, audio reinforcement and centre cluster loudspeaker",
-        "id": "2",
-        "selectionCriteria": {
-          "criteria": [
-            {
-              "description": "Track Record and",
-              "type": "technical"
-            }
-          ]
-        },
-        "status": "active",
-        "suitability": {
-          "sme": true
-        },
-        "title": "Digital Audio & Accessibility Infrastructure",
-        "value": {
-          "amount": 184000,
-          "amountGross": 220800,
-          "currency": "GBP"
+          "sme": true,
+          "vcse": true
         }
       }
     ],
-    "mainProcurementCategory": "goods",
-    "procurementMethod": "open",
-    "procurementMethodDetails": "Open procedure",
-    "status": "active",
-    "submissionMethodDetails": "https://in-tendhost.co.uk/educationportal/aspx/Home",
-    "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed",
-      "languages": [
-        "en"
-      ]
-    },
-    "tenderPeriod": {
-      "endDate": "2027-01-08T12:00:00+00:00"
-    },
-    "title": "LEG T225 Tender for Performance Venue, Audio, Lighting, Accessibility and Production Infrastructure",
+    "mainProcurementCategory": "services",
+    "status": "planning",
+    "title": "Green/Garden Waste Treatment",
     "value": {
-      "amount": 514000,
-      "amountGross": 616800,
+      "amount": 19000000,
+      "amountGross": 22800000,
       "currency": "GBP"
     }
   }
