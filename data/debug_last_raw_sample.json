@@ -1,26 +1,26 @@
 {
   "buyer": {
-    "id": "GB-PPON-PZNW-8281-MHNM",
-    "name": "Oxfordshire County Council"
+    "id": "GB-PPON-PQRC-2343-GRQR",
+    "name": "London Borough of Harrow"
   },
   "buyerID": [],
-  "date": "2026-12-03T21:29:47Z",
-  "id": "114901-2026",
+  "date": "2026-12-04T23:09:23Z",
+  "id": "115366-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07cab6",
+  "ocid": "ocds-h6vhtk-07cbb8",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Oxford",
-        "postalCode": "OX1 1ND",
-        "region": "UKJ14",
-        "streetAddress": "County Hall, New Rd"
+        "locality": "Harrow",
+        "postalCode": "HA3 8FL",
+        "region": "UKI74",
+        "streetAddress": "Forward Drive"
       },
       "contactPoint": {
-        "email": "ProcurementandContractManagement.Enquiries@Oxfordshire.gov.uk"
+        "email": "procurement@harrow.gov.uk"
       },
       "details": {
         "classifications": [
@@ -29,55 +29,66 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ],
-        "url": "http://oxfordshire.gov.uk/"
+        ]
       },
-      "id": "GB-PPON-PZNW-8281-MHNM",
+      "id": "GB-PPON-PQRC-2343-GRQR",
       "identifier": {
-        "id": "PZNW-8281-MHNM",
+        "id": "PQRC-2343-GRQR",
         "scheme": "GB-PPON"
       },
-      "name": "Oxfordshire County Council",
+      "name": "London Borough of Harrow",
       "roles": [
         "buyer"
       ]
     }
   ],
-  "planning": {
-    "documents": [
-      {
-        "datePublished": "2026-12-03T21:29:47Z",
-        "description": "Preliminary market engagement notice on Find a Tender",
-        "documentType": "marketEngagementNotice",
-        "format": "text/html",
-        "id": "114901-2026",
-        "noticeType": "UK2",
-        "url": "https://www.find-tender.service.gov.uk/Notice/114901-2026"
-      }
-    ],
-    "milestones": [
-      {
-        "description": "Please email Procurementandcontractenquiries@oxfordshire.gov.uk if you are interested in speaking to Oxfordshire County Council about this possible future opportunity and a meeting will be arranged for you with the relevant representatives.",
-        "dueDate": "2027-01-04T23:59:59Z",
-        "id": "engagement",
-        "status": "scheduled",
-        "type": "engagement"
-      }
-    ]
-  },
   "tag": [
-    "planning"
+    "tender"
   ],
   "tender": {
     "aboveThreshold": true,
-    "description": "Oxfordshire County Council is undertaking preliminary market engagement in relation to its future arrangements for the reception, treatment and processing of garden/green waste.\nThis engagement relates only to green/garden waste treatment. Food waste treatment does not form part of this market engagement and is being considered separately.\nOCC's current food and garden waste treatment arrangements expire on 30 November 2029, with replacement arrangements therefore required from 1 December 2029.\nThe purpose of this engagement is to help OCC understand:\n•\tcurrent and future market capacity for green waste treatment;\n•\tsupplier appetite for a standalone green waste opportunity;\n•\tavailable treatment solutions, including open windrow composting and other appropriate treatment methods;\n•\tsuitable contract structures and contract durations;\n•\tthe impact of treatment location, haulage and reception arrangements on the commercial model;\n•\toptions concerning the use, operation or provision of treatment infrastructure;\n•\tappropriate approaches to managing seasonal and annual variations in green waste tonnage;\n•\tappropriate pricing and indexation mechanisms;\n•\tmobilisation requirements and timescales;\n•\topportunities for environmental improvement, carbon reduction and social value; and\n•\tany barriers to competition or other factors OCC should consider when designing a future procurement.\nThis engagement will inform OCC's development of its procurement strategy and specification. No final decision has yet been taken on the procurement or contractual model.",
-    "id": "ocds-h6vhtk-07cab6",
+    "awardPeriod": {
+      "endDate": "2027-02-15T23:59:59Z"
+    },
+    "description": "The contract is critical to ensuring that LBH continues to meet its statutory obligations as a social housing landlord, providing safe, reliable and compliant gas installations and heating systems for residents across the Borough.",
+    "documents": [
+      {
+        "description": "Not published",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
+      },
+      {
+        "description": "Please see the tender portal for details",
+        "documentType": "technicalSpecifications",
+        "id": "L-1",
+        "url": "https://procontract.due-north.com/Procurer/Advert/View?advertId=36a3598e-36f0-f111-8142-6045bdf14b1f&fromAdvertEvent=True"
+      },
+      {
+        "datePublished": "2026-12-04T23:09:23Z",
+        "description": "Tender notice on Find a Tender",
+        "documentType": "tenderNotice",
+        "format": "text/html",
+        "id": "115366-2026",
+        "noticeType": "UK4",
+        "url": "https://www.find-tender.service.gov.uk/Notice/115366-2026"
+      }
+    ],
+    "enquiryPeriod": {
+      "endDate": "2027-01-08T23:59:59Z"
+    },
+    "hasRecurrence": true,
+    "id": "ocds-h6vhtk-07cbb8",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Refuse recycling services",
-            "id": "90514000",
+            "description": "Repair and maintenance services of boilers",
+            "id": "50531100",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services of central heating",
+            "id": "50720000",
             "scheme": "CPV"
           }
         ],
@@ -85,7 +96,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKJ14"
+            "region": "UKI74"
           }
         ],
         "id": "1",
@@ -99,25 +110,99 @@
     },
     "lots": [
       {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "Please see the Tender page for details",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 30,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "Please see the Tender page for details",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 60,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Please see the Tender page for details",
+              "name": "Social Value",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
         "contractPeriod": {
-          "endDate": "2039-11-30T23:59:59Z",
-          "startDate": "2029-12-01T00:00:00Z"
+          "endDate": "2032-03-31T23:59:59+01:00",
+          "maxExtentDate": "2034-03-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
         },
         "description": null,
+        "hasRenewal": true,
         "id": "1",
-        "status": "planning",
-        "suitability": {
-          "sme": true,
-          "vcse": true
+        "renewal": {
+          "description": "To extend the duration of the contract"
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Please see the Tender page for details",
+              "type": "economic"
+            },
+            {
+              "description": "Please see the Tender page for details",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "value": {
+          "amount": 7000000,
+          "amountGross": 8400000,
+          "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
-    "status": "planning",
-    "title": "Green/Garden Waste Treatment",
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "recurrence": {
+      "dates": [
+        {
+          "startDate": "2032-01-01T23:59:59Z"
+        }
+      ]
+    },
+    "status": "active",
+    "submissionMethodDetails": "Please apply via the tender portal: https://procontract.due-north.com/Procurer/Advert/View?advertId=36a3598e-36f0-f111-8142-6045bdf14b1f&fromAdvertEvent=True",
+    "submissionTerms": {
+      "electronicSubmissionPolicy": "allowed",
+      "languages": [
+        "en"
+      ]
+    },
+    "tenderPeriod": {
+      "endDate": "2027-01-15T12:00:00Z"
+    },
+    "title": "Domestic Heating Service",
     "value": {
-      "amount": 19000000,
-      "amountGross": 22800000,
+      "amount": 7000000,
+      "amountGross": 8400000,
       "currency": "GBP"
     }
   }
