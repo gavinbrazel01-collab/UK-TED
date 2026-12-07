@@ -1,26 +1,34 @@
 {
   "buyer": {
-    "id": "GB-PPON-PQRC-2343-GRQR",
-    "name": "London Borough of Harrow"
+    "id": "GB-COH-08589470",
+    "name": "WHITE WOODS PRIMARY ACADEMY TRUST"
   },
   "buyerID": [],
-  "date": "2026-12-04T23:09:23Z",
-  "id": "115366-2026",
+  "date": "2026-12-07T17:00:59Z",
+  "id": "115815-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07cbb8",
+  "ocid": "ocds-h6vhtk-07ccc0",
   "parties": [
     {
+      "additionalIdentifiers": [
+        {
+          "id": "PCBR-1354-YVCJ",
+          "scheme": "GB-PPON"
+        }
+      ],
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Harrow",
-        "postalCode": "HA3 8FL",
-        "region": "UKI74",
-        "streetAddress": "Forward Drive"
+        "locality": "Rotherham",
+        "postalCode": "S60 2XJ",
+        "region": "UKE31",
+        "streetAddress": "The Pod Canklow Woods Primary School"
       },
       "contactPoint": {
-        "email": "procurement@harrow.gov.uk"
+        "email": "admin@wwpat.org",
+        "name": "John Dean",
+        "telephone": "+44 1709 267019"
       },
       "details": {
         "classifications": [
@@ -29,14 +37,15 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ]
+        ],
+        "url": "http://www.whitewoodsprimaryacademytrust.co.uk"
       },
-      "id": "GB-PPON-PQRC-2343-GRQR",
+      "id": "GB-COH-08589470",
       "identifier": {
-        "id": "PQRC-2343-GRQR",
-        "scheme": "GB-PPON"
+        "id": "08589470",
+        "scheme": "GB-COH"
       },
-      "name": "London Borough of Harrow",
+      "name": "WHITE WOODS PRIMARY ACADEMY TRUST",
       "roles": [
         "buyer"
       ]
@@ -48,9 +57,12 @@
   "tender": {
     "aboveThreshold": true,
     "awardPeriod": {
-      "endDate": "2027-02-15T23:59:59Z"
+      "endDate": "2027-01-28T23:59:59Z"
     },
-    "description": "The contract is critical to ensuring that LBH continues to meet its statutory obligations as a social housing landlord, providing safe, reliable and compliant gas installations and heating systems for residents across the Borough.",
+    "contractTerms": {
+      "financialTerms": "Payment will be made within 30 days of receipt of a valid and undisputed invoice, in accordance with the Trust's financial procedures and the agreed contractual payment schedule.\nAny disputed invoices will be raised with the supplier promptly and resolved in accordance with the agreed contractual arrangements."
+    },
+    "description": "White Woods Primary Academy Trust (the Trust) invites suitably qualified and experienced audit firms to submit proposals for the provision of external audit and statutory accounts preparation services.\nThe Trust is a multi-academy trust comprising 16 primary schools across Rotherham, South Yorkshire.\nThe scope of the contract includes:\nAnnual statutory external audit of the Trust's financial statements.\nRegularity assurance and associated reporting.\nPreparation of statutory accounts in accordance with the applicable Academies Accounts Direction and Charities SORP, from an appropriately analysed Trust trial balance incorporating appropriately analysed funds.\nAssociated statutory and regulatory reporting requirements.\nAttendance at relevant governance and management meetings.\nProvision of technical advice and guidance relating to the annual audit and financial reporting process.\nThe Trust is seeking to appoint a provider with demonstrable experience within the academy sector, a strong understanding of the regulatory and financial reporting requirements applicable to multi-academy trusts, and the capacity to deliver a high-quality, efficient and effective service.\nThe procurement is being undertaken using the open procedure under the Procurement Act 2023. Tenders will be evaluated against the published award criteria to determine the most advantageous tender, taking into consideration both quality and price.\nThe appointment of the external auditor is subject to approval by the Members of the Trust.\nFull details of the contract requirements, service specification, contract duration, procurement timetable, evaluation criteria and submission arrangements are provided within the Invitation to Tender documentation.",
     "documents": [
       {
         "description": "Not published",
@@ -58,45 +70,38 @@
         "id": "conflictOfInterest"
       },
       {
-        "description": "Please see the tender portal for details",
-        "documentType": "technicalSpecifications",
+        "description": "The full Invitation to Tender (ITT) and associated appendices for the provision of external audit and statutory accounts preparation services are available on the White Woods Primary Academy Trust procurement webpage.\nThe documentation includes the service specification, conditions of participation, pricing schedule, evaluation methodology, procurement timetable and tender submission instructions.\nAll prospective tenderers can access and download the documentation free of charge.",
+        "documentType": "biddingDocuments",
         "id": "L-1",
-        "url": "https://procontract.due-north.com/Procurer/Advert/View?advertId=36a3598e-36f0-f111-8142-6045bdf14b1f&fromAdvertEvent=True"
+        "url": "https://www.whitewoodsprimaryacademytrust.co.uk/procurement"
       },
       {
-        "datePublished": "2026-12-04T23:09:23Z",
+        "datePublished": "2026-12-07T17:00:59Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "115366-2026",
+        "id": "115815-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/115366-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/115815-2026"
       }
     ],
     "enquiryPeriod": {
-      "endDate": "2027-01-08T23:59:59Z"
+      "endDate": "2027-01-06T12:00:00Z"
     },
     "hasRecurrence": true,
-    "id": "ocds-h6vhtk-07cbb8",
+    "id": "WWPAT-AUDIT-2026",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Repair and maintenance services of boilers",
-            "id": "50531100",
+            "description": "Accounting services",
+            "id": "79211000",
             "scheme": "CPV"
           },
           {
-            "description": "Repair and maintenance services of central heating",
-            "id": "50720000",
+            "description": "Auditing services",
+            "id": "79212000",
             "scheme": "CPV"
-          }
-        ],
-        "deliveryAddresses": [
-          {
-            "country": "GB",
-            "countryName": "United Kingdom",
-            "region": "UKI74"
           }
         ],
         "id": "1",
@@ -108,38 +113,74 @@
       "scheme": "UKPGA",
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
+    "lotDetails": {
+      "noLotsDivisionRationale": "The Trust has considered the potential to divide the procurement into separate lots but has determined that awarding a single contract is the most appropriate approach.\nThe external audit, regularity assurance and statutory accounts preparation requirements are closely linked. Procuring these services through a single provider supports consistency in financial reporting, effective coordination, clear accountability and efficient contract management.\nThis approach is intended to reduce duplication of work, minimise administrative costs and deliver value for money across the Trust, whilst ensuring that appropriate professional independence and ethical safeguards are maintained.\nThe Trust considers that a single contract is proportionate to the nature and scope of the services required."
+    },
     "lots": [
       {
         "awardCriteria": {
           "criteria": [
             {
-              "description": "Please see the Tender page for details",
+              "description": "The evaluated price will be based on the total cost of all mandatory services over the five-year contract period, including the initial three-year term and two optional extension years, excluding VAT.\nThe price score will be calculated by dividing the lowest eligible evaluated price by the tenderer's evaluated price and multiplying by 55.\nAd hoc grant, growth and advisory rates will not form part of the evaluated price.\nOnly eligible tenders achieving the minimum quality threshold of 27 out of 45 marks will proceed to price evaluation, in accordance with the evaluation methodology detailed in Appendix B of the Invitation to Tender.",
               "name": "Price",
               "numbers": [
                 {
-                  "number": 30,
+                  "number": 55,
                   "weight": "percentageExact"
                 }
               ],
               "type": "price"
             },
             {
-              "description": "Please see the Tender page for details",
-              "name": "Quality",
+              "description": "Assessment of the tenderer's proposed audit methodology, approach to audit planning, risk assessment, delivery and quality assurance arrangements.\nThe evaluation will consider the effectiveness and robustness of the proposed approach in meeting the Trust's external audit, statutory reporting and assurance requirements.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
+              "name": "Audit methodology and quality assurance",
               "numbers": [
                 {
-                  "number": 60,
+                  "number": 15,
                   "weight": "percentageExact"
                 }
               ],
               "type": "quality"
             },
             {
-              "description": "Please see the Tender page for details",
-              "name": "Social Value",
+              "description": "Assessment of the tenderer's experience and understanding of the academy sector, including the delivery of external audit services to multi-academy trusts of comparable size and complexity.\nThe evaluation will consider the tenderer's understanding of the statutory, regulatory and financial reporting requirements applicable to academy trusts, including the Academy Trust Handbook, Academies Accounts Direction and Charities SORP.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
+              "name": "Academy sector expertise and understanding",
               "numbers": [
                 {
                   "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Assessment of the proposed audit team's qualifications, experience, expertise, resource allocation and capacity to deliver the Trust's requirements.\nThe evaluation will consider the proposed team structure, continuity of key personnel and arrangements to ensure sufficient resources are available to deliver a high-quality service within the required statutory and agreed reporting timescales.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
+              "name": "Audit team, resources and capacity",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Assessment of the tenderer's proposed approach to communication, stakeholder engagement and professional challenge throughout the audit process.\nThe evaluation will consider the effectiveness of communication with the Trust's management and governance teams, the timely reporting of audit findings and emerging issues, and the ability to provide constructive and independent professional challenge.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
+              "name": "Communication and professional challenge",
+              "numbers": [
+                {
+                  "number": 5,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Assessment of the tenderer's proposed added value and technical support available to the Trust throughout the contract period.\nThe evaluation will consider the provision of relevant technical guidance, regulatory updates, sector insights and opportunities to support continuous improvement in financial reporting, governance and financial controls, whilst maintaining appropriate auditor independence.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
+              "name": "Added value and technical support",
+              "numbers": [
+                {
+                  "number": 5,
                   "weight": "percentageExact"
                 }
               ],
@@ -148,32 +189,39 @@
           ]
         },
         "contractPeriod": {
-          "endDate": "2032-03-31T23:59:59+01:00",
-          "maxExtentDate": "2034-03-31T23:59:59+01:00",
-          "startDate": "2027-04-01T00:00:00+01:00"
+          "endDate": "2029-01-31T23:59:59Z",
+          "maxExtentDate": "2032-01-31T23:59:59Z",
+          "startDate": "2027-02-10T00:00:00Z"
         },
         "description": null,
+        "hasOptions": true,
         "hasRenewal": true,
         "id": "1",
+        "options": {
+          "description": "The Trust reserves the option to commission additional audit, assurance and associated professional services during the contract period, where these are required as a result of:\nGrowth of the Trust through the addition or transfer of academies.\nAdditional grant audits, certification and assurance requirements.\nChanges to statutory, regulatory or financial reporting requirements.\nAdditional technical accounting advice and specialist support relating to the Trust's financial reporting and audit requirements.\nAny additional services will be commissioned subject to operational requirements, satisfactory supplier performance, value for money and appropriate approval in accordance with the Trust's financial scheme of delegation.\nAdditional services will be subject to the agreed contractual pricing arrangements, applicable professional independence and ethical requirements, and compliance with the Procurement Act 2023.\nThere is no guarantee that any additional services will be commissioned during the contract period."
+        },
         "renewal": {
-          "description": "To extend the duration of the contract"
+          "description": "The initial contract term will cover three financial years ending 31 August 2027, 2028 and 2029, with the option to extend for up to two further periods of one year each:\nFirst extension: financial year ending 31 August 2030.\nSecond extension: financial year ending 31 August 2031.\nThe extensions will be at the sole discretion of the Trust and will be subject to satisfactory performance, continued value for money, annual review, appropriate governance approval and compliance with applicable statutory and regulatory requirements.\nThere is no automatic entitlement to either extension."
         },
         "selectionCriteria": {
           "criteria": [
             {
-              "description": "Please see the Tender page for details",
+              "description": "Tenderers must demonstrate that they:\nAre legally eligible and appropriately registered to undertake statutory audit services in the United Kingdom.\nMeet the applicable professional independence and ethical requirements, including the identification and management of actual or potential conflicts of interest.\nHave sufficient financial capacity and resources to deliver the required services throughout the contract period.\nCan meet the following minimum insurance requirements:\nProfessional indemnity insurance: £5 million.\nPublic liability insurance: £5 million.\nEmployers' liability insurance: £5 million, where applicable.\nTenderers are not required to hold the specified levels of insurance at the point of tender submission but must demonstrate their ability to obtain the required cover before contract award.\nThe Trust reserves the right to request proportionate supporting evidence to verify supplier declarations.\nFull details of the mandatory supplier requirements and associated declarations are provided within the Invitation to Tender documentation and Appendix A.",
               "type": "economic"
             },
             {
-              "description": "Please see the Tender page for details",
+              "description": "Tenderers must demonstrate that they have the necessary professional qualifications, statutory audit eligibility, technical competence and resources to deliver the services specified within the Invitation to Tender.\nTenderers must have sufficient capacity to deliver the required services throughout the contract period and comply with applicable professional, statutory and regulatory requirements.\nEquivalent professional qualifications and standards will be accepted where they satisfy the applicable statutory and regulatory requirements for undertaking the services.\nFull details of the mandatory requirements and supporting information are provided within the Invitation to Tender documentation and Appendix A.",
               "type": "technical"
             }
           ]
         },
         "status": "active",
+        "suitability": {
+          "sme": true
+        },
         "value": {
-          "amount": 7000000,
-          "amountGross": 8400000,
+          "amount": 254768,
+          "amountGross": 305721,
           "currency": "GBP"
         }
       }
@@ -184,12 +232,13 @@
     "recurrence": {
       "dates": [
         {
-          "startDate": "2032-01-01T23:59:59Z"
+          "startDate": "2031-12-07T23:59:59Z"
         }
       ]
     },
+    "riskDetails": "During the contract period, changes to legislation, statutory audit requirements, applicable accounting standards or Department for Education reporting and assurance requirements may materially affect the scope, complexity and delivery of the services.\nWhere the nature and impact of such changes cannot be adequately addressed within the contract at the point of award, their materialisation may jeopardise the satisfactory delivery of the contracted services.\nThe Trust may consider a contract modification under Schedule 8, paragraph 5 of the Procurement Act 2023, subject to the applicable statutory conditions being satisfied.",
     "status": "active",
-    "submissionMethodDetails": "Please apply via the tender portal: https://procontract.due-north.com/Procurer/Advert/View?advertId=36a3598e-36f0-f111-8142-6045bdf14b1f&fromAdvertEvent=True",
+    "submissionMethodDetails": "Tender documentation and submission instructions are available on the Trust's procurement webpage:\nhttps://www.whitewoodsprimaryacademytrust.co.uk/procurement/\nCompleted tenders must be submitted electronically by email to:\nj.dean@wwpat.org\nEmail subject: ITT - External Audit Services\nAll submissions must be received by the published tender submission deadline and comply with the requirements set out in the Invitation to Tender documentation.",
     "submissionTerms": {
       "electronicSubmissionPolicy": "allowed",
       "languages": [
@@ -197,12 +246,12 @@
       ]
     },
     "tenderPeriod": {
-      "endDate": "2027-01-15T12:00:00Z"
+      "endDate": "2027-01-12T12:00:00Z"
     },
-    "title": "Domestic Heating Service",
+    "title": "External Audit and Statutory Accounts Preparation Services - White Woods Primary Academy Trust",
     "value": {
-      "amount": 7000000,
-      "amountGross": 8400000,
+      "amount": 254768,
+      "amountGross": 305721,
       "currency": "GBP"
     }
   }
