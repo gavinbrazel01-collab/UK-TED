@@ -1,34 +1,27 @@
 {
   "buyer": {
-    "id": "GB-COH-08589470",
-    "name": "WHITE WOODS PRIMARY ACADEMY TRUST"
+    "id": "GB-PPON-PLRM-7846-HGLG",
+    "name": "Forestry Commission"
   },
   "buyerID": [],
-  "date": "2026-12-07T17:00:59Z",
-  "id": "115815-2026",
+  "date": "2026-12-08T16:42:12Z",
+  "id": "116312-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07ccc0",
+  "ocid": "ocds-h6vhtk-07cdd3",
   "parties": [
     {
-      "additionalIdentifiers": [
-        {
-          "id": "PCBR-1354-YVCJ",
-          "scheme": "GB-PPON"
-        }
-      ],
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Rotherham",
-        "postalCode": "S60 2XJ",
-        "region": "UKE31",
-        "streetAddress": "The Pod Canklow Woods Primary School"
+        "locality": "Bristol",
+        "postalCode": "BS16 1EJ",
+        "region": "UKK12",
+        "streetAddress": "620 Bristol Business Park"
       },
       "contactPoint": {
-        "email": "admin@wwpat.org",
-        "name": "John Dean",
-        "telephone": "+44 1709 267019"
+        "email": "commercial.services@forestryengland.uk",
+        "telephone": "0300 067 4000"
       },
       "details": {
         "classifications": [
@@ -37,15 +30,14 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ],
-        "url": "http://www.whitewoodsprimaryacademytrust.co.uk"
+        ]
       },
-      "id": "GB-COH-08589470",
+      "id": "GB-PPON-PLRM-7846-HGLG",
       "identifier": {
-        "id": "08589470",
-        "scheme": "GB-COH"
+        "id": "PLRM-7846-HGLG",
+        "scheme": "GB-PPON"
       },
-      "name": "WHITE WOODS PRIMARY ACADEMY TRUST",
+      "name": "Forestry Commission",
       "roles": [
         "buyer"
       ]
@@ -57,12 +49,13 @@
   "tender": {
     "aboveThreshold": true,
     "awardPeriod": {
-      "endDate": "2027-01-28T23:59:59Z"
+      "endDate": "2027-02-04T23:59:59Z"
     },
-    "contractTerms": {
-      "financialTerms": "Payment will be made within 30 days of receipt of a valid and undisputed invoice, in accordance with the Trust's financial procedures and the agreed contractual payment schedule.\nAny disputed invoices will be raised with the supplier promptly and resolved in accordance with the agreed contractual arrangements."
-    },
-    "description": "White Woods Primary Academy Trust (the Trust) invites suitably qualified and experienced audit firms to submit proposals for the provision of external audit and statutory accounts preparation services.\nThe Trust is a multi-academy trust comprising 16 primary schools across Rotherham, South Yorkshire.\nThe scope of the contract includes:\nAnnual statutory external audit of the Trust's financial statements.\nRegularity assurance and associated reporting.\nPreparation of statutory accounts in accordance with the applicable Academies Accounts Direction and Charities SORP, from an appropriately analysed Trust trial balance incorporating appropriately analysed funds.\nAssociated statutory and regulatory reporting requirements.\nAttendance at relevant governance and management meetings.\nProvision of technical advice and guidance relating to the annual audit and financial reporting process.\nThe Trust is seeking to appoint a provider with demonstrable experience within the academy sector, a strong understanding of the regulatory and financial reporting requirements applicable to multi-academy trusts, and the capacity to deliver a high-quality, efficient and effective service.\nThe procurement is being undertaken using the open procedure under the Procurement Act 2023. Tenders will be evaluated against the published award criteria to determine the most advantageous tender, taking into consideration both quality and price.\nThe appointment of the external auditor is subject to approval by the Members of the Trust.\nFull details of the contract requirements, service specification, contract duration, procurement timetable, evaluation criteria and submission arrangements are provided within the Invitation to Tender documentation.",
+    "coveredBy": [
+      "GPA",
+      "CPTPP"
+    ],
+    "description": "Forestry England is seeking to appoint suppliers to a multi-supplier framework agreement for the supply and delivery of aggregates and related materials to support the maintenance and improvement of forest roads, trails, cycle routes, visitor facilities and car parks across the New Forest, South Forest District. The framework is expected to operate for a period of four years.\nThe framework is divided into the following lots:\nLot 1: Supply of Hoggin\nLot 2: Supply of Path Gravel\nLot 3: Supply of Basalt (MOT Type 1)\nLot 4: Supply of Clean Rejects\nUp to four suppliers may be appointed to each lot. Suppliers may bid for one, some or all lots. Orders will typically comprise delivery of aggregate materials to Forestry England sites throughout the New Forest area.\nThe procurement is being conducted using the Open Procedure under the Procurement Act 2023. Tender documents are available electronically and interested suppliers must submit their tender through the Panacea e-procurement portal. Tenders submitted by any other method will not be accepted.",
     "documents": [
       {
         "description": "Not published",
@@ -70,42 +63,111 @@
         "id": "conflictOfInterest"
       },
       {
-        "description": "The full Invitation to Tender (ITT) and associated appendices for the provision of external audit and statutory accounts preparation services are available on the White Woods Primary Academy Trust procurement webpage.\nThe documentation includes the service specification, conditions of participation, pricing schedule, evaluation methodology, procurement timetable and tender submission instructions.\nAll prospective tenderers can access and download the documentation free of charge.",
-        "documentType": "biddingDocuments",
-        "id": "L-1",
-        "url": "https://www.whitewoodsprimaryacademytrust.co.uk/procurement"
-      },
-      {
-        "datePublished": "2026-12-07T17:00:59Z",
+        "datePublished": "2026-12-08T16:42:12Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "115815-2026",
+        "id": "116312-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/115815-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/116312-2026"
       }
     ],
     "enquiryPeriod": {
-      "endDate": "2027-01-06T12:00:00Z"
+      "endDate": "2027-01-08T17:00:00Z"
     },
-    "hasRecurrence": true,
-    "id": "WWPAT-AUDIT-2026",
+    "id": "FCCN003421",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Accounting services",
-            "id": "79211000",
+            "description": "Granules, chippings, stone powder, pebbles, gravel, broken and crushed stone, stone mixtures, sand-gravel mixtures and other aggregates",
+            "id": "14212000",
             "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKK"
           },
           {
-            "description": "Auditing services",
-            "id": "79212000",
-            "scheme": "CPV"
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKJ"
           }
         ],
         "id": "1",
         "relatedLot": "1"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Granules, chippings, stone powder, pebbles, gravel, broken and crushed stone, stone mixtures, sand-gravel mixtures and other aggregates",
+            "id": "14212000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKK"
+          },
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKJ"
+          }
+        ],
+        "id": "2",
+        "relatedLot": "2"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Granules, chippings, stone powder, pebbles, gravel, broken and crushed stone, stone mixtures, sand-gravel mixtures and other aggregates",
+            "id": "14212000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKK"
+          },
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKJ"
+          }
+        ],
+        "id": "3",
+        "relatedLot": "3"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Granules, chippings, stone powder, pebbles, gravel, broken and crushed stone, stone mixtures, sand-gravel mixtures and other aggregates",
+            "id": "14212000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKK"
+          },
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKJ"
+          }
+        ],
+        "id": "4",
+        "relatedLot": "4"
       }
     ],
     "legalBasis": {
@@ -113,145 +175,279 @@
       "scheme": "UKPGA",
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
-    "lotDetails": {
-      "noLotsDivisionRationale": "The Trust has considered the potential to divide the procurement into separate lots but has determined that awarding a single contract is the most appropriate approach.\nThe external audit, regularity assurance and statutory accounts preparation requirements are closely linked. Procuring these services through a single provider supports consistency in financial reporting, effective coordination, clear accountability and efficient contract management.\nThis approach is intended to reduce duplication of work, minimise administrative costs and deliver value for money across the Trust, whilst ensuring that appropriate professional independence and ethical safeguards are maintained.\nThe Trust considers that a single contract is proportionate to the nature and scope of the services required."
-    },
     "lots": [
       {
         "awardCriteria": {
           "criteria": [
             {
-              "description": "The evaluated price will be based on the total cost of all mandatory services over the five-year contract period, including the initial three-year term and two optional extension years, excluding VAT.\nThe price score will be calculated by dividing the lowest eligible evaluated price by the tenderer's evaluated price and multiplying by 55.\nAd hoc grant, growth and advisory rates will not form part of the evaluated price.\nOnly eligible tenders achieving the minimum quality threshold of 27 out of 45 marks will proceed to price evaluation, in accordance with the evaluation methodology detailed in Appendix B of the Invitation to Tender.",
-              "name": "Price",
+              "name": "Quality and Supply Resilience",
               "numbers": [
                 {
-                  "number": 55,
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Delivery and Customer Service",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Environmental Sustainability",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Pricing",
+              "numbers": [
+                {
+                  "number": 70,
                   "weight": "percentageExact"
                 }
               ],
               "type": "price"
-            },
-            {
-              "description": "Assessment of the tenderer's proposed audit methodology, approach to audit planning, risk assessment, delivery and quality assurance arrangements.\nThe evaluation will consider the effectiveness and robustness of the proposed approach in meeting the Trust's external audit, statutory reporting and assurance requirements.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
-              "name": "Audit methodology and quality assurance",
-              "numbers": [
-                {
-                  "number": 15,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Assessment of the tenderer's experience and understanding of the academy sector, including the delivery of external audit services to multi-academy trusts of comparable size and complexity.\nThe evaluation will consider the tenderer's understanding of the statutory, regulatory and financial reporting requirements applicable to academy trusts, including the Academy Trust Handbook, Academies Accounts Direction and Charities SORP.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
-              "name": "Academy sector expertise and understanding",
-              "numbers": [
-                {
-                  "number": 10,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Assessment of the proposed audit team's qualifications, experience, expertise, resource allocation and capacity to deliver the Trust's requirements.\nThe evaluation will consider the proposed team structure, continuity of key personnel and arrangements to ensure sufficient resources are available to deliver a high-quality service within the required statutory and agreed reporting timescales.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
-              "name": "Audit team, resources and capacity",
-              "numbers": [
-                {
-                  "number": 10,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Assessment of the tenderer's proposed approach to communication, stakeholder engagement and professional challenge throughout the audit process.\nThe evaluation will consider the effectiveness of communication with the Trust's management and governance teams, the timely reporting of audit findings and emerging issues, and the ability to provide constructive and independent professional challenge.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
-              "name": "Communication and professional challenge",
-              "numbers": [
-                {
-                  "number": 5,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Assessment of the tenderer's proposed added value and technical support available to the Trust throughout the contract period.\nThe evaluation will consider the provision of relevant technical guidance, regulatory updates, sector insights and opportunities to support continuous improvement in financial reporting, governance and financial controls, whilst maintaining appropriate auditor independence.\nResponses will be assessed using the published quality scoring methodology and descriptors detailed in Appendix B of the Invitation to Tender.",
-              "name": "Added value and technical support",
-              "numbers": [
-                {
-                  "number": 5,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
             }
           ]
         },
         "contractPeriod": {
-          "endDate": "2029-01-31T23:59:59Z",
-          "maxExtentDate": "2032-01-31T23:59:59Z",
-          "startDate": "2027-02-10T00:00:00Z"
+          "endDate": "2031-02-21T23:59:59Z",
+          "startDate": "2027-02-22T00:00:00Z"
         },
-        "description": null,
-        "hasOptions": true,
-        "hasRenewal": true,
+        "description": "Hoggin Specification\nFor hoggin surfaced car parks, the imported surfacing material shall comprise a naturally occurring gravel-clay hoggin.\nThe material shall be derived from naturally occurring fluvial sand and gravel deposits and shall comprise a well-graded nominal 0/40 mm aggregate containing a proportion of coarse aggregate, sand and fines capable of forming a stable compacted surface.\nSee specification for full details.",
         "id": "1",
-        "options": {
-          "description": "The Trust reserves the option to commission additional audit, assurance and associated professional services during the contract period, where these are required as a result of:\nGrowth of the Trust through the addition or transfer of academies.\nAdditional grant audits, certification and assurance requirements.\nChanges to statutory, regulatory or financial reporting requirements.\nAdditional technical accounting advice and specialist support relating to the Trust's financial reporting and audit requirements.\nAny additional services will be commissioned subject to operational requirements, satisfactory supplier performance, value for money and appropriate approval in accordance with the Trust's financial scheme of delegation.\nAdditional services will be subject to the agreed contractual pricing arrangements, applicable professional independence and ethical requirements, and compliance with the Procurement Act 2023.\nThere is no guarantee that any additional services will be commissioned during the contract period."
-        },
-        "renewal": {
-          "description": "The initial contract term will cover three financial years ending 31 August 2027, 2028 and 2029, with the option to extend for up to two further periods of one year each:\nFirst extension: financial year ending 31 August 2030.\nSecond extension: financial year ending 31 August 2031.\nThe extensions will be at the sole discretion of the Trust and will be subject to satisfactory performance, continued value for money, annual review, appropriate governance approval and compliance with applicable statutory and regulatory requirements.\nThere is no automatic entitlement to either extension."
-        },
-        "selectionCriteria": {
-          "criteria": [
-            {
-              "description": "Tenderers must demonstrate that they:\nAre legally eligible and appropriately registered to undertake statutory audit services in the United Kingdom.\nMeet the applicable professional independence and ethical requirements, including the identification and management of actual or potential conflicts of interest.\nHave sufficient financial capacity and resources to deliver the required services throughout the contract period.\nCan meet the following minimum insurance requirements:\nProfessional indemnity insurance: £5 million.\nPublic liability insurance: £5 million.\nEmployers' liability insurance: £5 million, where applicable.\nTenderers are not required to hold the specified levels of insurance at the point of tender submission but must demonstrate their ability to obtain the required cover before contract award.\nThe Trust reserves the right to request proportionate supporting evidence to verify supplier declarations.\nFull details of the mandatory supplier requirements and associated declarations are provided within the Invitation to Tender documentation and Appendix A.",
-              "type": "economic"
-            },
-            {
-              "description": "Tenderers must demonstrate that they have the necessary professional qualifications, statutory audit eligibility, technical competence and resources to deliver the services specified within the Invitation to Tender.\nTenderers must have sufficient capacity to deliver the required services throughout the contract period and comply with applicable professional, statutory and regulatory requirements.\nEquivalent professional qualifications and standards will be accepted where they satisfy the applicable statutory and regulatory requirements for undertaking the services.\nFull details of the mandatory requirements and supporting information are provided within the Invitation to Tender documentation and Appendix A.",
-              "type": "technical"
-            }
-          ]
-        },
         "status": "active",
         "suitability": {
           "sme": true
         },
+        "title": "Supply of hoggin",
         "value": {
-          "amount": 254768,
-          "amountGross": 305721,
+          "amountGross": 120000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "name": "Quality and Supply Resilience",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Delivery and Customer Service",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Environmental Sustainability",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Pricing",
+              "numbers": [
+                {
+                  "number": 70,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2031-02-21T23:59:59Z",
+          "startDate": "2027-02-22T00:00:00Z"
+        },
+        "description": "The material shall be derived from naturally occurring fluvial sand and gravel deposits and shall comprise a well-graded nominal 0/20 mm aggregate containing a proportion of coarse aggregate, sand and fines capable of forming a stable compacted surface. See specification for full details.",
+        "id": "2",
+        "status": "active",
+        "suitability": {
+          "sme": true
+        },
+        "title": "Supply of path gravel",
+        "value": {
+          "amountGross": 140000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "name": "Quality and Supply Resilience",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Delivery and Customer Service",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Environmental Sustainability",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Pricing",
+              "numbers": [
+                {
+                  "number": 70,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2031-02-21T23:59:59Z",
+          "startDate": "2027-02-22T00:00:00Z"
+        },
+        "description": "For Basalt car parks the material shall comprise a Type 1 unbound granular mixture manufactured from crushed basalt aggregate and shall comply with the requirements of CC 201 Pavement Foundation Construction. Standards For Highways CC 201.\nSee specification for full details.",
+        "id": "3",
+        "status": "active",
+        "suitability": {
+          "sme": true
+        },
+        "title": "Supply of Basalt",
+        "value": {
+          "amountGross": 80000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "name": "Quality and Supply Resilience",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Delivery and Customer Service",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Environmental Sustainability",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Pricing",
+              "numbers": [
+                {
+                  "number": 70,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2031-02-21T23:59:59Z",
+          "startDate": "2027-02-22T00:00:00Z"
+        },
+        "description": "The material shall comprise clean quarry reject aggregate derived from the processing of naturally occurring stone. The material shall be free from vegetation, roots, timber, topsoil, clay, organic matter, contaminants and other deleterious materials. The material shall be suitable for compaction to form a stable and durable surface. The Supplier shall provide details of the source and grading of the material upon request prior to delivery.",
+        "id": "4",
+        "status": "active",
+        "suitability": {
+          "sme": true
+        },
+        "title": "Supply of clean rejects",
+        "value": {
+          "amountGross": 60000.0,
           "currency": "GBP"
         }
       }
     ],
-    "mainProcurementCategory": "services",
+    "mainProcurementCategory": "goods",
     "procurementMethod": "open",
     "procurementMethodDetails": "Open procedure",
-    "recurrence": {
-      "dates": [
-        {
-          "startDate": "2031-12-07T23:59:59Z"
-        }
-      ]
-    },
-    "riskDetails": "During the contract period, changes to legislation, statutory audit requirements, applicable accounting standards or Department for Education reporting and assurance requirements may materially affect the scope, complexity and delivery of the services.\nWhere the nature and impact of such changes cannot be adequately addressed within the contract at the point of award, their materialisation may jeopardise the satisfactory delivery of the contracted services.\nThe Trust may consider a contract modification under Schedule 8, paragraph 5 of the Procurement Act 2023, subject to the applicable statutory conditions being satisfied.",
     "status": "active",
-    "submissionMethodDetails": "Tender documentation and submission instructions are available on the Trust's procurement webpage:\nhttps://www.whitewoodsprimaryacademytrust.co.uk/procurement/\nCompleted tenders must be submitted electronically by email to:\nj.dean@wwpat.org\nEmail subject: ITT - External Audit Services\nAll submissions must be received by the published tender submission deadline and comply with the requirements set out in the Invitation to Tender documentation.",
+    "submissionMethodDetails": "https://app.panacea-software.com/ForestryCommission/eRFX-Suppliers/OpenReq.aspx?requirementId=cc1a34eb-4d8f-45c2-81e2-6948f98e744e",
     "submissionTerms": {
       "electronicSubmissionPolicy": "allowed",
       "languages": [
         "en"
       ]
     },
-    "tenderPeriod": {
-      "endDate": "2027-01-12T12:00:00Z"
+    "techniques": {
+      "frameworkAgreement": {
+        "description": "Orders are direct awarded for each Lot following the awards without re-opening competition process defined in Framework Agreement Clause 4.2.\nIn the event the first placed Supplier:\n• is unable to complete the order,\n• does not submit a quotation in accordance with the Framework Price List, or\n• declines to quote\nthe work is awarded to the second placed Supplier on the relevant framework lot, this process then continues for the third & fourth placed suppliers.",
+        "maximumParticipants": 4,
+        "method": "withoutReopeningCompetition",
+        "type": "closed"
+      },
+      "hasFrameworkAgreement": true
     },
-    "title": "External Audit and Statutory Accounts Preparation Services - White Woods Primary Academy Trust",
+    "tenderPeriod": {
+      "endDate": "2027-01-14T12:00:00Z"
+    },
+    "title": "Aggregates & Material Supply Framework - New Forest, South Forest District",
     "value": {
-      "amount": 254768,
-      "amountGross": 305721,
+      "amount": 320000.0,
+      "amountGross": 400000.0,
       "currency": "GBP"
     }
   }
