@@ -1,28 +1,26 @@
 {
   "buyer": {
-    "id": "GB-PPON-PNMP-1789-RLBG",
-    "name": "Financial Services Compensation Scheme"
+    "id": "GB-PPON-PVGZ-2679-RJTL",
+    "name": "Barcud Shared Services"
   },
-  "buyerID": [],
-  "date": "2026-12-09T18:18:59Z",
-  "id": "116834-2026",
+  "date": "2026-12-10T19:53:21Z",
+  "id": "117358-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07cee3",
+  "ocid": "ocds-h6vhtk-06f9ca",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "London",
-        "postalCode": "EC3A 7AW",
-        "region": "UKI31",
-        "streetAddress": "5th Floor, The St Botolph Building, 138-139 Houndsditch"
+        "locality": "Cardiff",
+        "postalCode": "CF24 2SA",
+        "region": "UKL22",
+        "streetAddress": "2 Alexandra Gate Ffordd Pengam"
       },
       "contactPoint": {
-        "email": "Procurement@fscs.org.uk",
-        "name": "Jean Mutudza",
-        "telephone": "0207 375 8175"
+        "email": "procurement@barcudsharedservices.org.uk",
+        "name": "Danielle Davies"
       },
       "details": {
         "classifications": [
@@ -30,57 +28,247 @@
             "description": "Public undertaking",
             "id": "publicUndertaking",
             "scheme": "UK_CA_TYPE"
+          },
+          {
+            "description": "Welsh devolved regulations apply",
+            "id": "GB-WLS",
+            "scheme": "UK_CA_DEVOLVED_REGULATIONS"
+          }
+        ],
+        "url": "https://www.barcudsharedservices.org.uk/"
+      },
+      "id": "GB-PPON-PVGZ-2679-RJTL",
+      "identifier": {
+        "id": "PVGZ-2679-RJTL",
+        "scheme": "GB-PPON"
+      },
+      "name": "Barcud Shared Services",
+      "roles": [
+        "buyer"
+      ]
+    },
+    {
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "cwmbran",
+        "postalCode": "NP44 3AB",
+        "region": "UKL16",
+        "streetAddress": "Ty Bron Afon"
+      },
+      "contactPoint": {
+        "email": "procurement@barcudsharedservices.org.uk"
+      },
+      "details": {
+        "classifications": [
+          {
+            "description": "Public undertaking",
+            "id": "publicUndertaking",
+            "scheme": "UK_CA_TYPE"
+          },
+          {
+            "description": "Welsh devolved regulations apply",
+            "id": "GB-WLS",
+            "scheme": "UK_CA_DEVOLVED_REGULATIONS"
           }
         ]
       },
-      "id": "GB-PPON-PNMP-1789-RLBG",
+      "id": "GB-PPON-PXNR-8684-VBLL",
       "identifier": {
-        "id": "PNMP-1789-RLBG",
+        "id": "PXNR-8684-VBLL",
         "scheme": "GB-PPON"
       },
-      "name": "Financial Services Compensation Scheme",
+      "name": "Bron Afon Community Housing Limited ",
       "roles": [
         "buyer"
       ]
     }
   ],
   "tag": [
-    "tender"
+    "tenderUpdate"
   ],
   "tender": {
-    "aboveThreshold": false,
-    "description": "The Financial Services Compensation Scheme Limited (“FSCS”) seeks a secure, enterprise-grade Legal Large Language Model (“Legal LLM”) solution for its Legal and Recoveries teams. \nThe procurement covers licences, implementation, configuration, agreed integrations, training, support, maintenance and account management. Suppliers must distinguish core functionality and charges from optional modules, premium features and other additional costs. \nThe solution will support, not replace, professional judgement. Outputs and activities remain subject to appropriate human oversight, verification and approval. \nThe Contract for the provision of Services will be for a maximum term of 2 years.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-London:-Information-technology-services./2MTKJ2NEP8\nTo respond to this opportunity, please click here: \nhttps://www.delta-esourcing.com/respond/2MTKJ2NEP8",
+    "aboveThreshold": true,
+    "amendments": [
+      {
+        "description": "Additional documents: Tender clarification document ",
+        "id": "117358-2026"
+      }
+    ],
+    "awardPeriod": {
+      "endDate": "2027-03-15T23:59:59+00:00"
+    },
+    "description": "Bron Afon Community Housing intends to establish an open framework scheme for the provision of additional contractor capacity and specialist support to its Direct Labour Organisation (DLO). The framework will support Bron Afon's in-house DLO function and is not intended to replace or fully outsource that function.\nThe procurement is divided into nine Lots covering General Repairs; Gas, Heating & Plumbing Repairs including Out of Hours; Heating Installations; Roofing Repairs; Highway Works; Doors & Windows (Glazing); Drainage & Groundworks; External Garden Works; and Whole House Refurbishment.\nThe open framework scheme will operate for a maximum period of 8 years and will be reopened through the award of successive frameworks on substantially the same terms in accordance with section 49 of the Procurement Act 2023. Appointment to the framework does not guarantee any minimum volume or value of work.",
     "documents": [
       {
+        "description": "Appendix 1 - Foundation Questions",
         "documentType": "biddingDocuments",
-        "id": "L-1094326409",
-        "url": "https://www.delta-esourcing.com/"
+        "id": "L-25",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385845"
       },
       {
-        "documentType": "technicalSpecifications",
-        "id": "L-1094326446",
-        "url": "https://www.delta-esourcing.com/"
+        "description": "Appendix 2 - Quality Questions - All Lots",
+        "documentType": "biddingDocuments",
+        "id": "L-26",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385846"
       },
       {
-        "datePublished": "2026-12-09T18:18:59Z",
+        "description": "Appendix 2.1 Community Benefits Guidance Menu",
+        "documentType": "biddingDocuments",
+        "id": "L-27",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385847"
+      },
+      {
+        "description": "Appendix 2.1.1 - Lot 1 General Repairs Questions",
+        "documentType": "biddingDocuments",
+        "id": "L-28",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385848"
+      },
+      {
+        "description": "Appendix 2.1.2 –  Lot 2 Gas, Heating & Plumbing Repairs (inc OOH) Questions",
+        "documentType": "biddingDocuments",
+        "id": "L-29",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385849"
+      },
+      {
+        "description": "Appendix 2.1.3 –  Lot 3 Heating Installations Questions",
+        "documentType": "biddingDocuments",
+        "id": "L-30",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385850"
+      },
+      {
+        "description": "Appendix 2.1.4 –  Lot 4 Roofing Repairs Questions",
+        "documentType": "biddingDocuments",
+        "id": "L-31",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385851"
+      },
+      {
+        "description": "Appendix 2.1.5 – Lot 5 Highway works",
+        "documentType": "biddingDocuments",
+        "id": "L-32",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385852"
+      },
+      {
+        "description": "Appendix 2.1.6 –  Lot 6 Doors & Windows (Glazing)",
+        "documentType": "biddingDocuments",
+        "id": "L-33",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385853"
+      },
+      {
+        "description": "Appendix 2.1.7 – Lot 7 Drainage & Groundworks",
+        "documentType": "biddingDocuments",
+        "id": "L-34",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385854"
+      },
+      {
+        "description": "Appendix 2.1.8 – Lot 8 External Garden Works",
+        "documentType": "biddingDocuments",
+        "id": "L-35",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385855"
+      },
+      {
+        "description": "Appendix 2.1.9 – Lot 9 Whole House Refurbishment",
+        "documentType": "biddingDocuments",
+        "id": "L-36",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385857"
+      },
+      {
+        "description": "Appendix 3 - Price Schedule Lots 1-9",
+        "documentType": "biddingDocuments",
+        "id": "L-37",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385858"
+      },
+      {
+        "description": "ITT - DLO Support Framework",
+        "documentType": "biddingDocuments",
+        "id": "L-38",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385859"
+      },
+      {
+        "description": "Appendix 4 - Zip File Specifications Lot 1-9",
+        "documentType": "biddingDocuments",
+        "id": "L-40",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=385861"
+      },
+      {
+        "description": "Invitation to Tender",
+        "documentType": "biddingDocuments",
+        "id": "L-41",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=386342"
+      },
+      {
+        "description": "Updated ITT Version 2",
+        "documentType": "biddingDocuments",
+        "id": "L-42",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=388356"
+      },
+      {
+        "description": "Appendix 3 - Updated Price Schedule ",
+        "documentType": "biddingDocuments",
+        "id": "L-43",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=388599"
+      },
+      {
+        "description": "Appendix 4.11 BA Lettable Standard for Empty Homes",
+        "documentType": "biddingDocuments",
+        "id": "L-44",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=388600"
+      },
+      {
+        "description": "Appendix 5 - Draft DLO Framework Agreement",
+        "documentType": "biddingDocuments",
+        "id": "L-45",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=388601"
+      },
+      {
+        "description": "Appendix 3 - Version 3 Pricing Schedule",
+        "documentType": "biddingDocuments",
+        "id": "L-46",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=389103"
+      },
+      {
+        "description": "Appendix 2 - Version 2 Quality Questions - All Lots",
+        "documentType": "biddingDocuments",
+        "id": "L-47",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=389104"
+      },
+      {
+        "description": "Tender clarification consolidated document up till 9/12/26",
+        "documentType": "biddingDocuments",
+        "id": "L-48",
+        "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=389422"
+      },
+      {
+        "description": "Not published",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
+      },
+      {
+        "datePublished": "2026-12-10T19:53:21Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "116834-2026",
+        "id": "117358-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/116834-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/117358-2026"
       }
     ],
     "enquiryPeriod": {
-      "endDate": "2027-01-08T12:00:00+00:00"
+      "endDate": "2026-12-18T16:00:00+00:00"
     },
-    "id": "FSCS586",
+    "hasRecurrence": true,
+    "id": "BAF26028",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Information technology services",
-            "id": "72222300",
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
             "scheme": "CPV"
           }
         ],
@@ -88,11 +276,195 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKI"
+            "region": "UK"
           }
         ],
         "id": "1",
         "relatedLot": "1"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "2",
+        "relatedLot": "2"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "3",
+        "relatedLot": "3"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "4",
+        "relatedLot": "4"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "5",
+        "relatedLot": "5"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "6",
+        "relatedLot": "6"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "7",
+        "relatedLot": "7"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "9",
+        "relatedLot": "9"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Construction work",
+            "id": "45000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Repair and maintenance services",
+            "id": "50000000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "10",
+        "relatedLot": "10"
       }
     ],
     "legalBasis": {
@@ -100,64 +472,605 @@
       "scheme": "UKPGA",
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
+    "lotDetails": {
+      "awardCriteria": {
+        "description": "Tenderers may submit tenders for any number of Lots but may be appointed to a maximum of two Lots. Tenderers bidding for more than two Lots must rank the Lots in order of preference. Where a Tenderer achieves an appointable position on more than two Lots, it will be appointed to its two highest-preference Lots on which it achieved an appointable position. It will then be removed from consideration for further Lots and the next highest-ranked eligible Tenderer will be considered, subject to the same two-Lot restriction."
+      }
+    },
     "lots": [
       {
         "awardCriteria": {
           "criteria": [
             {
-              "description": "Quality and Terms",
-              "name": "Technical Quality",
+              "description": "Costing Element",
+              "name": "Cost",
               "numbers": [
                 {
-                  "number": 70,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Price",
-              "name": "Total Price",
-              "numbers": [
-                {
-                  "number": 30,
+                  "number": 70.0,
                   "weight": "percentageExact"
                 }
               ],
               "type": "cost"
+            },
+            {
+              "description": "Quality Element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
             }
           ]
         },
         "contractPeriod": {
-          "endDate": "2029-03-30T23:59:59+01:00",
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-31T23:59:59+01:00",
           "startDate": "2027-04-01T00:00:00+01:00"
         },
-        "description": null,
+        "description": "This is Lot 1 but due to error in previous tender notice, we are unable to change this. Provision of general repairs and maintenance works to provide additional capacity and support to Bron Afon Community Housing's Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
         "id": "1",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened at least once during the first 3 years through the award of a successive framework on substantially the same terms. Bron Afon may reopen the scheme at further intervals, provided that each successive framework is awarded within 5 years of the previous framework and the overall scheme does not exceed 8 years."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Legal and financial capacity conditions of participation:\n Tenderers must satisfy the legal, economic and financial standing requirements set out in the procurement documents and complete the relevant foundation questions on a pass/fail basis. Evidence may be requested from successful tenderers before contract award. Reliance on other entities, consortium arrangements and subcontracting are permitted, subject to the requirements of the procurement documents.",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate the technical and professional ability, experience, resources, competence and appropriate qualifications necessary to deliver gas, heating and plumbing repair and maintenance works, including out-of-hours services. Equivalent qualifications, accreditations and standards will be accepted where they demonstrate an equivalent level of competence and assurance.",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "title": "General Repairs",
+        "value": {
+          "amount": 1666666.67,
+          "amountGross": 2000000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "Pricing element",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 70.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "quality element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
+        },
+        "description": "Provision of Gas, Heating & Plumbing Repairs to provide additional capacity and specialist support to Bron Afon Community Housing’s Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
+        "id": "2",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened at least once during the first 3 years through the award of a successive framework on substantially the same terms. Bron Afon may reopen the scheme at further intervals, provided that each successive framework is awarded within 5 years of the previous framework and the overall scheme does not exceed 8 years."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Tenderers must satisfy the legal, economic and financial standing requirements set out in the procurement documents and complete the relevant foundation questions on a pass/fail basis. Evidence may be requested from successful tenderers before contract award. Reliance on other entities, consortium arrangements and subcontracting are permitted, subject to the requirements of the procurement documents.",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate the technical and professional ability, experience, resources, competence and appropriate qualifications necessary to deliver heating installation works. Equivalent qualifications, accreditations and standards will be accepted where they demonstrate an equivalent level of competence and assurance.",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "title": "Gas, Heating & Plumbing Repairs (inc OOH)",
+        "value": {
+          "amount": 3800000.0,
+          "amountGross": 4560000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "pricing element",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 70.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "Quality element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
+        },
+        "description": "Provision of Heating Installations works to provide additional capacity and specialist support to Bron Afon Community Housing’s Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
+        "id": "3",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened at least once during the first 3 years through the award of a successive framework on substantially the same terms. Bron Afon may reopen the scheme at further intervals, provided that each successive framework is awarded within 5 years of the previous framework and the overall scheme does not exceed 8 years."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Tenderers must satisfy the legal, economic and financial standing requirements set out in the procurement documents and complete the relevant foundation questions on a pass/fail basis. Evidence may be requested from successful tenderers before contract award. Reliance on other entities, consortium arrangements and subcontracting are permitted, subject to the requirements of the procurement documents.",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate the technical and professional ability, experience, resources, competence and appropriate qualifications necessary to deliver roofing repair and maintenance works. Equivalent qualifications, accreditations and standards will be accepted where they demonstrate an equivalent level of competence and assurance.",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "title": "Heating Installations",
+        "value": {
+          "amount": 6433333.33,
+          "amountGross": 7720000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "pricing element",
+              "name": "Pricing",
+              "numbers": [
+                {
+                  "number": 70.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "Quality element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
+        },
+        "description": "Provision of Roofing Repairs to provide additional capacity and specialist support to Bron Afon Community Housing’s Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
+        "id": "4",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened at least once during the first 3 years through the award of a successive framework on substantially the same terms. Bron Afon may reopen the scheme at further intervals, provided that each successive framework is awarded within 5 years of the previous framework and the overall scheme does not exceed 8 years."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Tenderers must satisfy the legal, economic and financial standing requirements set out in the procurement documents and complete the relevant foundation questions on a pass/fail basis. Evidence may be requested from successful tenderers before contract award. Reliance on other entities, consortium arrangements and subcontracting are permitted, subject to the requirements of the procurement documents",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate the technical and professional ability, experience, resources, competence and appropriate qualifications necessary to deliver highway works. Equivalent qualifications, accreditations and standards will be accepted where they demonstrate an equivalent level of competence and assurance.",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "title": "Roofing Repairs",
+        "value": {
+          "amount": 500000.0,
+          "amountGross": 600000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "pricing element",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 70.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "quality element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
+        },
+        "description": "Provision of Highway Works, including associated repairs and maintenance, to provide additional capacity and specialist support to Bron Afon Community Housing’s Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
+        "id": "5",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened at least once during the first 3 years through the award of a successive framework on substantially the same terms. Bron Afon may reopen the scheme at further intervals, provided that each successive framework is awarded within 5 years of the previous framework and the overall scheme does not exceed 8 years."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Tenderers must satisfy the legal, economic and financial standing requirements set out in the procurement documents and complete the relevant foundation questions on a pass/fail basis. Evidence may be requested from successful tenderers before contract award. Reliance on other entities, consortium arrangements and subcontracting are permitted, subject to the requirements of the procurement documents.",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate the technical and professional ability, experience, resources, competence and appropriate qualifications necessary to deliver door, window and glazing works, including associated repairs and maintenance. Equivalent qualifications, accreditations and standards will be accepted where they demonstrate an equivalent level of competence and assurance.",
+              "type": "technical"
+            }
+          ]
+        },
         "status": "active",
         "suitability": {
           "sme": true
         },
+        "title": "Highway Works",
         "value": {
-          "amountGross": 210000.0,
+          "amount": 1666666.67,
+          "amountGross": 2000000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "pricing element",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 70.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "quality element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2029-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-01T23:59:59+00:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
+        },
+        "description": "Provision of Doors & Windows (Glazing) works, to provide additional capacity and specialist support to Bron Afon Community Housing’s Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
+        "id": "6",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened at least once during the first 3 years through the award of a successive framework on substantially the same terms. Bron Afon may reopen the scheme at further intervals, provided that each successive framework is awarded within 5 years of the previous framework and the overall scheme does not exceed 8 years."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Tenderers must satisfy the legal, economic and financial standing requirements set out in the procurement documents and complete the relevant foundation questions on a pass/fail basis. Evidence may be requested from successful tenderers before contract award. Reliance on other entities, consortium arrangements and subcontracting are permitted, subject to the requirements of the procurement documents.",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate the technical and professional ability, experience, resources, competence and appropriate qualifications necessary to deliver drainage and groundworks, including associated repair and maintenance works. Equivalent qualifications, accreditations and standards will be accepted where they demonstrate an equivalent level of competence and assurance.",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "title": "Doors & Windows (Glazing)",
+        "value": {
+          "amount": 1880000.0,
+          "amountGross": 2256000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "Pricing element",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 70.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "quality element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
+        },
+        "description": "Provision of Drainage & Groundworks, including associated landscaping, maintenance and improvement works, to provide additional capacity and specialist support to Bron Afon Community Housing’s Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
+        "id": "7",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened at least once during the first 3 years through the award of a successive framework on substantially the same terms. Bron Afon may reopen the scheme at further intervals, provided that each successive framework is awarded within 5 years of the previous framework and the overall scheme does not exceed 8 years."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Tenderers must satisfy the legal, economic and financial standing requirements set out in the procurement documents and complete the relevant foundation questions on a pass/fail basis. Evidence may be requested from successful tenderers before contract award. Reliance on other entities, consortium arrangements and subcontracting are permitted, subject to the requirements of the procurement documents.",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate the technical and professional ability, experience, resources, competence and appropriate qualifications necessary to deliver external garden works, including associated landscaping, maintenance and improvement works. Equivalent qualifications, accreditations and standards will be accepted where they demonstrate an equivalent level of competence and assurance.",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "title": "Drainage & Groundworks",
+        "value": {
+          "amount": 933333.33,
+          "amountGross": 1120000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "Pricing element",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 70.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "Quality element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
+        },
+        "description": "Provision of whole house refurbishment works, including associated repair, replacement and improvement works, to provide additional capacity and specialist support to Bron Afon Community Housing’s Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
+        "id": "9",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened at least once during the first 3 years through the award of a successive framework on substantially the same terms. Bron Afon may reopen the scheme at further intervals, provided that each successive framework is awarded within 5 years of the previous framework and the overall scheme does not exceed 8 years."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Tenderers must satisfy the legal, economic and financial standing requirements set out in the procurement documents and complete the relevant foundation questions on a pass/fail basis. Evidence may be requested from successful tenderers before contract award. Reliance on other entities, consortium arrangements and subcontracting are permitted, subject to the requirements of the procurement documents.",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate the technical and professional ability, experience, resources, competence and appropriate qualifications necessary to deliver whole house refurbishment works. Equivalent qualifications, accreditations and standards will be accepted where they demonstrate an equivalent level of competence and assurance.",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "title": "External Garden Works",
+        "value": {
+          "amount": 4000000.0,
+          "amountGross": 4800000.0,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "pricing element",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 70.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "Quality element",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2035-03-31T23:59:59+01:00",
+          "startDate": "2027-04-01T00:00:00+01:00"
+        },
+        "description": "Provision of Whole House Refurbishment works to provide additional capacity and support to Bron Afon Community Housing's Direct Labour Organisation (DLO), as required.",
+        "hasRenewal": true,
+        "id": "10",
+        "renewal": {
+          "description": "The framework forms part of an open framework scheme with a maximum overall duration of 8 years. The scheme will be reopened in accordance with the Procurement Act 2023 through the award of successive frameworks on substantially the same terms."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Refer to ITT",
+              "type": "economic"
+            },
+            {
+              "description": "Refer to ITT",
+              "type": "technical"
+            }
+          ]
+        },
+        "status": "active",
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "title": "Whole House Refurbishment",
+        "value": {
+          "amount": 13333333.33,
+          "amountGross": 16000000.0,
           "currency": "GBP"
         }
       }
     ],
-    "mainProcurementCategory": "services",
+    "mainProcurementCategory": "works",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Below threshold - open competition",
+    "procurementMethodDetails": "Open procedure",
+    "recurrence": {
+      "dates": [
+        {
+          "startDate": "2029-09-01T23:59:59+01:00"
+        }
+      ]
+    },
     "status": "active",
-    "submissionMethodDetails": "https://www.delta-esourcing.com/respond/2MTKJ2NEP8",
+    "submissionMethodDetails": "https://www.sell2wales.gov.wales/\nPlease upload submissions to sell2wales",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed"
+      "electronicSubmissionPolicy": "allowed",
+      "languages": [
+        "en"
+      ]
+    },
+    "techniques": {
+      "frameworkAgreement": {
+        "description": "Suppliers will be appointed to individual Lots following evaluation in accordance with the published award criteria. Tenderers may bid for any number of Lots but may be appointed to a maximum of two Lots.\nWhere more than one supplier is appointed to a Lot, Call-Off Contracts will generally be allocated on a rotational basis. Bron Afon is not obliged to allocate work on a strict rotational basis and may reduce, suspend or withhold allocations where a Framework Supplier is not achieving the required Key Performance Indicators.\nAppointment to the framework does not guarantee any minimum level of work, spend or number of Call-Off Contracts. Prices and rates will be determined in accordance with the relevant framework tender and pricing documents.",
+        "isOpenFrameworkScheme": true,
+        "method": "withoutReopeningCompetition",
+        "openFrameworkSchemeEndDate": "2035-03-31T23:59:59+01:00",
+        "type": "closed"
+      },
+      "hasFrameworkAgreement": true
     },
     "tenderPeriod": {
-      "endDate": "2027-01-19T12:00:00+00:00"
+      "endDate": "2027-01-08T12:00:00+00:00"
     },
-    "title": "FSCS586 Legal LLM AI Solution",
+    "title": "BAF26028 – DLO SUPPORT FRAMEWORK",
     "value": {
-      "amountGross": 210000.0,
+      "amount": 34213333.36,
+      "amountGross": 41056000.0,
       "currency": "GBP"
     }
   }
