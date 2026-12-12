@@ -1,26 +1,28 @@
 {
   "buyer": {
-    "id": "GB-PPON-PVVT-2483-WWMH",
-    "name": "Metropolitan borough of Bury"
+    "id": "GB-PPON-PYWD-7577-BTGP",
+    "name": "Maldon Town Council"
   },
   "buyerID": [],
-  "date": "2026-12-11T21:08:19Z",
-  "id": "117869-2026",
+  "date": "2026-12-12T15:37:13Z",
+  "id": "117878-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-06ce30",
+  "ocid": "ocds-h6vhtk-07d11f",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Bury",
-        "postalCode": "BL9 0SW",
-        "region": "UKD37",
-        "streetAddress": "Town Hall,  Knowsley Street"
+        "locality": "Maldon",
+        "postalCode": "CM9 4RL",
+        "region": "UKH36",
+        "streetAddress": "Town Hall, Market Hill"
       },
       "contactPoint": {
-        "email": "corporateprocurement@bury.gov.uk"
+        "email": "environment@maldontowncouncil.gov.uk",
+        "name": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+        "telephone": "01621857373"
       },
       "details": {
         "classifications": [
@@ -29,14 +31,15 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ]
+        ],
+        "url": "https://www.maldontowncouncil.gov.uk/"
       },
-      "id": "GB-PPON-PVVT-2483-WWMH",
+      "id": "GB-PPON-PYWD-7577-BTGP",
       "identifier": {
-        "id": "PVVT-2483-WWMH",
+        "id": "PYWD-7577-BTGP",
         "scheme": "GB-PPON"
       },
-      "name": "Metropolitan borough of Bury",
+      "name": "Maldon Town Council",
       "roles": [
         "buyer"
       ]
@@ -48,9 +51,12 @@
   "tender": {
     "aboveThreshold": true,
     "awardPeriod": {
-      "endDate": "2027-03-31T23:59:59+01:00"
+      "endDate": "2027-03-08T23:59:59Z"
     },
-    "description": "Bury Council is establishing a multi-provider framework for Specialist and Complex Short Breaks for children and young people with special educational needs and disabilities (SEND).\nThe services are for children and young people aged 17 and under who live in Bury and have a permanent or substantial disability, a chronic life-limiting condition, or a life-threatening or terminal illness. Access follows a statutory Social Worker needs assessment. The Council's Disability Resource Panel sets each child's package of support, including the staffing ratio.\nThe framework has two lots. Lot 1 is community-based social opportunities activity, respite and transition services, delivered through Ofsted registered provision. Lot 2 is specialist home care, delivered by Care Quality Commission (CQC) registered providers. Suppliers may tender for one lot or both.\nThe Council sets a Capped Price for each service and tendered prices cannot exceed it. Framework providers deliver individual packages of support called off by the Council. The indicative annual budget for the services is £1,927,300. There is no guaranteed volume or value of work.\nOvernight residential short breaks, and targeted and universal short breaks, are not part of this procurement.",
+    "contractTerms": {
+      "financialTerms": "Payment terms are as set out in the Contract and Specification. Valid, undisputed invoices will be paid within 30 days."
+    },
+    "description": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging baskets, mangers, troughs, tubs and fixed planters.\n- Maintenance of 21 High Street perennial planters and the two-tiered Maldon Town Sign.\n- Protection of heritage assets, promotion of biodiversity and implementation of environmentally sustainable grounds maintenance practices.\nThe procurement comprises a single contract with two award scenarios:\n**Scenario A - Core Services Only**\nMaintenance of the sites and assets identified as Core Services within the tender documentation.\n**Scenario B - Core Services plus Optional Managed Areas**\nCore Services together with additional maintenance activities on the Poets Estate and Managed Grass Verges and Open Spaces currently maintained by the Town Council under existing arrangements.\nTenderers are required to submit prices for both scenarios, with separate pricing for the Core Services and Optional Managed Areas as specified in the Pricing Workbook.\nThe inclusion of the Optional Managed Areas in the final contract is subject to satisfactory written arrangements being secured for full funding of the associated maintenance costs. The Council reserves the right to award the contract under either scenario. The final scope will be determined prior to contract award, independently of the relative ranking of tenderers.\nTenders will be evaluated to identify the Most Advantageous Tender, based on 60% price and 40% quality, in accordance with the published evaluation methodology.\nFull details of the service requirements, locations, quantities, maintenance frequencies, contractual conditions and tender submission arrangements are provided in the accompanying tender documentation.  \nThe estimated contract value is based on the provision of both Core Services and Optional Managed Areas over the maximum five-year contract period, including the optional two-year extension. It does not represent a commitment to expenditure.",
     "documents": [
       {
         "description": "Not published",
@@ -58,44 +64,67 @@
         "id": "conflictOfInterest"
       },
       {
+        "description": "Instructions to tenderers and evaluation methodology",
         "documentType": "biddingDocuments",
         "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-        "id": "A-27469",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27469"
+        "id": "A-27476",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27476"
       },
       {
+        "description": "Contract conditions and specification of works",
         "documentType": "biddingDocuments",
-        "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-        "id": "A-27471",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27471"
+        "format": "application/pdf",
+        "id": "A-27477",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27477"
       },
       {
-        "datePublished": "2026-12-11T21:08:19Z",
+        "description": "Pricing workbook to be completed by tenderers",
+        "documentType": "biddingDocuments",
+        "format": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "id": "A-27478",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27478"
+      },
+      {
+        "description": "Core Services - location and extent of areas to be maintained.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-27480",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27480"
+      },
+      {
+        "description": "Optional Managed Areas - location and extent of areas subject to separate pricing.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-27481",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27481"
+      },
+      {
+        "description": "Floral Displays - locations of floral assets to be maintained.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-27482",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27482"
+      },
+      {
+        "datePublished": "2026-12-12T15:37:13Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "117869-2026",
+        "id": "117878-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/117869-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/117878-2026"
       }
     ],
-    "id": "ocds-h6vhtk-06ce30",
+    "enquiryPeriod": {
+      "endDate": "2027-01-06T17:00:00Z"
+    },
+    "id": "MTC-GM-2027",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Welfare services for children and young people",
-            "id": "85311300",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Daycare services for disabled children and young people",
-            "id": "85312120",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Welfare services not delivered through residential institutions",
-            "id": "85312400",
+            "description": "Grounds maintenance services",
+            "id": "77314000",
             "scheme": "CPV"
           }
         ],
@@ -103,39 +132,11 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKD36"
+            "region": "UKH"
           }
         ],
         "id": "1",
         "relatedLot": "1"
-      },
-      {
-        "additionalClassifications": [
-          {
-            "description": "Welfare services for children and young people",
-            "id": "85311300",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Daycare services for disabled children and young people",
-            "id": "85312120",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Welfare services not delivered through residential institutions",
-            "id": "85312400",
-            "scheme": "CPV"
-          }
-        ],
-        "deliveryAddresses": [
-          {
-            "country": "GB",
-            "countryName": "United Kingdom",
-            "region": "UKD36"
-          }
-        ],
-        "id": "2",
-        "relatedLot": "2"
       }
     ],
     "legalBasis": {
@@ -143,100 +144,104 @@
       "scheme": "UKPGA",
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
+    "lotDetails": {
+      "noLotsDivisionRationale": "The Council has considered dividing the contract into lots but considers that a single contract offers greater operational efficiency and value for money. The services are interrelated, and delivery through a single contractor will ensure coordinated maintenance, efficient deployment of staff and equipment, consistent service standards and clear accountability, whilst reducing contract administration and management costs."
+    },
     "lots": [
       {
         "awardCriteria": {
           "criteria": [
             {
-              "name": "Quality Envelope",
+              "description": "Total three-year contract price, excluding VAT, evaluated separately under Scenarios A and B using lowest-price proportionality. Daywork and hourly rates will not form part of the weighted price score",
+              "name": "Price & Commercial Value",
               "numbers": [
                 {
                   "number": 60,
                   "weight": "percentageExact"
                 }
               ],
-              "type": "quality"
+              "type": "price"
             },
             {
-              "name": "Commercial Envelope",
+              "description": "Suitability and adequacy of the proposed staffing structure, staff qualifications and experience, equipment and operational resources for delivery of the contract.",
+              "name": "Staffing, Qualifications & Equipment (2A)",
               "numbers": [
                 {
-                  "number": 40,
+                  "number": 10,
                   "weight": "percentageExact"
                 }
               ],
-              "type": "cost"
+              "type": "quality"
+            },
+            {
+              "description": "Site scheduling, protection of heritage assets, identification and reporting of invasive weeds, pests and diseases, and monthly performance reporting.",
+              "name": "Service Delivery, Scheduling & Heritage Protection (2B)",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Delivery and maintenance of high-quality seasonal floral displays, effective watering regimes and a minimum of 70% perennial planting in permanent flower beds, working towards 100% over the contract period.",
+              "name": "Floral Displays, Watering & Perennial Planting (2C)",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Practical commitment to peat-free horticulture, biodegradable eco-liners, No-Dig bed management, low-emission equipment, non-chemical weed control and wildlife protection.",
+              "name": "Sustainability & Net Zero Alignment (3)",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
             }
           ]
         },
         "contractPeriod": {
-          "endDate": "2031-03-31T23:59:59+01:00",
-          "maxExtentDate": "2035-03-31T23:59:59+01:00",
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2032-03-31T23:59:59+01:00",
           "startDate": "2027-04-01T00:00:00+01:00"
         },
-        "description": "Community-based short breaks for children and young people with specialist and complex needs, delivered through Ofsted registered provision. Includes activity clubs, holiday provision, respite and transition activity programmes. Small group support is the preferred model, with 1:1, 1.5:1 and 2:1 support where a child's assessment requires it.",
+        "description": null,
+        "hasOptions": true,
         "hasRenewal": true,
         "id": "1",
+        "options": {
+          "description": "The contract includes the optional provision of maintenance services for the Poets Estate and Managed Grass Verges and Open Spaces, as identified in the tender documentation.\nTenderers are required to price these services separately from the Core Services.\nThe Council reserves the right to include or exclude the Optional Managed Areas from the final contract, subject to satisfactory written arrangements being secured for full funding of the associated maintenance costs.\nThe final contract scope will be determined prior to contract award, independently of the relative ranking of tenderers, in accordance with the published tender evaluation methodology."
+        },
         "renewal": {
-          "description": "The Council may extend the framework by one or more periods, up to 4 further years in total. To 31 March 2035 (8 years in total)."
+          "description": "The initial three-year contract may be extended by a further 12 months or up to 24 months, subject to satisfactory contractor performance and mutual agreement. The maximum contract duration is five years, ending on 31 March 2032."
         },
-        "status": "active",
-        "suitability": {
-          "sme": true,
-          "vcse": true
-        },
-        "title": "Specialist/Complex Community-based Social Opportunities Activity, Respite, Transition Services",
-        "value": {
-          "amount": 1251000,
-          "amountGross": 1501200,
-          "currency": "GBP"
-        }
-      },
-      {
-        "awardCriteria": {
+        "selectionCriteria": {
           "criteria": [
             {
-              "name": "Quality Envelope",
-              "numbers": [
-                {
-                  "number": 60,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
+              "description": "Tenderers must demonstrate their ability to meet the contractual insurance requirements of:\nPublic Liability Insurance - minimum £10 million.\nEmployers' Liability Insurance - minimum £5 million (or such higher statutory minimum as applies).\nTenderers are not required to hold these levels of insurance at the time of tender submission but must demonstrate their ability and commitment to obtain the required cover before contract commencement if successful.\nTenderers must comply with applicable statutory and regulatory requirements.",
+              "type": "economic"
             },
             {
-              "name": "Commercial Envelope",
-              "numbers": [
-                {
-                  "number": 40,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "cost"
+              "description": "Tenderers must demonstrate relevant technical ability and experience proportionate to the nature, scale and complexity of the services being procured.\nMandatory requirements include:\nTwo client references for comparable services delivered within the last three years, or equivalent evidence of relevant technical ability and experience.\nUpper Tier Waste Carrier registration.\nAppropriate health and safety documentation, including risk assessments, method statements and COSHH documentation.\nAppropriately qualified and experienced personnel, with equivalent qualifications and standards accepted.\nFull details of the requirements and assessment methodology are provided in the Invitation to Tender and Questionnaire.",
+              "type": "technical"
             }
           ]
         },
-        "contractPeriod": {
-          "endDate": "2031-03-31T23:59:59+01:00",
-          "maxExtentDate": "2035-03-31T23:59:59+01:00",
-          "startDate": "2027-04-01T00:00:00+01:00"
-        },
-        "description": "Home care for children and young people with specialist and complex needs, delivered in the family home and the community by Care Quality Commission (CQC) registered providers rated Good or Outstanding. Covers complex social care support, and complex healthcare support where a child needs delegated healthcare tasks.",
-        "hasRenewal": true,
-        "id": "2",
-        "renewal": {
-          "description": "The Council may extend the framework by one or more periods, up to 4 further years in total. To 31 March 2035 (8 years in total)."
-        },
         "status": "active",
         "suitability": {
-          "sme": true,
-          "vcse": true
+          "sme": true
         },
-        "title": "Specialist Home Care",
         "value": {
-          "amount": 14167400,
-          "amountGross": 17000880,
+          "amount": 315000,
+          "amountGross": 378000,
           "currency": "GBP"
         }
       }
@@ -244,32 +249,25 @@
     "mainProcurementCategory": "services",
     "procurementMethod": "open",
     "procurementMethodDetails": "Open procedure",
+    "riskDetails": "Changes to third-party funding or maintenance arrangements may affect the inclusion or continued maintenance of Optional Managed Areas, subject to the terms of the Contract and applicable procurement legislation.",
     "specialRegime": [
-      "lightTouch"
+      "defenceSecurity"
     ],
     "status": "active",
-    "submissionMethodDetails": "https://procontract.due-north.com/Login",
+    "submissionMethodDetails": "Tenders must be submitted electronically by email as a password-protected ZIP file to tenders@maldontowncouncil.gov.uk.\nTenderers must comply with the submission instructions set out in the Invitation to Tender (ITT).\nCouncil website: https://www.maldontowncouncil.gov.uk/",
     "submissionTerms": {
       "electronicSubmissionPolicy": "allowed",
       "languages": [
         "en"
       ]
     },
-    "techniques": {
-      "frameworkAgreement": {
-        "description": "Prices: the Council sets a Capped Price for each service. Each framework provider's tendered price applies to every package it delivers and cannot exceed the Capped Price. Tendered prices are fixed to 31 March 2028 and then reviewed as set out in the contract.\nCall-off: the Council's Disability Resource Panel sets each child's package of support. The Council awards the package, without further competition, to a framework provider on the relevant lot that can meet the child's assessed needs and the required start date, taking account of the family's preference and continuity of care. Where more than one provider can do so, the package is offered first to the provider ranked highest for that lot in the tender evaluation.\nAppointment to the framework does not guarantee any work.",
-        "method": "withAndWithoutReopeningCompetition",
-        "type": "closed"
-      },
-      "hasFrameworkAgreement": true
-    },
     "tenderPeriod": {
-      "endDate": "2027-01-22T12:00:00Z"
+      "endDate": "2027-01-15T12:00:00Z"
     },
-    "title": "Framework Agreement for the Provision of SEND Children's Short Breaks - Specialist and Complex Services",
+    "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
     "value": {
-      "amount": 15418400,
-      "amountGross": 18502080,
+      "amount": 315000,
+      "amountGross": 378000,
       "currency": "GBP"
     }
   }
