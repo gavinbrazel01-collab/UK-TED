@@ -1,28 +1,26 @@
 {
   "buyer": {
-    "id": "GB-PPON-PYWD-7577-BTGP",
-    "name": "Maldon Town Council"
+    "id": "GB-PPON-PHCY-8926-WVVM",
+    "name": "Dorset Council"
   },
   "buyerID": [],
-  "date": "2026-12-12T15:37:13Z",
-  "id": "117878-2026",
+  "date": "2026-12-13T11:01:14Z",
+  "id": "117880-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07d11f",
+  "ocid": "ocds-h6vhtk-06a2e2",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Maldon",
-        "postalCode": "CM9 4RL",
-        "region": "UKH36",
-        "streetAddress": "Town Hall, Market Hill"
+        "locality": "Dorchester",
+        "postalCode": "DT1 1XJ",
+        "region": "UKK25",
+        "streetAddress": "County Hall, Colliton Park"
       },
       "contactPoint": {
-        "email": "environment@maldontowncouncil.gov.uk",
-        "name": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
-        "telephone": "01621857373"
+        "email": "dp@dorsetcouncil.gov.uk"
       },
       "details": {
         "classifications": [
@@ -31,17 +29,39 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ],
-        "url": "https://www.maldontowncouncil.gov.uk/"
+        ]
       },
-      "id": "GB-PPON-PYWD-7577-BTGP",
+      "id": "GB-PPON-PHCY-8926-WVVM",
       "identifier": {
-        "id": "PYWD-7577-BTGP",
+        "id": "PHCY-8926-WVVM",
         "scheme": "GB-PPON"
       },
-      "name": "Maldon Town Council",
+      "name": "Dorset Council",
       "roles": [
         "buyer"
+      ]
+    },
+    {
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "Bournemouth",
+        "postalCode": "BH2 6DY",
+        "region": "UKK24",
+        "streetAddress": "BCP Council Civic Centre"
+      },
+      "contactPoint": {
+        "email": "procurement@bcpcouncil.gov.uk"
+      },
+      "id": "GB-PPON-PHYY-7342-PRHH",
+      "identifier": {
+        "id": "PHYY-7342-PRHH",
+        "scheme": "GB-PPON"
+      },
+      "name": "Bournemouth, Christchurch and Poole Council",
+      "roleDetails": "BCP Council is a beneficiary of this procurement but is not directly involved in the tender process. Dorset Council is acting as the lead contracting authority, managing the procurement process on behalf of both councils.",
+      "roles": [
+        "procuringEntity"
       ]
     }
   ],
@@ -51,12 +71,9 @@
   "tender": {
     "aboveThreshold": true,
     "awardPeriod": {
-      "endDate": "2027-03-08T23:59:59Z"
+      "endDate": "2027-02-05T23:59:59Z"
     },
-    "contractTerms": {
-      "financialTerms": "Payment terms are as set out in the Contract and Specification. Valid, undisputed invoices will be paid within 30 days."
-    },
-    "description": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging baskets, mangers, troughs, tubs and fixed planters.\n- Maintenance of 21 High Street perennial planters and the two-tiered Maldon Town Sign.\n- Protection of heritage assets, promotion of biodiversity and implementation of environmentally sustainable grounds maintenance practices.\nThe procurement comprises a single contract with two award scenarios:\n**Scenario A - Core Services Only**\nMaintenance of the sites and assets identified as Core Services within the tender documentation.\n**Scenario B - Core Services plus Optional Managed Areas**\nCore Services together with additional maintenance activities on the Poets Estate and Managed Grass Verges and Open Spaces currently maintained by the Town Council under existing arrangements.\nTenderers are required to submit prices for both scenarios, with separate pricing for the Core Services and Optional Managed Areas as specified in the Pricing Workbook.\nThe inclusion of the Optional Managed Areas in the final contract is subject to satisfactory written arrangements being secured for full funding of the associated maintenance costs. The Council reserves the right to award the contract under either scenario. The final scope will be determined prior to contract award, independently of the relative ranking of tenderers.\nTenders will be evaluated to identify the Most Advantageous Tender, based on 60% price and 40% quality, in accordance with the published evaluation methodology.\nFull details of the service requirements, locations, quantities, maintenance frequencies, contractual conditions and tender submission arrangements are provided in the accompanying tender documentation.  \nThe estimated contract value is based on the provision of both Core Services and Optional Managed Areas over the maximum five-year contract period, including the optional two-year extension. It does not represent a commitment to expenditure.",
+    "description": "The Healthy Homes Dorset (HHD) programme has provided advice to thousands of residents and improved hundreds of homes to help reduce illness, maintain independence, reduce costs and Carbon emissions and improve air quality, while supporting construction industry skills and jobs.\nThis contract will be for the delivery of the HHD programme from April 2026 for a proposed period of up to 4 years.",
     "documents": [
       {
         "description": "Not published",
@@ -64,67 +81,35 @@
         "id": "conflictOfInterest"
       },
       {
-        "description": "Instructions to tenderers and evaluation methodology",
-        "documentType": "biddingDocuments",
-        "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-        "id": "A-27476",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27476"
-      },
-      {
-        "description": "Contract conditions and specification of works",
-        "documentType": "biddingDocuments",
-        "format": "application/pdf",
-        "id": "A-27477",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27477"
-      },
-      {
-        "description": "Pricing workbook to be completed by tenderers",
-        "documentType": "biddingDocuments",
-        "format": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        "id": "A-27478",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27478"
-      },
-      {
-        "description": "Core Services - location and extent of areas to be maintained.",
-        "documentType": "biddingDocuments",
-        "format": "application/pdf",
-        "id": "A-27480",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27480"
-      },
-      {
-        "description": "Optional Managed Areas - location and extent of areas subject to separate pricing.",
-        "documentType": "biddingDocuments",
-        "format": "application/pdf",
-        "id": "A-27481",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27481"
-      },
-      {
-        "description": "Floral Displays - locations of floral assets to be maintained.",
-        "documentType": "biddingDocuments",
-        "format": "application/pdf",
-        "id": "A-27482",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27482"
-      },
-      {
-        "datePublished": "2026-12-12T15:37:13Z",
+        "datePublished": "2026-12-13T11:01:14Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "117878-2026",
+        "id": "117880-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/117878-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/117880-2026"
       }
     ],
     "enquiryPeriod": {
       "endDate": "2027-01-06T17:00:00Z"
     },
-    "id": "MTC-GM-2027",
+    "id": "CP/DP/00078",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Grounds maintenance services",
-            "id": "77314000",
+            "description": "Heating works",
+            "id": "45232141",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Thermal insulation work",
+            "id": "45321000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Energy-efficiency consultancy services",
+            "id": "71314300",
             "scheme": "CPV"
           }
         ],
@@ -132,7 +117,12 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKH"
+            "region": "UKK24"
+          },
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKK25"
           }
         ],
         "id": "1",
@@ -145,62 +135,40 @@
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
     "lotDetails": {
-      "noLotsDivisionRationale": "The Council has considered dividing the contract into lots but considers that a single contract offers greater operational efficiency and value for money. The services are interrelated, and delivery through a single contractor will ensure coordinated maintenance, efficient deployment of staff and equipment, consistent service standards and clear accountability, whilst reducing contract administration and management costs."
+      "noLotsDivisionRationale": "The contract has not been divided into lots to preserve service delivery, a consistent point of access for residents and clear supplier accountability. Geographical and funding based lots were considered but would increase administrative complexity, confusion for residents and reduce economies of scale."
     },
     "lots": [
       {
         "awardCriteria": {
           "criteria": [
             {
-              "description": "Total three-year contract price, excluding VAT, evaluated separately under Scenarios A and B using lowest-price proportionality. Daywork and hourly rates will not form part of the weighted price score",
-              "name": "Price & Commercial Value",
+              "description": "Assessment of tendered prices and unit rates using the published pricing model, including value for money in delivering energy efficiency measures.",
+              "name": "Price",
               "numbers": [
                 {
-                  "number": 60,
+                  "number": 30,
                   "weight": "percentageExact"
                 }
               ],
               "type": "price"
             },
             {
-              "description": "Suitability and adequacy of the proposed staffing structure, staff qualifications and experience, equipment and operational resources for delivery of the contract.",
-              "name": "Staffing, Qualifications & Equipment (2A)",
+              "description": "Assessment of the proposed approach to delivering home energy advice, property assessments, retrofit improvements, funding coordination and effective service management.",
+              "name": "Quality",
               "numbers": [
                 {
-                  "number": 10,
+                  "number": 65,
                   "weight": "percentageExact"
                 }
               ],
               "type": "quality"
             },
             {
-              "description": "Site scheduling, protection of heritage assets, identification and reporting of invasive weeds, pests and diseases, and monthly performance reporting.",
-              "name": "Service Delivery, Scheduling & Heritage Protection (2B)",
+              "description": "Assessment of commitments to local employment, apprenticeships, training and accessible supply-chain opportunities for SMEs and third-sector organisations.",
+              "name": "Social Value",
               "numbers": [
                 {
-                  "number": 10,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Delivery and maintenance of high-quality seasonal floral displays, effective watering regimes and a minimum of 70% perennial planting in permanent flower beds, working towards 100% over the contract period.",
-              "name": "Floral Displays, Watering & Perennial Planting (2C)",
-              "numbers": [
-                {
-                  "number": 10,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Practical commitment to peat-free horticulture, biodegradable eco-liners, No-Dig bed management, low-emission equipment, non-chemical weed control and wildlife protection.",
-              "name": "Sustainability & Net Zero Alignment (3)",
-              "numbers": [
-                {
-                  "number": 10,
+                  "number": 5,
                   "weight": "percentageExact"
                 }
               ],
@@ -209,28 +177,24 @@
           ]
         },
         "contractPeriod": {
-          "endDate": "2030-03-31T23:59:59+01:00",
-          "maxExtentDate": "2032-03-31T23:59:59+01:00",
+          "endDate": "2029-03-31T23:59:59+01:00",
+          "maxExtentDate": "2031-03-31T23:59:59+01:00",
           "startDate": "2027-04-01T00:00:00+01:00"
         },
         "description": null,
-        "hasOptions": true,
         "hasRenewal": true,
         "id": "1",
-        "options": {
-          "description": "The contract includes the optional provision of maintenance services for the Poets Estate and Managed Grass Verges and Open Spaces, as identified in the tender documentation.\nTenderers are required to price these services separately from the Core Services.\nThe Council reserves the right to include or exclude the Optional Managed Areas from the final contract, subject to satisfactory written arrangements being secured for full funding of the associated maintenance costs.\nThe final contract scope will be determined prior to contract award, independently of the relative ranking of tenderers, in accordance with the published tender evaluation methodology."
-        },
         "renewal": {
-          "description": "The initial three-year contract may be extended by a further 12 months or up to 24 months, subject to satisfactory contractor performance and mutual agreement. The maximum contract duration is five years, ending on 31 March 2032."
+          "description": "The contract will be awarded for an initial period of two years, from 1 April 2027 to 31 March 2029, with the option to extend for up to two further periods of 12 months each:\nExtension 1: 1 April 2029 to 31 March 2030.\nExtension 2: 1 April 2030 to 31 March 2031.\nExtensions will be at the discretion of Dorset Council, subject to satisfactory contractor performance, continued service requirements, availability of funding and demonstrated value for money.\nThe maximum contract duration, including both extensions, will be four years. There is no guarantee that either extension will be exercised."
         },
         "selectionCriteria": {
           "criteria": [
             {
-              "description": "Tenderers must demonstrate their ability to meet the contractual insurance requirements of:\nPublic Liability Insurance - minimum £10 million.\nEmployers' Liability Insurance - minimum £5 million (or such higher statutory minimum as applies).\nTenderers are not required to hold these levels of insurance at the time of tender submission but must demonstrate their ability and commitment to obtain the required cover before contract commencement if successful.\nTenderers must comply with applicable statutory and regulatory requirements.",
+              "description": "Bidders must demonstrate that they have the economic and financial standing to perform the contract. The Council will assess this on a pass/fail basis using the criteria in Annex D5 and the assessment tool in Annex D6. \nBidders must complete the tool and provide the supporting information specified in Annex D5. Bidders that are not required to have their accounts audited may provide equivalent accounts or other information that can reasonably be provided. Bidders relying on a guarantor must name the guarantor and provide evidence of its economic and financial standing.\nBidders must confirm that they hold, or can obtain on contract award, the following cover: £5 million employers' liability insurance (where applicable), £5 million public liability insurance and £3 million professional indemnity insurance. The successful bidder must provide evidence of the required cover before signing the contract.",
               "type": "economic"
             },
             {
-              "description": "Tenderers must demonstrate relevant technical ability and experience proportionate to the nature, scale and complexity of the services being procured.\nMandatory requirements include:\nTwo client references for comparable services delivered within the last three years, or equivalent evidence of relevant technical ability and experience.\nUpper Tier Waste Carrier registration.\nAppropriate health and safety documentation, including risk assessments, method statements and COSHH documentation.\nAppropriately qualified and experienced personnel, with equivalent qualifications and standards accepted.\nFull details of the requirements and assessment methodology are provided in the Invitation to Tender and Questionnaire.",
+              "description": "Bidders must demonstrate that they have the technical ability to deliver the Healthy Homes Dorset 2027 services described in Annex B1. The requirements and evidence are set out in Annex D1, Part 3A",
               "type": "technical"
             }
           ]
@@ -240,8 +204,8 @@
           "sme": true
         },
         "value": {
-          "amount": 315000,
-          "amountGross": 378000,
+          "amount": 16000000,
+          "amountGross": 19200000,
           "currency": "GBP"
         }
       }
@@ -249,12 +213,9 @@
     "mainProcurementCategory": "services",
     "procurementMethod": "open",
     "procurementMethodDetails": "Open procedure",
-    "riskDetails": "Changes to third-party funding or maintenance arrangements may affect the inclusion or continued maintenance of Optional Managed Areas, subject to the terms of the Contract and applicable procurement legislation.",
-    "specialRegime": [
-      "defenceSecurity"
-    ],
+    "riskDetails": "External funding changes: Material changes to the availability, amount, continuation or timing of Warm Homes: Local Grant (WH:LG) or other third-party match or gap funding, affecting the number or mix of fully funded home energy improvements that can be delivered.\nGrant scheme rule changes: Material changes to household or property eligibility, eligible measures, funding caps or delivery deadlines, affecting which homes can be supported, what measures can be installed or when work must be completed.\nRetrofit requirements changes: Material changes to statutory, technical or funder requirements for domestic retrofit, affecting how assessments, installations, quality assurance or compliance reporting must be carried out.\nEligible referrals differ from expectations: A material difference in the number or mix of referred households whose homes are eligible for and suitable for funded measures, changing the scale or mix of assessments and installations beyond what ordinary contract management can accommodate.",
     "status": "active",
-    "submissionMethodDetails": "Tenders must be submitted electronically by email as a password-protected ZIP file to tenders@maldontowncouncil.gov.uk.\nTenderers must comply with the submission instructions set out in the Invitation to Tender (ITT).\nCouncil website: https://www.maldontowncouncil.gov.uk/",
+    "submissionMethodDetails": "Interested suppliers should review the Invitation to Tender and all supporting documents carefully before submitting their response.\nAll tender submissions must be made electronically through the ProContract procurement portal, in accordance with the instructions and deadlines specified in the tender documentation.\nAll tender documents can be found by following the link below:\nhttps://procontract.due-north.com/Advert?advertId=82853155-86f5-f111-8142-6045bdf14b1f&fromProjectDashboard=True",
     "submissionTerms": {
       "electronicSubmissionPolicy": "allowed",
       "languages": [
@@ -262,12 +223,12 @@
       ]
     },
     "tenderPeriod": {
-      "endDate": "2027-01-15T12:00:00Z"
+      "endDate": "2027-01-14T14:00:00Z"
     },
-    "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+    "title": "Healthy Homes Dorset 2027",
     "value": {
-      "amount": 315000,
-      "amountGross": 378000,
+      "amount": 16000000,
+      "amountGross": 19200000,
       "currency": "GBP"
     }
   }

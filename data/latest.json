@@ -1,68 +1,11 @@
 {
   "dropped_closed_or_cancelled": 1,
   "lookback_days": 5,
-  "new_notices": [
-    {
-      "buyer": "Anglian Water Services Ltd",
-      "category": "works",
-      "country": "United Kingdom",
-      "cpv": [
-        "45220000 Engineering works and construction works",
-        "51820000 Installation services of reservoirs",
-        "71248000 Supervision of project and documentation",
-        "71500000 Construction-related services",
-        "90700000 Environmental services"
-      ],
-      "days_left": 40,
-      "deadline": "2027-01-22T17:00:00Z",
-      "deadline_type": "request to participate",
-      "description": "Anglian Water intends to award a Early Works Partner (EWP) Framework with 2 Lots. Lot 1 – Fens Reservoir Early Works Lot 2 – Lincs Reservoir Early Works The EWP Framework will have an initial term of five (5) years, with the option for Anglian Water to extend the arrangement by up to three (3) additional one-year periods (5+1+1+1), resulting in a maximum Framework duration of eight (8) years. Any extension will be at Anglian Water's sole discretion and subject to continued programme requirements, supplier performance, value for money and governance approvals. The EWP Framework may include but is not limited to the activities listed below: • Principal Contractor and site management; • Investigations and surveys; • Environmental, ecological and heritage activities; • Access, logistics and temporary works; • Site preparation and enabling works; • Programme integration, reporting and handover • Enabling works. The EWP Framework will be established through a bespoke Anglian Water Framework Agreement. Work packages awarded under the EWP Framework will be delivered through Call-Off Contracts based on the NEC4 Engineering and Construction Contract (ECC). The applicable NEC4 Main Option (Option A, Option C or Option E) will be selected by Anglian Water at the point of call-off, taking account of the maturity, complexity and risk profile of the relevant works and services. Call-Off Contracts will be awarded directly to the EWP appointed to the relevant reservoir Lot. The estimated total value of the EWP Framework is approximately £63.5m excluding VAT, although Anglian Water reserves the right to vary this estimate and no guarantee is given regarding future workload, expenditure or work package volume. Estimated EWP Framework value Lot No Description Value (ex VAT) Lot 1 Fens reservoir EWP £ 32.5m (indicative) Lot 2 Lincolnshire reservoir EWP £ 31m (indicative)",
-      "enquiry_deadline": "2027-01-22T17:00:00Z",
-      "framework_or_dps": true,
-      "id": "117874-2026",
-      "lots": [
-        {
-          "contract_end": "2032-06-22T23:59:59Z",
-          "contract_start": "2027-06-22T00:00:00Z",
-          "deadline": null,
-          "description": "Fens Reservoir Early Works Lot",
-          "id": "LOT-0001",
-          "title": "Fens Reservoir Early Works",
-          "value": null
-        },
-        {
-          "contract_end": "2032-06-22T23:59:59Z",
-          "contract_start": "2027-06-22T00:00:00Z",
-          "deadline": null,
-          "description": "Lincs Reservoir Early Works Lot",
-          "id": "LOT-0002",
-          "title": "Lincs Reservoir Early Works",
-          "value": null
-        }
-      ],
-      "matched_cpvs": [],
-      "matched_keywords": [
-        "investigat*"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "tender",
-      "ocid": "ocds-h6vhtk-07d11b",
-      "procedure": "Competitive flexible procedure",
-      "publication_date": "2026-12-12T00:01:48Z",
-      "stage": "tender",
-      "status": "active",
-      "submission_details": "https://eu.mu.ariba.com/uav/project/?token=cb431b6e-1b6b-4409-9b3d-f1df91c10858",
-      "title": "Early Works Partner Reservoir Framework",
-      "url": "https://www.find-tender.service.gov.uk/Notice/117874-2026",
-      "value": null
-    }
-  ],
-  "releases_scanned": 511,
-  "run_date": "2026-12-12",
+  "new_notices": [],
+  "releases_scanned": 395,
+  "run_date": "2026-12-13",
   "source": "UK Find a Tender Service",
-  "total_matches_this_run": 52,
-  "total_planning_matches_this_run": 41,
+  "total_matches_this_run": 42,
+  "total_planning_matches_this_run": 25,
   "upcoming_notices": []
 }
