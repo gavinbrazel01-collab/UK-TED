@@ -1,26 +1,27 @@
 {
   "buyer": {
-    "id": "GB-PPON-PHCY-8926-WVVM",
-    "name": "Dorset Council"
+    "id": "GB-PPON-PRNP-1874-YZZR",
+    "name": "Hull City Council"
   },
-  "buyerID": [],
-  "date": "2026-12-13T11:01:14Z",
-  "id": "117880-2026",
+  "date": "2026-12-14T20:30:40Z",
+  "id": "118376-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-06a2e2",
+  "ocid": "ocds-h6vhtk-07d23c",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Dorchester",
-        "postalCode": "DT1 1XJ",
-        "region": "UKK25",
-        "streetAddress": "County Hall, Colliton Park"
+        "locality": "Hull",
+        "postalCode": "HU1 2AA",
+        "region": "UKE11",
+        "streetAddress": "The Guildhall, Alfred Gelder Street"
       },
       "contactPoint": {
-        "email": "dp@dorsetcouncil.gov.uk"
+        "email": "mark.homersham@hullcc.gov.uk",
+        "name": "Mark Homersham",
+        "telephone": "+44 1482613694"
       },
       "details": {
         "classifications": [
@@ -29,39 +30,17 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ]
+        ],
+        "url": "https://www.hull.gov.uk/"
       },
-      "id": "GB-PPON-PHCY-8926-WVVM",
+      "id": "GB-PPON-PRNP-1874-YZZR",
       "identifier": {
-        "id": "PHCY-8926-WVVM",
+        "id": "PRNP-1874-YZZR",
         "scheme": "GB-PPON"
       },
-      "name": "Dorset Council",
+      "name": "Hull City Council",
       "roles": [
         "buyer"
-      ]
-    },
-    {
-      "address": {
-        "country": "GB",
-        "countryName": "United Kingdom",
-        "locality": "Bournemouth",
-        "postalCode": "BH2 6DY",
-        "region": "UKK24",
-        "streetAddress": "BCP Council Civic Centre"
-      },
-      "contactPoint": {
-        "email": "procurement@bcpcouncil.gov.uk"
-      },
-      "id": "GB-PPON-PHYY-7342-PRHH",
-      "identifier": {
-        "id": "PHYY-7342-PRHH",
-        "scheme": "GB-PPON"
-      },
-      "name": "Bournemouth, Christchurch and Poole Council",
-      "roleDetails": "BCP Council is a beneficiary of this procurement but is not directly involved in the tender process. Dorset Council is acting as the lead contracting authority, managing the procurement process on behalf of both councils.",
-      "roles": [
-        "procuringEntity"
       ]
     }
   ],
@@ -69,47 +48,82 @@
     "tender"
   ],
   "tender": {
-    "aboveThreshold": true,
-    "awardPeriod": {
-      "endDate": "2027-02-05T23:59:59Z"
-    },
-    "description": "The Healthy Homes Dorset (HHD) programme has provided advice to thousands of residents and improved hundreds of homes to help reduce illness, maintain independence, reduce costs and Carbon emissions and improve air quality, while supporting construction industry skills and jobs.\nThis contract will be for the delivery of the HHD programme from April 2026 for a proposed period of up to 4 years.",
+    "aboveThreshold": false,
+    "additionalProcurementCategories": [
+      "services"
+    ],
+    "description": "Hull City Council (HCC - the Authority) is seeking to procure the supply and installation of sustainable drainage (SuDS) planters, which are specially designed to take water from the roof of properties, slowing down and diverting the release of any water into the city’s drainage system, therefore helping to reduce localised flooding. HCC also require the incorporation of habitat boxes to encourage wildlife within the planter units. The requirement is for the supply and installation of eight (8) planters during early 2027, with all requirements to be completed by no later than 31 March 2027. Full details of the specific requirements are contained within the published RFQ (Tender) documentation.",
     "documents": [
       {
-        "description": "Not published",
-        "documentType": "conflictOfInterest",
-        "id": "conflictOfInterest"
-      },
-      {
-        "datePublished": "2026-12-13T11:01:14Z",
+        "datePublished": "2026-12-14T20:30:40Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "117880-2026",
+        "id": "118376-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/117880-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/118376-2026"
       }
     ],
     "enquiryPeriod": {
-      "endDate": "2027-01-06T17:00:00Z"
+      "endDate": "2027-01-05T16:00:00+00:00"
     },
-    "id": "CP/DP/00078",
+    "id": "100117065",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Heating works",
-            "id": "45232141",
+            "description": "Seeders, planters or transplanters",
+            "id": "16130000",
             "scheme": "CPV"
           },
           {
-            "description": "Thermal insulation work",
-            "id": "45321000",
+            "description": "Horticultural and nursery products",
+            "id": "03120000",
             "scheme": "CPV"
           },
           {
-            "description": "Energy-efficiency consultancy services",
-            "id": "71314300",
+            "description": "Horticultural products",
+            "id": "03121000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Ornamental plants, grasses, mosses or lichens",
+            "id": "03441000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Plants",
+            "id": "03451000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Bedding plants",
+            "id": "03451100",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Drainage equipment",
+            "id": "43324000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Drainage pipes",
+            "id": "44163110",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Drainage and surface works",
+            "id": "45232451",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Horticultural services",
+            "id": "77300000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Planting and maintenance services of green areas",
+            "id": "77310000",
             "scheme": "CPV"
           }
         ],
@@ -117,16 +131,11 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKK24"
-          },
-          {
-            "country": "GB",
-            "countryName": "United Kingdom",
-            "region": "UKK25"
+            "region": "UKE11"
           }
         ],
-        "id": "1",
-        "relatedLot": "1"
+        "id": "LOT-0000",
+        "relatedLot": "LOT-0000"
       }
     ],
     "legalBasis": {
@@ -134,101 +143,43 @@
       "scheme": "UKPGA",
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
-    "lotDetails": {
-      "noLotsDivisionRationale": "The contract has not been divided into lots to preserve service delivery, a consistent point of access for residents and clear supplier accountability. Geographical and funding based lots were considered but would increase administrative complexity, confusion for residents and reduce economies of scale."
-    },
     "lots": [
       {
         "awardCriteria": {
-          "criteria": [
-            {
-              "description": "Assessment of tendered prices and unit rates using the published pricing model, including value for money in delivering energy efficiency measures.",
-              "name": "Price",
-              "numbers": [
-                {
-                  "number": 30,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "price"
-            },
-            {
-              "description": "Assessment of the proposed approach to delivering home energy advice, property assessments, retrofit improvements, funding coordination and effective service management.",
-              "name": "Quality",
-              "numbers": [
-                {
-                  "number": 65,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Assessment of commitments to local employment, apprenticeships, training and accessible supply-chain opportunities for SMEs and third-sector organisations.",
-              "name": "Social Value",
-              "numbers": [
-                {
-                  "number": 5,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            }
-          ]
+          "description": "100% Price"
         },
         "contractPeriod": {
-          "endDate": "2029-03-31T23:59:59+01:00",
-          "maxExtentDate": "2031-03-31T23:59:59+01:00",
-          "startDate": "2027-04-01T00:00:00+01:00"
+          "endDate": "2027-03-31T23:59:59+01:00",
+          "startDate": "2027-02-01T00:00:00Z"
         },
         "description": null,
-        "hasRenewal": true,
-        "id": "1",
-        "renewal": {
-          "description": "The contract will be awarded for an initial period of two years, from 1 April 2027 to 31 March 2029, with the option to extend for up to two further periods of 12 months each:\nExtension 1: 1 April 2029 to 31 March 2030.\nExtension 2: 1 April 2030 to 31 March 2031.\nExtensions will be at the discretion of Dorset Council, subject to satisfactory contractor performance, continued service requirements, availability of funding and demonstrated value for money.\nThe maximum contract duration, including both extensions, will be four years. There is no guarantee that either extension will be exercised."
-        },
-        "selectionCriteria": {
-          "criteria": [
-            {
-              "description": "Bidders must demonstrate that they have the economic and financial standing to perform the contract. The Council will assess this on a pass/fail basis using the criteria in Annex D5 and the assessment tool in Annex D6. \nBidders must complete the tool and provide the supporting information specified in Annex D5. Bidders that are not required to have their accounts audited may provide equivalent accounts or other information that can reasonably be provided. Bidders relying on a guarantor must name the guarantor and provide evidence of its economic and financial standing.\nBidders must confirm that they hold, or can obtain on contract award, the following cover: £5 million employers' liability insurance (where applicable), £5 million public liability insurance and £3 million professional indemnity insurance. The successful bidder must provide evidence of the required cover before signing the contract.",
-              "type": "economic"
-            },
-            {
-              "description": "Bidders must demonstrate that they have the technical ability to deliver the Healthy Homes Dorset 2027 services described in Annex B1. The requirements and evidence are set out in Annex D1, Part 3A",
-              "type": "technical"
-            }
-          ]
-        },
+        "id": "LOT-0000",
         "status": "active",
         "suitability": {
           "sme": true
         },
         "value": {
-          "amount": 16000000,
-          "amountGross": 19200000,
+          "amount": 25000,
+          "amountGross": 30000,
           "currency": "GBP"
         }
       }
     ],
-    "mainProcurementCategory": "services",
+    "mainProcurementCategory": "goods",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Open procedure",
-    "riskDetails": "External funding changes: Material changes to the availability, amount, continuation or timing of Warm Homes: Local Grant (WH:LG) or other third-party match or gap funding, affecting the number or mix of fully funded home energy improvements that can be delivered.\nGrant scheme rule changes: Material changes to household or property eligibility, eligible measures, funding caps or delivery deadlines, affecting which homes can be supported, what measures can be installed or when work must be completed.\nRetrofit requirements changes: Material changes to statutory, technical or funder requirements for domestic retrofit, affecting how assessments, installations, quality assurance or compliance reporting must be carried out.\nEligible referrals differ from expectations: A material difference in the number or mix of referred households whose homes are eligible for and suitable for funded measures, changing the scale or mix of assessments and installations beyond what ordinary contract management can accommodate.",
+    "procurementMethodDetails": "Below threshold - open competition",
     "status": "active",
-    "submissionMethodDetails": "Interested suppliers should review the Invitation to Tender and all supporting documents carefully before submitting their response.\nAll tender submissions must be made electronically through the ProContract procurement portal, in accordance with the instructions and deadlines specified in the tender documentation.\nAll tender documents can be found by following the link below:\nhttps://procontract.due-north.com/Advert?advertId=82853155-86f5-f111-8142-6045bdf14b1f&fromProjectDashboard=True",
+    "submissionMethodDetails": "https://uk.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=112098&TID100117065&B=",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed",
-      "languages": [
-        "en"
-      ]
+      "electronicSubmissionPolicy": "allowed"
     },
     "tenderPeriod": {
-      "endDate": "2027-01-14T14:00:00Z"
+      "endDate": "2027-01-08T12:00:00+00:00"
     },
-    "title": "Healthy Homes Dorset 2027",
+    "title": "The Supply and Installation of Sustainable Drainage Planters, Kingston upon Hull",
     "value": {
-      "amount": 16000000,
-      "amountGross": 19200000,
+      "amount": 25000,
+      "amountGross": 30000,
       "currency": "GBP"
     }
   }
