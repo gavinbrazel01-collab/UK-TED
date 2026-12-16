@@ -1,26 +1,26 @@
 {
   "buyer": {
-    "id": "GB-PPON-PHYG-7328-ZLQJ",
-    "name": "West Yorkshire Combined Authority"
+    "id": "GB-PPON-PLVH-3287-JWJV",
+    "name": "Bath & North East Somerset Council"
   },
   "buyerID": [],
-  "date": "2026-12-15T22:38:49Z",
-  "id": "118909-2026",
+  "date": "2026-12-16T14:22:55Z",
+  "id": "119249-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-06da34",
+  "ocid": "ocds-h6vhtk-06a3f4",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Leeds",
-        "postalCode": "LS1 2DE",
-        "region": "UKE42",
-        "streetAddress": "Wellington House, 40-50 Wellington Street"
+        "locality": "Bath",
+        "postalCode": "BA1 5AW",
+        "region": "UKK12",
+        "streetAddress": "The Guildhall"
       },
       "contactPoint": {
-        "email": "yb.procurement@westyorkshire.police.uk"
+        "email": "procurement@bathnes.gov.uk"
       },
       "details": {
         "classifications": [
@@ -29,84 +29,65 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ],
-        "url": "https://atamis-7459.my.site.com/s/Welcome"
+        ]
       },
-      "id": "GB-PPON-PHYG-7328-ZLQJ",
+      "id": "GB-PPON-PLVH-3287-JWJV",
       "identifier": {
-        "id": "PHYG-7328-ZLQJ",
+        "id": "PLVH-3287-JWJV",
         "scheme": "GB-PPON"
       },
-      "name": "West Yorkshire Combined Authority",
+      "name": "Bath & North East Somerset Council",
       "roles": [
         "buyer"
       ]
     }
   ],
+  "planning": {
+    "documents": [
+      {
+        "datePublished": "2026-12-16T14:22:55Z",
+        "description": "Preliminary market engagement notice on Find a Tender",
+        "documentType": "marketEngagementNotice",
+        "format": "text/html",
+        "id": "119249-2026",
+        "noticeType": "UK2",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119249-2026"
+      }
+    ],
+    "milestones": [
+      {
+        "description": "Bath & North East Somerset Council invites interested contractors to attend a market engagement session for the Fashion Museum Bath project - Basebuild.\nThe Council will host an online presentation via Microsoft Teams on Thursday 7 January 2027 at 2:00pm to outline the project scope, anticipated programme and procurement approach.\nThe session will be documented, with relevant information shared as part of the subsequent tender process to ensure transparency and equal access to information.\nOrganisations wishing to join the engagement session should confirm their interest in attending to: administration@focus-consultants.com\nSubject line: Fashion Museum Bath – Contractor Market Engagement Attendance\n•\tPlease include organisation name and contact details of invitees,\nContractors are requested to submit questions in advance of the meeting to the email address above. The project team will endeavour to address as many pre-submitted questions as possible within the time allocated.",
+        "dueDate": "2027-01-07T23:59:59Z",
+        "id": "engagement",
+        "status": "scheduled",
+        "type": "engagement"
+      }
+    ]
+  },
   "tag": [
-    "tender"
+    "planning"
   ],
   "tender": {
     "aboveThreshold": true,
-    "awardPeriod": {
-      "endDate": "2027-07-01T23:59:59+01:00"
+    "communication": {
+      "futureNoticeDate": "2027-02-01T23:59:59Z"
     },
-    "contractTerms": {
-      "financialTerms": "Please ITT documents for further details."
-    },
-    "description": "West Yorkshire Police are looking to procure a new Asset Management and Service Management System. The solution will improve the management, visibility and control of assets throughout their lifecycle while modernising service management through greater automation, integration, self-service, reporting and governance. It will provide a scalable platform capable of supporting WYP’s current operational requirements and future organisational growth. \nThe current scope includes Digital Policing, Estates, Business Support, Health & Safety, PAVA, and departments that currently use Microsoft Service Manager, including People and Finance. It will support the management of a broad range of asset types, including IT hardware and software, stock and inventory, Estates assets and other operational or organisational assets within scope. The solution will be implemented, configured and deployed to replace Microsoft Service Manager, manage assets throughout their lifecycle and integrate Asset Management with Service Management and other relevant WYP systems and data sources. This will provide stronger asset stewardship and accountability, improve the accuracy and visibility of asset and service data, reduce manual administration, support faster and more consistent resolution of incidents and requests, strengthen compliance and auditability, and improve reporting and operational decision-making. The solution is intended to support expansion across departments and asset types where required. \nThe contract is intended to run a for a minimum of 3 years, with 7 optional 12 month extensions.",
-    "documents": [
-      {
-        "documentType": "conflictOfInterest",
-        "id": "conflictOfInterest"
-      },
-      {
-        "datePublished": "2026-12-15T22:38:49Z",
-        "description": "Tender notice on Find a Tender",
-        "documentType": "tenderNotice",
-        "format": "text/html",
-        "id": "118909-2026",
-        "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/118909-2026"
-      }
-    ],
-    "enquiryPeriod": {
-      "endDate": "2027-01-11T17:00:00Z"
-    },
-    "expressionOfInterestDeadline": "2027-01-11T17:00:00Z",
-    "id": "106-IT-25",
+    "description": "Bath & North East Somerset Council is progressing plans to deliver a new home for Fashion Museum Bath through the refurbishment, restoration and redevelopment of the Grade II listed former Old Post Office on New Bond Street, Bath.\nThe project will transform the historic building into a world-class museum and cultural destination, providing new exhibition galleries, learning and community spaces, visitor facilities, and associated supporting infrastructure.\nThe proposed construction works will include the sensitive restoration and adaptation of the existing listed building, structural alterations, new-build elements, mechanical and electrical installations, specialist museum environmental controls and associated external works, including the creation of a new courtyard garden.\nThe development forms a key part of the wider regeneration of Bath's Milsom Quarter and will provide a modern, accessible and sustainable home for the internationally significant Fashion Museum collection.",
+    "id": "ocds-h6vhtk-06a3f4",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "IT software package",
-            "id": "48517000",
+            "description": "Construction work",
+            "id": "45000000",
             "scheme": "CPV"
-          },
+          }
+        ],
+        "deliveryAddresses": [
           {
-            "description": "Software supply services",
-            "id": "72268000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Software support services",
-            "id": "72261000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "IT services: consulting, software development, Internet and support",
-            "id": "72000000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Computer-related management services",
-            "id": "72510000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Software implementation services",
-            "id": "72263000",
-            "scheme": "CPV"
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UKK1"
           }
         ],
         "id": "1",
@@ -120,104 +101,21 @@
     },
     "lots": [
       {
-        "awardCriteria": {
-          "criteria": [
-            {
-              "name": "Social Value",
-              "numbers": [
-                {
-                  "number": 10.0,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "name": "Quality Questions",
-              "numbers": [
-                {
-                  "number": 30.0,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "name": "Demonstration Scenarios",
-              "numbers": [
-                {
-                  "number": 30.0,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "30%",
-              "name": "Price",
-              "numbers": [
-                {
-                  "number": 30.0,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "price"
-            }
-          ]
-        },
         "contractPeriod": {
-          "endDate": "2030-07-31T23:59:59+01:00",
-          "maxExtentDate": "2037-07-31T23:59:59+01:00",
-          "startDate": "2027-08-01T00:00:00+01:00"
+          "endDate": "2029-10-01T23:59:59+01:00",
+          "startDate": "2028-01-01T00:00:00Z"
         },
         "description": null,
-        "hasRenewal": true,
         "id": "1",
-        "renewal": {
-          "description": "7 optional 12 month extensions"
-        },
-        "selectionCriteria": {
-          "criteria": [
-            {
-              "description": "Please see ITT if applicable",
-              "type": "economic"
-            },
-            {
-              "description": "Please see ITT for further detail.",
-              "type": "technical"
-            }
-          ]
-        },
-        "status": "active",
-        "suitability": {
-          "sme": true
-        },
-        "value": {
-          "amount": 1500000.0,
-          "amountGross": 1800000.0,
-          "currency": "GBP"
-        }
+        "status": "planned"
       }
     ],
-    "mainProcurementCategory": "services",
-    "procedure": {
-      "features": "The procurement will be conducted using the Competitive Flexible Procedure and will comprise four stages:\n- Stage 1: Conditions of Participation\n- Stage 2: Tender Stage\n- Stage 3: Demonstration\n- Stage 4: Best and Final Offer (BAFO)\nDocumentation relating to all four stages has been made available to suppliers at the commencement of the procurement process. However, documentation for Stages 2, 3 and 4 is provided in draft form for information purposes only and remains subject to amendment.\nWYP will endeavour to finalise and issue the relevant documentation at the earliest opportunity. The final version of the documentation for each subsequent stage will be issued simultaneously to all suppliers invited to participate in that stage.\nWYP reserves the right to amend, clarify or update the procurement documentation throughout the procedure, where necessary, in accordance with applicable procurement legislation and the principles of transparency and equal treatment. Any amendments will be communicated to all affected suppliers.\nFurther information regarding the operation of the Competitive Flexible Procedure, including the requirements and evaluation arrangements for each stage, is provided within the Invitation to Tender (ITT) documentation."
-    },
-    "procurementMethod": "selective",
-    "procurementMethodDetails": "Competitive flexible procedure",
-    "riskDetails": "As the solution is implemented and adopted across WYP, operational requirements and system usage may increase. WYP therefore reserves the right to procure additional user and/or asset licences, hosting capacity and associated support services throughout the contract term to accommodate evolving organisational requirements.\nThe contract may remain in place for up to 10 years, during which technological advancements may result in new or enhanced functionality becoming available from the appointed supplier. WYP therefore reserves the right to modify the contract to incorporate such developments, including newer technologies, additional functionality and associated services, where these support WYP's evolving operational requirements.",
-    "status": "active",
-    "submissionMethodDetails": "Suppliers must registered on the below tender portal to access all documentation and instructions.\nhttps://atamis-7459.my.site.com/login",
-    "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed",
-      "languages": [
-        "en"
-      ]
-    },
-    "title": "Asset Management and Service Manager Solution",
+    "mainProcurementCategory": "works",
+    "status": "planned",
+    "title": "Fashion Museum Bath - Base Build",
     "value": {
-      "amount": 1500000.0,
-      "amountGross": 1800000.0,
+      "amount": 18000000,
+      "amountGross": 21600000,
       "currency": "GBP"
     }
   }
