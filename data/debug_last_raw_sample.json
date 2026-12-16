@@ -1,97 +1,336 @@
 {
   "buyer": {
-    "id": "GB-PPON-PLVH-3287-JWJV",
-    "name": "Bath & North East Somerset Council"
+    "id": "GB-PPON-PLQJ-5727-JCLR",
+    "name": "Belfast Health and Social Care Trust"
   },
-  "buyerID": [],
-  "date": "2026-12-16T14:22:55Z",
-  "id": "119249-2026",
+  "date": "2026-12-16T15:57:55Z",
+  "id": "119380-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-06a3f4",
+  "ocid": "ocds-h6vhtk-07d47f",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Bath",
-        "postalCode": "BA1 5AW",
-        "region": "UKK12",
-        "streetAddress": "The Guildhall"
+        "locality": "Belfast",
+        "postalCode": "BT9 7AB",
+        "region": "UKN06",
+        "streetAddress": "A Floor, Belfast City Hospital, Lisburn Road"
       },
       "contactPoint": {
-        "email": "procurement@bathnes.gov.uk"
+        "email": "sourcing.palscapital@hscni.net"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - sub-central government",
-            "id": "publicAuthoritySubCentralGovernment",
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
         ]
       },
-      "id": "GB-PPON-PLVH-3287-JWJV",
+      "id": "GB-PPON-PLQJ-5727-JCLR",
       "identifier": {
-        "id": "PLVH-3287-JWJV",
+        "id": "PLQJ-5727-JCLR",
         "scheme": "GB-PPON"
       },
-      "name": "Bath & North East Somerset Council",
+      "name": "Belfast Health and Social Care Trust",
       "roles": [
         "buyer"
+      ]
+    },
+    {
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "Antrim",
+        "postalCode": "BT41 2RL",
+        "region": "UKN0D",
+        "streetAddress": "Bretten Hall, Bush Road"
+      },
+      "contactPoint": {
+        "email": "sourcing.palscapital@hscni.net"
+      },
+      "details": {
+        "classifications": [
+          {
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
+            "scheme": "UK_CA_TYPE"
+          }
+        ]
+      },
+      "id": "GB-PPON-PBRP-6676-CQZY",
+      "identifier": {
+        "id": "PBRP-6676-CQZY",
+        "scheme": "GB-PPON"
+      },
+      "name": "Northern Health and Social Care Trust",
+      "roles": [
+        "buyer"
+      ]
+    },
+    {
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "Belfast",
+        "postalCode": "BT16 1RH",
+        "region": "UKN0E",
+        "streetAddress": "Ulster Hospital, Upper Newtownards Road"
+      },
+      "contactPoint": {
+        "email": "sourcing.palscapital@hscni.net"
+      },
+      "details": {
+        "classifications": [
+          {
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
+            "scheme": "UK_CA_TYPE"
+          }
+        ]
+      },
+      "id": "GB-PPON-PLGY-6381-WWWR",
+      "identifier": {
+        "id": "PLGY-6381-WWWR",
+        "scheme": "GB-PPON"
+      },
+      "name": "South Eastern Health and Social Care Trust",
+      "roles": [
+        "buyer"
+      ]
+    },
+    {
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "Portadown",
+        "postalCode": "BT63 5QQ",
+        "region": "UKN07",
+        "streetAddress": "Craigavon Area Hospital, 68 Lurgan Road"
+      },
+      "contactPoint": {
+        "email": "sourcing.palscapital@hscni.net"
+      },
+      "details": {
+        "classifications": [
+          {
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
+            "scheme": "UK_CA_TYPE"
+          }
+        ]
+      },
+      "id": "GB-PPON-PJCC-1957-RCGP",
+      "identifier": {
+        "id": "PJCC-1957-RCGP",
+        "scheme": "GB-PPON"
+      },
+      "name": "Southern Health and Social Care Trust",
+      "roles": [
+        "buyer"
+      ]
+    },
+    {
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "Londonderry",
+        "postalCode": "BT47 6SB",
+        "region": "UKN0A",
+        "streetAddress": "Altnagelvin Area Hospital, Glenshane Road"
+      },
+      "contactPoint": {
+        "email": "sourcing.palscapital@hscni.net"
+      },
+      "details": {
+        "classifications": [
+          {
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
+            "scheme": "UK_CA_TYPE"
+          }
+        ]
+      },
+      "id": "GB-PPON-PTVW-2397-PWCT",
+      "identifier": {
+        "id": "PTVW-2397-PWCT",
+        "scheme": "GB-PPON"
+      },
+      "name": "Western Health and Social Care Trust",
+      "roles": [
+        "buyer"
+      ]
+    },
+    {
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "Belfast",
+        "postalCode": "BT8 8SG",
+        "region": "UKN0E",
+        "streetAddress": "Site 30 Knockbracken Healthcare Park, Saintfield Road"
+      },
+      "contactPoint": {
+        "email": "sourcing.palscapital@hscni.net"
+      },
+      "details": {
+        "classifications": [
+          {
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
+            "scheme": "UK_CA_TYPE"
+          }
+        ]
+      },
+      "id": "GB-PPON-PDNY-7965-NNDW",
+      "identifier": {
+        "id": "PDNY-7965-NNDW",
+        "scheme": "GB-PPON"
+      },
+      "name": "Northern Ireland Ambulance Service",
+      "roles": [
+        "buyer"
+      ]
+    },
+    {
+      "address": {
+        "country": "GB",
+        "countryName": "United Kingdom",
+        "locality": "Belfast",
+        "postalCode": "BT12 6HU",
+        "region": "UKN06",
+        "streetAddress": "77 Boucher Crescent"
+      },
+      "contactPoint": {
+        "email": "sourcing.palscapital@hscni.net"
+      },
+      "id": "GB-PPON-PWNJ-1991-NGDW",
+      "identifier": {
+        "id": "PWNJ-1991-NGDW",
+        "scheme": "GB-PPON"
+      },
+      "name": "Regional Business Services Organisation Procurement and Logistics Service",
+      "roleDetails": "Tendering service for Health Service NI entities",
+      "roles": [
+        "procuringEntity",
+        "processContactPoint"
       ]
     }
   ],
   "planning": {
-    "documents": [
-      {
-        "datePublished": "2026-12-16T14:22:55Z",
-        "description": "Preliminary market engagement notice on Find a Tender",
-        "documentType": "marketEngagementNotice",
-        "format": "text/html",
-        "id": "119249-2026",
-        "noticeType": "UK2",
-        "url": "https://www.find-tender.service.gov.uk/Notice/119249-2026"
-      }
-    ],
-    "milestones": [
-      {
-        "description": "Bath & North East Somerset Council invites interested contractors to attend a market engagement session for the Fashion Museum Bath project - Basebuild.\nThe Council will host an online presentation via Microsoft Teams on Thursday 7 January 2027 at 2:00pm to outline the project scope, anticipated programme and procurement approach.\nThe session will be documented, with relevant information shared as part of the subsequent tender process to ensure transparency and equal access to information.\nOrganisations wishing to join the engagement session should confirm their interest in attending to: administration@focus-consultants.com\nSubject line: Fashion Museum Bath – Contractor Market Engagement Attendance\n•\tPlease include organisation name and contact details of invitees,\nContractors are requested to submit questions in advance of the meeting to the email address above. The project team will endeavour to address as many pre-submitted questions as possible within the time allocated.",
-        "dueDate": "2027-01-07T23:59:59Z",
-        "id": "engagement",
-        "status": "scheduled",
-        "type": "engagement"
-      }
-    ]
+    "noEngagementNoticeRationale": "N/A"
   },
   "tag": [
-    "planning"
+    "tender"
   ],
   "tender": {
     "aboveThreshold": true,
-    "communication": {
-      "futureNoticeDate": "2027-02-01T23:59:59Z"
+    "awardPeriod": {
+      "endDate": "2027-03-01T23:59:59+00:00"
     },
-    "description": "Bath & North East Somerset Council is progressing plans to deliver a new home for Fashion Museum Bath through the refurbishment, restoration and redevelopment of the Grade II listed former Old Post Office on New Bond Street, Bath.\nThe project will transform the historic building into a world-class museum and cultural destination, providing new exhibition galleries, learning and community spaces, visitor facilities, and associated supporting infrastructure.\nThe proposed construction works will include the sensitive restoration and adaptation of the existing listed building, structural alterations, new-build elements, mechanical and electrical installations, specialist museum environmental controls and associated external works, including the creation of a new courtyard garden.\nThe development forms a key part of the wider regeneration of Bath's Milsom Quarter and will provide a modern, accessible and sustainable home for the internationally significant Fashion Museum collection.",
-    "id": "ocds-h6vhtk-06a3f4",
+    "description": "Vital Signs Monitors and Associated Equipment 6070828",
+    "documents": [
+      {
+        "description": "Not published",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
+      },
+      {
+        "datePublished": "2026-12-16T15:57:55Z",
+        "description": "Tender notice on Find a Tender",
+        "documentType": "tenderNotice",
+        "format": "text/html",
+        "id": "119380-2026",
+        "noticeType": "UK4",
+        "url": "https://www.find-tender.service.gov.uk/Notice/119380-2026"
+      }
+    ],
+    "enquiryPeriod": {
+      "endDate": "2027-01-22T23:59:59+00:00"
+    },
+    "hasRecurrence": true,
+    "id": "6070828",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Construction work",
-            "id": "45000000",
+            "description": "Medical equipments, pharmaceuticals and personal care products",
+            "id": "33000000",
             "scheme": "CPV"
-          }
-        ],
-        "deliveryAddresses": [
+          },
           {
-            "country": "GB",
-            "countryName": "United Kingdom",
-            "region": "UKK1"
+            "description": "Medical equipments",
+            "id": "33100000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Patient-monitoring system",
+            "id": "33195000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Monitors",
+            "id": "33195100",
+            "scheme": "CPV"
           }
         ],
         "id": "1",
         "relatedLot": "1"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Medical equipments, pharmaceuticals and personal care products",
+            "id": "33000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Medical equipments",
+            "id": "33100000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Patient-monitoring system",
+            "id": "33195000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Monitors",
+            "id": "33195100",
+            "scheme": "CPV"
+          }
+        ],
+        "id": "2",
+        "relatedLot": "2"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Medical equipments, pharmaceuticals and personal care products",
+            "id": "33000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Medical equipments",
+            "id": "33100000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Patient-monitoring system",
+            "id": "33195000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Monitors",
+            "id": "33195100",
+            "scheme": "CPV"
+          }
+        ],
+        "id": "3",
+        "relatedLot": "3"
       }
     ],
     "legalBasis": {
@@ -101,21 +340,186 @@
     },
     "lots": [
       {
-        "contractPeriod": {
-          "endDate": "2029-10-01T23:59:59+01:00",
-          "startDate": "2028-01-01T00:00:00Z"
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "Pass/Fail as detailed in tender documentation",
+              "name": "Award Criteria - Mandatory Quality Assessment - Product Specifications",
+              "type": "quality"
+            },
+            {
+              "description": "Pass/Fail as detailed in tender documentation",
+              "name": "Award Criteria - Quality - Validation of Product Specifications",
+              "type": "quality"
+            },
+            {
+              "description": "60% - Scored Quality Assessment as detailed in the tender documentation",
+              "name": "Award Criteria - Quality - Product Assessment Criteria",
+              "type": "quality"
+            },
+            {
+              "description": "10% - Scored Quality Assessment as detailed in the tender documentation",
+              "name": "Quality - Desirable Sustainability Criteria Assessment",
+              "type": "quality"
+            },
+            {
+              "description": "30% as detailed in the tender documentation",
+              "name": "Price",
+              "type": "price"
+            }
+          ],
+          "weightingDescription": "As detailed in the Tender documentation"
         },
-        "description": null,
+        "contractPeriod": {
+          "endDate": "2031-05-31T23:59:59+01:00",
+          "startDate": "2027-06-01T00:00:00+01:00"
+        },
+        "description": "This Lot will include Vital Sign Monitors with Display Screens",
+        "hasOptions": true,
         "id": "1",
-        "status": "planned"
+        "options": {
+          "description": "The right to additional purchases while the contract is valid. The buyer reserves the right to increase the product range depending on Service User requirements. The estimated values quoted allow for potential growth and increases to service."
+        },
+        "status": "active",
+        "title": "Vital Signs Monitor with Display Screen",
+        "value": {
+          "amount": 5159403.03,
+          "amountGross": 6191283.64,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "Pass/Fail as detailed in tender documentation",
+              "name": "Award Criteria - Mandatory Quality Assessment - Product Specifications",
+              "type": "quality"
+            },
+            {
+              "description": "Pass/Fail as detailed in tender documentation",
+              "name": "Award Criteria - Quality - Validation of Product Specifications",
+              "type": "quality"
+            },
+            {
+              "description": "60% - Scored Quality Assessment as detailed in the tender documentation",
+              "name": "Award Criteria - Quality - Product Assessment Criteria",
+              "type": "quality"
+            },
+            {
+              "description": "10% - Scored Quality Assessment as detailed in the tender documentation",
+              "name": "Quality - Desirable Sustainability Criteria Assessment",
+              "type": "quality"
+            },
+            {
+              "description": "30% as detailed in the tender documentation",
+              "name": "Price",
+              "type": "price"
+            }
+          ],
+          "weightingDescription": "As detailed in the Tender documentation"
+        },
+        "contractPeriod": {
+          "endDate": "2031-05-31T23:59:59+01:00",
+          "startDate": "2027-06-01T00:00:00+01:00"
+        },
+        "description": "This Lot will include Vital Sign Monitors with Display Screens to include an ECG Rhythm",
+        "hasOptions": true,
+        "id": "2",
+        "options": {
+          "description": "The right to additional purchases while the contract is valid. The buyer reserves the right to increase the product range depending on Service User requirements. The estimated values quoted allow for potential growth and increases to service."
+        },
+        "status": "active",
+        "title": "Vital Signs Monitor with Display Screen to include an ECG Rhythm",
+        "value": {
+          "amount": 5159403.03,
+          "amountGross": 6191283.64,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "Pass/Fail as detailed in tender documentation",
+              "name": "Award Criteria - Mandatory Quality Assessment - Product Specifications",
+              "type": "quality"
+            },
+            {
+              "description": "Pass/Fail as detailed in tender documentation",
+              "name": "Award Criteria - Quality - Validation of Product Specifications",
+              "type": "quality"
+            },
+            {
+              "description": "60% - Scored Quality Assessment as detailed in the tender documentation",
+              "name": "Award Criteria - Quality - Product Assessment Criteria",
+              "type": "quality"
+            },
+            {
+              "description": "10% - Scored Quality Assessment as detailed in the tender documentation",
+              "name": "Quality - Desirable Sustainability Criteria Assessment",
+              "type": "quality"
+            },
+            {
+              "description": "30% as detailed in the tender documentation",
+              "name": "Price",
+              "type": "price"
+            }
+          ],
+          "weightingDescription": "As detailed in the Tender documentation"
+        },
+        "contractPeriod": {
+          "endDate": "2031-05-31T23:59:59+01:00",
+          "startDate": "2027-06-01T00:00:00+01:00"
+        },
+        "description": "This Lot will include Vital Signs Spot Monitors",
+        "hasOptions": true,
+        "id": "3",
+        "options": {
+          "description": "The right to additional purchases while the contract is valid. The buyer reserves the right to increase the product range depending on Service User requirements. The estimated values quoted allow for potential growth and increases to service."
+        },
+        "status": "active",
+        "title": "Vital Signs Spot Monitor",
+        "value": {
+          "amount": 5159403.03,
+          "amountGross": 6191283.64,
+          "currency": "GBP"
+        }
       }
     ],
-    "mainProcurementCategory": "works",
-    "status": "planned",
-    "title": "Fashion Museum Bath - Base Build",
+    "mainProcurementCategory": "goods",
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "recurrence": {
+      "dates": [
+        {
+          "startDate": "2030-11-01T23:59:59+00:00"
+        }
+      ]
+    },
+    "status": "active",
+    "submissionMethodDetails": "https://etenders.gov.uk/epps",
+    "submissionTerms": {
+      "electronicSubmissionPolicy": "allowed",
+      "languages": [
+        "en"
+      ]
+    },
+    "techniques": {
+      "frameworkAgreement": {
+        "description": "Refer to tender documentation",
+        "method": "withAndWithoutReopeningCompetition",
+        "type": "closed"
+      },
+      "hasFrameworkAgreement": true
+    },
+    "tenderPeriod": {
+      "endDate": "2027-01-29T23:59:59+00:00"
+    },
+    "title": "Vital Signs Monitors and Associated Equipment",
     "value": {
-      "amount": 18000000,
-      "amountGross": 21600000,
+      "amount": 5159403.03,
+      "amountGross": 6191283.64,
       "currency": "GBP"
     }
   }

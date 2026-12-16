@@ -41,6 +41,7 @@
   "ocds-h6vhtk-06b788:planning": "2026-12-05",
   "ocds-h6vhtk-06b9f6": "2026-12-06",
   "ocds-h6vhtk-06bbe9": "2026-11-27",
+  "ocds-h6vhtk-06bc10": "2026-12-16",
   "ocds-h6vhtk-06c09b": "2026-12-08",
   "ocds-h6vhtk-06ccf3": "2026-12-07",
   "ocds-h6vhtk-06d2ab": "2026-12-16",
@@ -70,6 +71,7 @@
   "ocds-h6vhtk-0780d6": "2026-12-06",
   "ocds-h6vhtk-0781f6": "2026-11-26",
   "ocds-h6vhtk-078371:planning": "2026-12-14",
+  "ocds-h6vhtk-0783b8": "2026-12-16",
   "ocds-h6vhtk-0783ff": "2026-12-08",
   "ocds-h6vhtk-07863b:planning": "2026-12-07",
   "ocds-h6vhtk-0786f2": "2026-12-08",
@@ -309,7 +311,7 @@
   "ocds-h6vhtk-07cbbd": "2026-12-11",
   "ocds-h6vhtk-07cbe9:planning": "2026-12-11",
   "ocds-h6vhtk-07cbf2:planning": "2026-12-11",
-  "ocds-h6vhtk-07cc02": "2026-12-11",
+  "ocds-h6vhtk-07cc02": "2026-12-16",
   "ocds-h6vhtk-07cc17": "2026-12-11",
   "ocds-h6vhtk-07cc32:planning": "2026-12-11",
   "ocds-h6vhtk-07cc35": "2026-12-12",
@@ -414,5 +416,11 @@
   "ocds-h6vhtk-07d3fd:planning": "2026-12-16",
   "ocds-h6vhtk-07d40f:planning": "2026-12-16",
   "ocds-h6vhtk-07d412": "2026-12-16",
-  "ocds-h6vhtk-07d413": "2026-12-16"
+  "ocds-h6vhtk-07d413": "2026-12-16",
+  "ocds-h6vhtk-07d448": "2026-12-16",
+  "ocds-h6vhtk-07d455:planning": "2026-12-16",
+  "ocds-h6vhtk-07d465": "2026-12-16",
+  "ocds-h6vhtk-07d46d:planning": "2026-12-16",
+  "ocds-h6vhtk-07d470": "2026-12-16",
+  "ocds-h6vhtk-07d472:planning": "2026-12-16"
 }
