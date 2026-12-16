@@ -1,27 +1,26 @@
 {
   "buyer": {
-    "id": "GB-PPON-PRNP-1874-YZZR",
-    "name": "Hull City Council"
+    "id": "GB-PPON-PHYG-7328-ZLQJ",
+    "name": "West Yorkshire Combined Authority"
   },
-  "date": "2026-12-14T20:30:40Z",
-  "id": "118376-2026",
+  "buyerID": [],
+  "date": "2026-12-15T22:38:49Z",
+  "id": "118909-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07d23c",
+  "ocid": "ocds-h6vhtk-06da34",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Hull",
-        "postalCode": "HU1 2AA",
-        "region": "UKE11",
-        "streetAddress": "The Guildhall, Alfred Gelder Street"
+        "locality": "Leeds",
+        "postalCode": "LS1 2DE",
+        "region": "UKE42",
+        "streetAddress": "Wellington House, 40-50 Wellington Street"
       },
       "contactPoint": {
-        "email": "mark.homersham@hullcc.gov.uk",
-        "name": "Mark Homersham",
-        "telephone": "+44 1482613694"
+        "email": "yb.procurement@westyorkshire.police.uk"
       },
       "details": {
         "classifications": [
@@ -31,14 +30,14 @@
             "scheme": "UK_CA_TYPE"
           }
         ],
-        "url": "https://www.hull.gov.uk/"
+        "url": "https://atamis-7459.my.site.com/s/Welcome"
       },
-      "id": "GB-PPON-PRNP-1874-YZZR",
+      "id": "GB-PPON-PHYG-7328-ZLQJ",
       "identifier": {
-        "id": "PRNP-1874-YZZR",
+        "id": "PHYG-7328-ZLQJ",
         "scheme": "GB-PPON"
       },
-      "name": "Hull City Council",
+      "name": "West Yorkshire Combined Authority",
       "roles": [
         "buyer"
       ]
@@ -48,94 +47,70 @@
     "tender"
   ],
   "tender": {
-    "aboveThreshold": false,
-    "additionalProcurementCategories": [
-      "services"
-    ],
-    "description": "Hull City Council (HCC - the Authority) is seeking to procure the supply and installation of sustainable drainage (SuDS) planters, which are specially designed to take water from the roof of properties, slowing down and diverting the release of any water into the city’s drainage system, therefore helping to reduce localised flooding. HCC also require the incorporation of habitat boxes to encourage wildlife within the planter units. The requirement is for the supply and installation of eight (8) planters during early 2027, with all requirements to be completed by no later than 31 March 2027. Full details of the specific requirements are contained within the published RFQ (Tender) documentation.",
+    "aboveThreshold": true,
+    "awardPeriod": {
+      "endDate": "2027-07-01T23:59:59+01:00"
+    },
+    "contractTerms": {
+      "financialTerms": "Please ITT documents for further details."
+    },
+    "description": "West Yorkshire Police are looking to procure a new Asset Management and Service Management System. The solution will improve the management, visibility and control of assets throughout their lifecycle while modernising service management through greater automation, integration, self-service, reporting and governance. It will provide a scalable platform capable of supporting WYP’s current operational requirements and future organisational growth. \nThe current scope includes Digital Policing, Estates, Business Support, Health & Safety, PAVA, and departments that currently use Microsoft Service Manager, including People and Finance. It will support the management of a broad range of asset types, including IT hardware and software, stock and inventory, Estates assets and other operational or organisational assets within scope. The solution will be implemented, configured and deployed to replace Microsoft Service Manager, manage assets throughout their lifecycle and integrate Asset Management with Service Management and other relevant WYP systems and data sources. This will provide stronger asset stewardship and accountability, improve the accuracy and visibility of asset and service data, reduce manual administration, support faster and more consistent resolution of incidents and requests, strengthen compliance and auditability, and improve reporting and operational decision-making. The solution is intended to support expansion across departments and asset types where required. \nThe contract is intended to run a for a minimum of 3 years, with 7 optional 12 month extensions.",
     "documents": [
       {
-        "datePublished": "2026-12-14T20:30:40Z",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
+      },
+      {
+        "datePublished": "2026-12-15T22:38:49Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "118376-2026",
+        "id": "118909-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/118376-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/118909-2026"
       }
     ],
     "enquiryPeriod": {
-      "endDate": "2027-01-05T16:00:00+00:00"
+      "endDate": "2027-01-11T17:00:00Z"
     },
-    "id": "100117065",
+    "expressionOfInterestDeadline": "2027-01-11T17:00:00Z",
+    "id": "106-IT-25",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Seeders, planters or transplanters",
-            "id": "16130000",
+            "description": "IT software package",
+            "id": "48517000",
             "scheme": "CPV"
           },
           {
-            "description": "Horticultural and nursery products",
-            "id": "03120000",
+            "description": "Software supply services",
+            "id": "72268000",
             "scheme": "CPV"
           },
           {
-            "description": "Horticultural products",
-            "id": "03121000",
+            "description": "Software support services",
+            "id": "72261000",
             "scheme": "CPV"
           },
           {
-            "description": "Ornamental plants, grasses, mosses or lichens",
-            "id": "03441000",
+            "description": "IT services: consulting, software development, Internet and support",
+            "id": "72000000",
             "scheme": "CPV"
           },
           {
-            "description": "Plants",
-            "id": "03451000",
+            "description": "Computer-related management services",
+            "id": "72510000",
             "scheme": "CPV"
           },
           {
-            "description": "Bedding plants",
-            "id": "03451100",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Drainage equipment",
-            "id": "43324000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Drainage pipes",
-            "id": "44163110",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Drainage and surface works",
-            "id": "45232451",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Horticultural services",
-            "id": "77300000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Planting and maintenance services of green areas",
-            "id": "77310000",
+            "description": "Software implementation services",
+            "id": "72263000",
             "scheme": "CPV"
           }
         ],
-        "deliveryAddresses": [
-          {
-            "country": "GB",
-            "countryName": "United Kingdom",
-            "region": "UKE11"
-          }
-        ],
-        "id": "LOT-0000",
-        "relatedLot": "LOT-0000"
+        "id": "1",
+        "relatedLot": "1"
       }
     ],
     "legalBasis": {
@@ -146,40 +121,103 @@
     "lots": [
       {
         "awardCriteria": {
-          "description": "100% Price"
+          "criteria": [
+            {
+              "name": "Social Value",
+              "numbers": [
+                {
+                  "number": 10.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Quality Questions",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Demonstration Scenarios",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "30%",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 30.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            }
+          ]
         },
         "contractPeriod": {
-          "endDate": "2027-03-31T23:59:59+01:00",
-          "startDate": "2027-02-01T00:00:00Z"
+          "endDate": "2030-07-31T23:59:59+01:00",
+          "maxExtentDate": "2037-07-31T23:59:59+01:00",
+          "startDate": "2027-08-01T00:00:00+01:00"
         },
         "description": null,
-        "id": "LOT-0000",
+        "hasRenewal": true,
+        "id": "1",
+        "renewal": {
+          "description": "7 optional 12 month extensions"
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Please see ITT if applicable",
+              "type": "economic"
+            },
+            {
+              "description": "Please see ITT for further detail.",
+              "type": "technical"
+            }
+          ]
+        },
         "status": "active",
         "suitability": {
           "sme": true
         },
         "value": {
-          "amount": 25000,
-          "amountGross": 30000,
+          "amount": 1500000.0,
+          "amountGross": 1800000.0,
           "currency": "GBP"
         }
       }
     ],
-    "mainProcurementCategory": "goods",
-    "procurementMethod": "open",
-    "procurementMethodDetails": "Below threshold - open competition",
+    "mainProcurementCategory": "services",
+    "procedure": {
+      "features": "The procurement will be conducted using the Competitive Flexible Procedure and will comprise four stages:\n- Stage 1: Conditions of Participation\n- Stage 2: Tender Stage\n- Stage 3: Demonstration\n- Stage 4: Best and Final Offer (BAFO)\nDocumentation relating to all four stages has been made available to suppliers at the commencement of the procurement process. However, documentation for Stages 2, 3 and 4 is provided in draft form for information purposes only and remains subject to amendment.\nWYP will endeavour to finalise and issue the relevant documentation at the earliest opportunity. The final version of the documentation for each subsequent stage will be issued simultaneously to all suppliers invited to participate in that stage.\nWYP reserves the right to amend, clarify or update the procurement documentation throughout the procedure, where necessary, in accordance with applicable procurement legislation and the principles of transparency and equal treatment. Any amendments will be communicated to all affected suppliers.\nFurther information regarding the operation of the Competitive Flexible Procedure, including the requirements and evaluation arrangements for each stage, is provided within the Invitation to Tender (ITT) documentation."
+    },
+    "procurementMethod": "selective",
+    "procurementMethodDetails": "Competitive flexible procedure",
+    "riskDetails": "As the solution is implemented and adopted across WYP, operational requirements and system usage may increase. WYP therefore reserves the right to procure additional user and/or asset licences, hosting capacity and associated support services throughout the contract term to accommodate evolving organisational requirements.\nThe contract may remain in place for up to 10 years, during which technological advancements may result in new or enhanced functionality becoming available from the appointed supplier. WYP therefore reserves the right to modify the contract to incorporate such developments, including newer technologies, additional functionality and associated services, where these support WYP's evolving operational requirements.",
     "status": "active",
-    "submissionMethodDetails": "https://uk.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=112098&TID100117065&B=",
+    "submissionMethodDetails": "Suppliers must registered on the below tender portal to access all documentation and instructions.\nhttps://atamis-7459.my.site.com/login",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed"
+      "electronicSubmissionPolicy": "allowed",
+      "languages": [
+        "en"
+      ]
     },
-    "tenderPeriod": {
-      "endDate": "2027-01-08T12:00:00+00:00"
-    },
-    "title": "The Supply and Installation of Sustainable Drainage Planters, Kingston upon Hull",
+    "title": "Asset Management and Service Manager Solution",
     "value": {
-      "amount": 25000,
-      "amountGross": 30000,
+      "amount": 1500000.0,
+      "amountGross": 1800000.0,
       "currency": "GBP"
     }
   }
