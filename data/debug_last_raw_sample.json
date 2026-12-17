@@ -1,336 +1,101 @@
 {
   "buyer": {
-    "id": "GB-PPON-PLQJ-5727-JCLR",
-    "name": "Belfast Health and Social Care Trust"
+    "id": "GB-PPON-PQQL-9321-BBQX",
+    "name": "Surrey Heath Borough Council"
   },
-  "date": "2026-12-16T15:57:55Z",
-  "id": "119380-2026",
+  "buyerID": [],
+  "date": "2026-12-17T11:38:40Z",
+  "id": "119663-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07d47f",
+  "ocid": "ocds-h6vhtk-07d528",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Belfast",
-        "postalCode": "BT9 7AB",
-        "region": "UKN06",
-        "streetAddress": "A Floor, Belfast City Hospital, Lisburn Road"
+        "locality": "Camberley",
+        "postalCode": "GU15 3HD",
+        "region": "UKJ25",
+        "streetAddress": "Surrey Heath House, Knoll Road"
       },
       "contactPoint": {
-        "email": "sourcing.palscapital@hscni.net"
+        "email": "andrew.rushmer@surreyheath.gov.uk",
+        "name": "Andrew Rushmer",
+        "telephone": "01276 707100"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
+            "description": "Public authority - sub-central government",
+            "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
         ]
       },
-      "id": "GB-PPON-PLQJ-5727-JCLR",
+      "id": "GB-PPON-PQQL-9321-BBQX",
       "identifier": {
-        "id": "PLQJ-5727-JCLR",
+        "id": "PQQL-9321-BBQX",
         "scheme": "GB-PPON"
       },
-      "name": "Belfast Health and Social Care Trust",
+      "name": "Surrey Heath Borough Council",
       "roles": [
         "buyer"
-      ]
-    },
-    {
-      "address": {
-        "country": "GB",
-        "countryName": "United Kingdom",
-        "locality": "Antrim",
-        "postalCode": "BT41 2RL",
-        "region": "UKN0D",
-        "streetAddress": "Bretten Hall, Bush Road"
-      },
-      "contactPoint": {
-        "email": "sourcing.palscapital@hscni.net"
-      },
-      "details": {
-        "classifications": [
-          {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
-            "scheme": "UK_CA_TYPE"
-          }
-        ]
-      },
-      "id": "GB-PPON-PBRP-6676-CQZY",
-      "identifier": {
-        "id": "PBRP-6676-CQZY",
-        "scheme": "GB-PPON"
-      },
-      "name": "Northern Health and Social Care Trust",
-      "roles": [
-        "buyer"
-      ]
-    },
-    {
-      "address": {
-        "country": "GB",
-        "countryName": "United Kingdom",
-        "locality": "Belfast",
-        "postalCode": "BT16 1RH",
-        "region": "UKN0E",
-        "streetAddress": "Ulster Hospital, Upper Newtownards Road"
-      },
-      "contactPoint": {
-        "email": "sourcing.palscapital@hscni.net"
-      },
-      "details": {
-        "classifications": [
-          {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
-            "scheme": "UK_CA_TYPE"
-          }
-        ]
-      },
-      "id": "GB-PPON-PLGY-6381-WWWR",
-      "identifier": {
-        "id": "PLGY-6381-WWWR",
-        "scheme": "GB-PPON"
-      },
-      "name": "South Eastern Health and Social Care Trust",
-      "roles": [
-        "buyer"
-      ]
-    },
-    {
-      "address": {
-        "country": "GB",
-        "countryName": "United Kingdom",
-        "locality": "Portadown",
-        "postalCode": "BT63 5QQ",
-        "region": "UKN07",
-        "streetAddress": "Craigavon Area Hospital, 68 Lurgan Road"
-      },
-      "contactPoint": {
-        "email": "sourcing.palscapital@hscni.net"
-      },
-      "details": {
-        "classifications": [
-          {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
-            "scheme": "UK_CA_TYPE"
-          }
-        ]
-      },
-      "id": "GB-PPON-PJCC-1957-RCGP",
-      "identifier": {
-        "id": "PJCC-1957-RCGP",
-        "scheme": "GB-PPON"
-      },
-      "name": "Southern Health and Social Care Trust",
-      "roles": [
-        "buyer"
-      ]
-    },
-    {
-      "address": {
-        "country": "GB",
-        "countryName": "United Kingdom",
-        "locality": "Londonderry",
-        "postalCode": "BT47 6SB",
-        "region": "UKN0A",
-        "streetAddress": "Altnagelvin Area Hospital, Glenshane Road"
-      },
-      "contactPoint": {
-        "email": "sourcing.palscapital@hscni.net"
-      },
-      "details": {
-        "classifications": [
-          {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
-            "scheme": "UK_CA_TYPE"
-          }
-        ]
-      },
-      "id": "GB-PPON-PTVW-2397-PWCT",
-      "identifier": {
-        "id": "PTVW-2397-PWCT",
-        "scheme": "GB-PPON"
-      },
-      "name": "Western Health and Social Care Trust",
-      "roles": [
-        "buyer"
-      ]
-    },
-    {
-      "address": {
-        "country": "GB",
-        "countryName": "United Kingdom",
-        "locality": "Belfast",
-        "postalCode": "BT8 8SG",
-        "region": "UKN0E",
-        "streetAddress": "Site 30 Knockbracken Healthcare Park, Saintfield Road"
-      },
-      "contactPoint": {
-        "email": "sourcing.palscapital@hscni.net"
-      },
-      "details": {
-        "classifications": [
-          {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
-            "scheme": "UK_CA_TYPE"
-          }
-        ]
-      },
-      "id": "GB-PPON-PDNY-7965-NNDW",
-      "identifier": {
-        "id": "PDNY-7965-NNDW",
-        "scheme": "GB-PPON"
-      },
-      "name": "Northern Ireland Ambulance Service",
-      "roles": [
-        "buyer"
-      ]
-    },
-    {
-      "address": {
-        "country": "GB",
-        "countryName": "United Kingdom",
-        "locality": "Belfast",
-        "postalCode": "BT12 6HU",
-        "region": "UKN06",
-        "streetAddress": "77 Boucher Crescent"
-      },
-      "contactPoint": {
-        "email": "sourcing.palscapital@hscni.net"
-      },
-      "id": "GB-PPON-PWNJ-1991-NGDW",
-      "identifier": {
-        "id": "PWNJ-1991-NGDW",
-        "scheme": "GB-PPON"
-      },
-      "name": "Regional Business Services Organisation Procurement and Logistics Service",
-      "roleDetails": "Tendering service for Health Service NI entities",
-      "roles": [
-        "procuringEntity",
-        "processContactPoint"
       ]
     }
   ],
-  "planning": {
-    "noEngagementNoticeRationale": "N/A"
-  },
   "tag": [
     "tender"
   ],
   "tender": {
-    "aboveThreshold": true,
-    "awardPeriod": {
-      "endDate": "2027-03-01T23:59:59+00:00"
-    },
-    "description": "Vital Signs Monitors and Associated Equipment 6070828",
+    "aboveThreshold": false,
+    "description": "The production of a new/updated Strategic Flood Risk Assessment Level 1 in order to provide evidence to underpin the Surrey Heath Local Plan Review.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-Camberley:-Environmental-engineering-consultancy-services./8U588YT75X\nTo respond to this opportunity, please click here: \nhttps://www.delta-esourcing.com/respond/8U588YT75X",
     "documents": [
       {
-        "description": "Not published",
-        "documentType": "conflictOfInterest",
-        "id": "conflictOfInterest"
-      },
-      {
-        "datePublished": "2026-12-16T15:57:55Z",
+        "datePublished": "2026-12-17T11:38:40Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "119380-2026",
+        "id": "119663-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/119380-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/119663-2026"
       }
     ],
     "enquiryPeriod": {
-      "endDate": "2027-01-22T23:59:59+00:00"
+      "endDate": "2027-01-15T12:00:00+00:00"
     },
-    "hasRecurrence": true,
-    "id": "6070828",
+    "id": "ocds-h6vhtk-07d528",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Medical equipments, pharmaceuticals and personal care products",
-            "id": "33000000",
+            "description": "Environmental engineering consultancy services",
+            "id": "71313000",
             "scheme": "CPV"
           },
           {
-            "description": "Medical equipments",
-            "id": "33100000",
+            "description": "Environmental services",
+            "id": "90700000",
             "scheme": "CPV"
           },
           {
-            "description": "Patient-monitoring system",
-            "id": "33195000",
+            "description": "Environmental planning",
+            "id": "90712000",
             "scheme": "CPV"
           },
           {
-            "description": "Monitors",
-            "id": "33195100",
+            "description": "Urban environmental development planning",
+            "id": "90712100",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Environmental issues consultancy services",
+            "id": "90713000",
             "scheme": "CPV"
           }
         ],
         "id": "1",
         "relatedLot": "1"
-      },
-      {
-        "additionalClassifications": [
-          {
-            "description": "Medical equipments, pharmaceuticals and personal care products",
-            "id": "33000000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Medical equipments",
-            "id": "33100000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Patient-monitoring system",
-            "id": "33195000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Monitors",
-            "id": "33195100",
-            "scheme": "CPV"
-          }
-        ],
-        "id": "2",
-        "relatedLot": "2"
-      },
-      {
-        "additionalClassifications": [
-          {
-            "description": "Medical equipments, pharmaceuticals and personal care products",
-            "id": "33000000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Medical equipments",
-            "id": "33100000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Patient-monitoring system",
-            "id": "33195000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Monitors",
-            "id": "33195100",
-            "scheme": "CPV"
-          }
-        ],
-        "id": "3",
-        "relatedLot": "3"
       }
     ],
     "legalBasis": {
@@ -343,183 +108,59 @@
         "awardCriteria": {
           "criteria": [
             {
-              "description": "Pass/Fail as detailed in tender documentation",
-              "name": "Award Criteria - Mandatory Quality Assessment - Product Specifications",
-              "type": "quality"
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 60,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
             },
             {
-              "description": "Pass/Fail as detailed in tender documentation",
-              "name": "Award Criteria - Quality - Validation of Product Specifications",
-              "type": "quality"
-            },
-            {
-              "description": "60% - Scored Quality Assessment as detailed in the tender documentation",
-              "name": "Award Criteria - Quality - Product Assessment Criteria",
-              "type": "quality"
-            },
-            {
-              "description": "10% - Scored Quality Assessment as detailed in the tender documentation",
-              "name": "Quality - Desirable Sustainability Criteria Assessment",
-              "type": "quality"
-            },
-            {
-              "description": "30% as detailed in the tender documentation",
               "name": "Price",
+              "numbers": [
+                {
+                  "number": 40,
+                  "weight": "percentageExact"
+                }
+              ],
               "type": "price"
             }
-          ],
-          "weightingDescription": "As detailed in the Tender documentation"
+          ]
         },
         "contractPeriod": {
-          "endDate": "2031-05-31T23:59:59+01:00",
-          "startDate": "2027-06-01T00:00:00+01:00"
+          "endDate": "2027-09-03T23:59:59+01:00",
+          "startDate": "2027-01-27T00:00:00+00:00"
         },
-        "description": "This Lot will include Vital Sign Monitors with Display Screens",
-        "hasOptions": true,
+        "description": null,
         "id": "1",
-        "options": {
-          "description": "The right to additional purchases while the contract is valid. The buyer reserves the right to increase the product range depending on Service User requirements. The estimated values quoted allow for potential growth and increases to service."
-        },
         "status": "active",
-        "title": "Vital Signs Monitor with Display Screen",
+        "suitability": {
+          "sme": true
+        },
         "value": {
-          "amount": 5159403.03,
-          "amountGross": 6191283.64,
-          "currency": "GBP"
-        }
-      },
-      {
-        "awardCriteria": {
-          "criteria": [
-            {
-              "description": "Pass/Fail as detailed in tender documentation",
-              "name": "Award Criteria - Mandatory Quality Assessment - Product Specifications",
-              "type": "quality"
-            },
-            {
-              "description": "Pass/Fail as detailed in tender documentation",
-              "name": "Award Criteria - Quality - Validation of Product Specifications",
-              "type": "quality"
-            },
-            {
-              "description": "60% - Scored Quality Assessment as detailed in the tender documentation",
-              "name": "Award Criteria - Quality - Product Assessment Criteria",
-              "type": "quality"
-            },
-            {
-              "description": "10% - Scored Quality Assessment as detailed in the tender documentation",
-              "name": "Quality - Desirable Sustainability Criteria Assessment",
-              "type": "quality"
-            },
-            {
-              "description": "30% as detailed in the tender documentation",
-              "name": "Price",
-              "type": "price"
-            }
-          ],
-          "weightingDescription": "As detailed in the Tender documentation"
-        },
-        "contractPeriod": {
-          "endDate": "2031-05-31T23:59:59+01:00",
-          "startDate": "2027-06-01T00:00:00+01:00"
-        },
-        "description": "This Lot will include Vital Sign Monitors with Display Screens to include an ECG Rhythm",
-        "hasOptions": true,
-        "id": "2",
-        "options": {
-          "description": "The right to additional purchases while the contract is valid. The buyer reserves the right to increase the product range depending on Service User requirements. The estimated values quoted allow for potential growth and increases to service."
-        },
-        "status": "active",
-        "title": "Vital Signs Monitor with Display Screen to include an ECG Rhythm",
-        "value": {
-          "amount": 5159403.03,
-          "amountGross": 6191283.64,
-          "currency": "GBP"
-        }
-      },
-      {
-        "awardCriteria": {
-          "criteria": [
-            {
-              "description": "Pass/Fail as detailed in tender documentation",
-              "name": "Award Criteria - Mandatory Quality Assessment - Product Specifications",
-              "type": "quality"
-            },
-            {
-              "description": "Pass/Fail as detailed in tender documentation",
-              "name": "Award Criteria - Quality - Validation of Product Specifications",
-              "type": "quality"
-            },
-            {
-              "description": "60% - Scored Quality Assessment as detailed in the tender documentation",
-              "name": "Award Criteria - Quality - Product Assessment Criteria",
-              "type": "quality"
-            },
-            {
-              "description": "10% - Scored Quality Assessment as detailed in the tender documentation",
-              "name": "Quality - Desirable Sustainability Criteria Assessment",
-              "type": "quality"
-            },
-            {
-              "description": "30% as detailed in the tender documentation",
-              "name": "Price",
-              "type": "price"
-            }
-          ],
-          "weightingDescription": "As detailed in the Tender documentation"
-        },
-        "contractPeriod": {
-          "endDate": "2031-05-31T23:59:59+01:00",
-          "startDate": "2027-06-01T00:00:00+01:00"
-        },
-        "description": "This Lot will include Vital Signs Spot Monitors",
-        "hasOptions": true,
-        "id": "3",
-        "options": {
-          "description": "The right to additional purchases while the contract is valid. The buyer reserves the right to increase the product range depending on Service User requirements. The estimated values quoted allow for potential growth and increases to service."
-        },
-        "status": "active",
-        "title": "Vital Signs Spot Monitor",
-        "value": {
-          "amount": 5159403.03,
-          "amountGross": 6191283.64,
+          "amount": 35000.0,
+          "amountGross": 42000.0,
           "currency": "GBP"
         }
       }
     ],
-    "mainProcurementCategory": "goods",
+    "mainProcurementCategory": "services",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Open procedure",
-    "recurrence": {
-      "dates": [
-        {
-          "startDate": "2030-11-01T23:59:59+00:00"
-        }
-      ]
-    },
+    "procurementMethodDetails": "Below threshold - open competition",
     "status": "active",
-    "submissionMethodDetails": "https://etenders.gov.uk/epps",
+    "submissionMethodDetails": "https://www.delta-esourcing.com/respond/8U588YT75X",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed",
-      "languages": [
-        "en"
-      ]
-    },
-    "techniques": {
-      "frameworkAgreement": {
-        "description": "Refer to tender documentation",
-        "method": "withAndWithoutReopeningCompetition",
-        "type": "closed"
-      },
-      "hasFrameworkAgreement": true
+      "electronicSubmissionPolicy": "allowed"
     },
     "tenderPeriod": {
-      "endDate": "2027-01-29T23:59:59+00:00"
+      "endDate": "2027-01-22T12:00:00+00:00"
     },
-    "title": "Vital Signs Monitors and Associated Equipment",
+    "title": "Strategic Flood Risk Assessment Level 1 - Surrey Heath Local Plan Review",
     "value": {
-      "amount": 5159403.03,
-      "amountGross": 6191283.64,
+      "amount": 35000.0,
+      "amountGross": 42000.0,
       "currency": "GBP"
     }
   }
