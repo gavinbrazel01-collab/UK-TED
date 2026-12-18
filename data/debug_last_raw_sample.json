@@ -1,101 +1,114 @@
 {
   "buyer": {
-    "id": "GB-PPON-PQQL-9321-BBQX",
-    "name": "Surrey Heath Borough Council"
+    "id": "GB-PPON-PDHQ-2163-WYMH",
+    "name": "Department for Energy Security & Net Zero"
   },
   "buyerID": [],
-  "date": "2026-12-17T11:38:40Z",
-  "id": "119663-2026",
+  "date": "2026-12-18T11:17:23Z",
+  "id": "120215-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07d528",
+  "ocid": "ocds-h6vhtk-05978f",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Camberley",
-        "postalCode": "GU15 3HD",
-        "region": "UKJ25",
-        "streetAddress": "Surrey Heath House, Knoll Road"
+        "locality": "London",
+        "postalCode": "SW1A 2HP",
+        "region": "UKI32",
+        "streetAddress": "55 Whitehall"
       },
       "contactPoint": {
-        "email": "andrew.rushmer@surreyheath.gov.uk",
-        "name": "Andrew Rushmer",
-        "telephone": "01276 707100"
+        "email": "commercialexcellence@ics.gov.uk"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - sub-central government",
-            "id": "publicAuthoritySubCentralGovernment",
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
         ]
       },
-      "id": "GB-PPON-PQQL-9321-BBQX",
+      "id": "GB-PPON-PDHQ-2163-WYMH",
       "identifier": {
-        "id": "PQQL-9321-BBQX",
+        "id": "PDHQ-2163-WYMH",
         "scheme": "GB-PPON"
       },
-      "name": "Surrey Heath Borough Council",
+      "name": "Department for Energy Security & Net Zero",
       "roles": [
         "buyer"
       ]
     }
   ],
-  "tag": [
-    "tender"
-  ],
-  "tender": {
-    "aboveThreshold": false,
-    "description": "The production of a new/updated Strategic Flood Risk Assessment Level 1 in order to provide evidence to underpin the Surrey Heath Local Plan Review.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-Camberley:-Environmental-engineering-consultancy-services./8U588YT75X\nTo respond to this opportunity, please click here: \nhttps://www.delta-esourcing.com/respond/8U588YT75X",
+  "planning": {
     "documents": [
       {
-        "datePublished": "2026-12-17T11:38:40Z",
-        "description": "Tender notice on Find a Tender",
-        "documentType": "tenderNotice",
+        "datePublished": "2026-12-18T11:17:23Z",
+        "description": "Planned procurement notice on Find a Tender",
+        "documentType": "plannedProcurementNotice",
         "format": "text/html",
-        "id": "119663-2026",
-        "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/119663-2026"
+        "id": "120215-2026",
+        "noticeType": "UK3",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120215-2026"
       }
-    ],
-    "enquiryPeriod": {
-      "endDate": "2027-01-15T12:00:00+00:00"
+    ]
+  },
+  "tag": [
+    "planningUpdate"
+  ],
+  "tender": {
+    "aboveThreshold": true,
+    "awardPeriod": {
+      "endDate": "2027-04-02T23:59:59+01:00"
     },
-    "id": "ocds-h6vhtk-07d528",
+    "communication": {
+      "futureNoticeDate": "2027-01-15T23:59:59+00:00"
+    },
+    "description": "Energy Related Products (ERP): Procurement of the Energy Technology List (ETL) Scheme Delivery services; and ERP and ETL Research Programme Services.\nThe Department for Energy Security and Net Zero (DESNZ) wishes to appoint a supplier(s) to undertake the following work, in the form of two contracts supplied under the following lots:  \nLot 1  - Energy Technology List Scheme Delivery \nLot 2 – Energy Related Products and Energy Technology List Research Programme Services\n- Work Strand A: Energy Technology List Research Programme Services \n- Work Strand B: Energy-related Products Policy Support Services \nThe Department currently intends to conduct the procurement using the open procedure route under the Procurement Act 2023.\nThe Authority currently anticipates awarding Contracts for the services for a three-year period with an option for the Authority to extend the Contracts a further period of 1 year, i.e. up to a total Contract period of 4 years overall, unless terminated earlier in accordance with the provisions of the Contract. The estimated overall total values of the Contracts are £7,766,667 (excluding VAT), £9,320,000 including VAT and this will be split between the two lots. The budget for Lot 1 is expected to be a maximum of £2,166,667 over 4 years (excluding VAT). The budget for Lot 2 (Work Strands A and B) is expected to be a maximum of £5,600,000 over 4 years (excluding VAT).\nThe authority does not intend to conduct market engagement for this opportunity. \nThe procurement will be conducted electronically through DESNZ's Jaggaer eSourcing portal. Interested suppliers are encouraged to register on the portal in advance of the procurement launch. The opportunity, including the Invitation to Tender and supporting documentation, will be made available through Jaggaer following publication of the Tender Notice (UK4). \nSuppliers should monitor Find a Tender for publication of the UK4 notice.",
+    "id": "ocds-h6vhtk-05978f",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Environmental engineering consultancy services",
-            "id": "71313000",
+            "description": "Energy-efficiency consultancy services",
+            "id": "71314300",
             "scheme": "CPV"
           },
           {
-            "description": "Environmental services",
-            "id": "90700000",
+            "description": "Energy and related services",
+            "id": "71314000",
             "scheme": "CPV"
-          },
+          }
+        ],
+        "deliveryAddresses": [
           {
-            "description": "Environmental planning",
-            "id": "90712000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Urban environmental development planning",
-            "id": "90712100",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Environmental issues consultancy services",
-            "id": "90713000",
-            "scheme": "CPV"
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
           }
         ],
         "id": "1",
         "relatedLot": "1"
+      },
+      {
+        "additionalClassifications": [
+          {
+            "description": "Research services",
+            "id": "73110000",
+            "scheme": "CPV"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "country": "GB",
+            "countryName": "United Kingdom",
+            "region": "UK"
+          }
+        ],
+        "id": "2",
+        "relatedLot": "2"
       }
     ],
     "legalBasis": {
@@ -108,59 +121,127 @@
         "awardCriteria": {
           "criteria": [
             {
-              "name": "Quality",
+              "name": "Commercial",
               "numbers": [
                 {
-                  "number": 60,
+                  "number": 20,
                   "weight": "percentageExact"
                 }
               ],
               "type": "price"
             },
             {
-              "name": "Price",
+              "name": "Technical Quality",
               "numbers": [
                 {
-                  "number": 40,
+                  "number": 70,
                   "weight": "percentageExact"
                 }
               ],
-              "type": "price"
+              "type": "quality"
+            },
+            {
+              "name": "Social Value",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
             }
           ]
         },
         "contractPeriod": {
-          "endDate": "2027-09-03T23:59:59+01:00",
-          "startDate": "2027-01-27T00:00:00+00:00"
+          "endDate": "2030-04-30T23:59:59+01:00",
+          "maxExtentDate": "2031-04-30T23:59:59+01:00",
+          "startDate": "2027-05-01T00:00:00+01:00"
         },
-        "description": null,
+        "description": "Provision of operational delivery and administration services for the Energy Technology List (ETL) Scheme on behalf of the Department for Energy Security and Net Zero (DESNZ). The services are expected to include management of product applications and listings; assessment of products against ETL eligibility criteria; maintenance and quality assurance of scheme and website content; stakeholder and applicant support; communications and engagement; data and document management; and implementation of changes arising from the annual review of ETL technologies and eligibility criteria. The supplier will be expected to work closely with DESNZ, the Lot 2 supplier and the separately contracted ETL IT service provider to support effective delivery and continuous improvement of the Scheme.",
+        "hasRenewal": true,
         "id": "1",
-        "status": "active",
-        "suitability": {
-          "sme": true
+        "renewal": {
+          "description": "3+1"
         },
+        "status": "planned",
+        "title": "Energy Technology List (ETL) Scheme Delivery Services",
         "value": {
-          "amount": 35000.0,
-          "amountGross": 42000.0,
+          "amount": 2166667,
+          "amountGross": 2600000,
+          "currency": "GBP"
+        }
+      },
+      {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "name": "Technical Quality",
+              "numbers": [
+                {
+                  "number": 60,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "name": "Commercial",
+              "numbers": [
+                {
+                  "number": 20,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "name": "Social Value",
+              "numbers": [
+                {
+                  "number": 20,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
+        "contractPeriod": {
+          "endDate": "2030-04-30T23:59:59+01:00",
+          "maxExtentDate": "2031-04-30T23:59:59+01:00",
+          "startDate": "2027-05-01T00:00:00+01:00"
+        },
+        "description": "Provision of specialist technical research, analysis, modelling and policy-support services for the Energy Technology List (ETL) and Energy-related Products (ErP) policy areas. The services will comprise two work strands:(A) ETL research services, including assessment of existing and emerging technologies, review and development of eligibility criteria, market and technical research, and evidence-based recommendations for development of the Scheme; and(B) Energy-related Products policy support, including technical research, modelling, impact and cost-benefit analysis, evidence gathering and specialist advice to support the development and implementation of product energy-efficiency and environmental policy. The supplier will provide responsive technical expertise and work collaboratively with DESNZ and relevant delivery partners and stakeholders.",
+        "hasRenewal": true,
+        "id": "2",
+        "renewal": {
+          "description": "3+1"
+        },
+        "status": "planned",
+        "title": "Energy Technology List Research Programme and Energy-related Products Policy Support",
+        "value": {
+          "amount": 5600000,
+          "amountGross": 6720000,
           "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Below threshold - open competition",
-    "status": "active",
-    "submissionMethodDetails": "https://www.delta-esourcing.com/respond/8U588YT75X",
+    "procurementMethodDetails": "Open procedure",
+    "status": "planned",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed"
+      "languages": [
+        "en"
+      ]
     },
     "tenderPeriod": {
-      "endDate": "2027-01-22T12:00:00+00:00"
+      "endDate": "2027-03-08T23:59:00+00:00"
     },
-    "title": "Strategic Flood Risk Assessment Level 1 - Surrey Heath Local Plan Review",
+    "title": "Energy Related Products (ERP): Procurement of the Energy Technology List (ETL) Scheme Delivery services; and ERP and ETL Research Programme Services",
     "value": {
-      "amount": 35000.0,
-      "amountGross": 42000.0,
+      "amount": 7766667,
+      "amountGross": 9320000,
       "currency": "GBP"
     }
   }
