@@ -1,26 +1,26 @@
 {
   "buyer": {
-    "id": "GB-PPON-PDHQ-2163-WYMH",
-    "name": "Department for Energy Security & Net Zero"
+    "id": "GB-PPON-PHVX-4316-ZVGZ",
+    "name": "Ministry of Defence"
   },
   "buyerID": [],
-  "date": "2026-12-18T11:17:23Z",
-  "id": "120215-2026",
+  "date": "2026-12-19T09:15:15Z",
+  "id": "120637-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-05978f",
+  "ocid": "ocds-h6vhtk-07d74c",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
         "locality": "London",
-        "postalCode": "SW1A 2HP",
+        "postalCode": "SW1A 2EU",
         "region": "UKI32",
-        "streetAddress": "55 Whitehall"
+        "streetAddress": "Whitehall"
       },
       "contactPoint": {
-        "email": "commercialexcellence@ics.gov.uk"
+        "email": "NAVYCAP-UWBPJCABOT-Commercial@mod.gov.uk"
       },
       "details": {
         "classifications": [
@@ -29,56 +29,104 @@
             "id": "publicAuthorityCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ]
+        ],
+        "url": "https://www.gov.uk/government/organisations/ministry-of-defence"
       },
-      "id": "GB-PPON-PDHQ-2163-WYMH",
+      "id": "GB-PPON-PHVX-4316-ZVGZ",
       "identifier": {
-        "id": "PDHQ-2163-WYMH",
+        "id": "PHVX-4316-ZVGZ",
         "scheme": "GB-PPON"
       },
-      "name": "Department for Energy Security & Net Zero",
+      "name": "Ministry of Defence",
       "roles": [
         "buyer"
       ]
     }
   ],
-  "planning": {
-    "documents": [
-      {
-        "datePublished": "2026-12-18T11:17:23Z",
-        "description": "Planned procurement notice on Find a Tender",
-        "documentType": "plannedProcurementNotice",
-        "format": "text/html",
-        "id": "120215-2026",
-        "noticeType": "UK3",
-        "url": "https://www.find-tender.service.gov.uk/Notice/120215-2026"
-      }
-    ]
-  },
+  "relatedProcesses": [
+    {
+      "id": "framework",
+      "identifier": "ocds-h6vhtk-054901",
+      "relationship": [
+        "framework"
+      ],
+      "scheme": "ocid",
+      "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-054901"
+    }
+  ],
   "tag": [
-    "planningUpdate"
+    "tenderUpdate"
   ],
   "tender": {
     "aboveThreshold": true,
+    "amendments": [
+      {
+        "description": "Documents added 19 Dec 26.",
+        "id": "120637-2026"
+      }
+    ],
     "awardPeriod": {
-      "endDate": "2027-04-02T23:59:59+01:00"
+      "endDate": "2027-02-01T23:59:59+00:00"
     },
-    "communication": {
-      "futureNoticeDate": "2027-01-15T23:59:59+00:00"
+    "contractTerms": {
+      "financialTerms": "New Suppliers will need to be onboarded to the Authority's finance system and will need to be registerd on Exostar. Details to follow."
     },
-    "description": "Energy Related Products (ERP): Procurement of the Energy Technology List (ETL) Scheme Delivery services; and ERP and ETL Research Programme Services.\nThe Department for Energy Security and Net Zero (DESNZ) wishes to appoint a supplier(s) to undertake the following work, in the form of two contracts supplied under the following lots:  \nLot 1  - Energy Technology List Scheme Delivery \nLot 2 – Energy Related Products and Energy Technology List Research Programme Services\n- Work Strand A: Energy Technology List Research Programme Services \n- Work Strand B: Energy-related Products Policy Support Services \nThe Department currently intends to conduct the procurement using the open procedure route under the Procurement Act 2023.\nThe Authority currently anticipates awarding Contracts for the services for a three-year period with an option for the Authority to extend the Contracts a further period of 1 year, i.e. up to a total Contract period of 4 years overall, unless terminated earlier in accordance with the provisions of the Contract. The estimated overall total values of the Contracts are £7,766,667 (excluding VAT), £9,320,000 including VAT and this will be split between the two lots. The budget for Lot 1 is expected to be a maximum of £2,166,667 over 4 years (excluding VAT). The budget for Lot 2 (Work Strands A and B) is expected to be a maximum of £5,600,000 over 4 years (excluding VAT).\nThe authority does not intend to conduct market engagement for this opportunity. \nThe procurement will be conducted electronically through DESNZ's Jaggaer eSourcing portal. Interested suppliers are encouraged to register on the portal in advance of the procurement launch. The opportunity, including the Invitation to Tender and supporting documentation, will be made available through Jaggaer following publication of the Tender Notice (UK4). \nSuppliers should monitor Find a Tender for publication of the UK4 notice.",
-    "id": "ocds-h6vhtk-05978f",
+    "description": "The Ministry of Defence, through Commercial X on behalf of the Royal Navy Capability Accelerator, invites proposals for Remote Weapon Station (RWS) Technology Demonstrations under Project WHETSTONE.\nThe Authority seeks physical demonstrations of mature, remotely operated and stabilised RWS solutions suitable for maritime force protection. Areas of interest include surveillance, detection, target acquisition, tracking and engagement of representative surface and airborne threats; compatibility with in-service 12.7 mm Heavy Machine Guns and/or 7.62 mm General Purpose Machine Guns; and potential for future integration with Combat Management Systems and other sensors.\nSuccessful suppliers will provide equipment, competent personnel, suitable facilities, safety arrangements and supporting technical or operational evidence. Demonstrations may be conducted at established facilities or approved ranges in the UK or overseas. Live firing is desirable where suitably authorised but is not mandatory.",
+    "documents": [
+      {
+        "description": "Not published",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
+      },
+      {
+        "accessDetails": "Via DSP.",
+        "documentType": "biddingDocuments",
+        "id": "future"
+      },
+      {
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-28021",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28021"
+      },
+      {
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-28022",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28022"
+      },
+      {
+        "documentType": "biddingDocuments",
+        "format": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "id": "A-28023",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28023"
+      },
+      {
+        "datePublished": "2026-12-19T09:15:15Z",
+        "description": "Tender notice on Find a Tender",
+        "documentType": "tenderNotice",
+        "format": "text/html",
+        "id": "120637-2026",
+        "noticeType": "UK4",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120637-2026"
+      }
+    ],
+    "enquiryPeriod": {
+      "endDate": "2027-01-15T12:00:00+00:00"
+    },
+    "expressionOfInterestDeadline": "2027-01-15T12:00:00+00:00",
+    "id": "ocds-h6vhtk-07d74c",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Energy-efficiency consultancy services",
-            "id": "71314300",
+            "description": "Test and evaluation",
+            "id": "73430000",
             "scheme": "CPV"
           },
           {
-            "description": "Energy and related services",
-            "id": "71314000",
+            "description": "Military research and technology",
+            "id": "73410000",
             "scheme": "CPV"
           }
         ],
@@ -91,24 +139,6 @@
         ],
         "id": "1",
         "relatedLot": "1"
-      },
-      {
-        "additionalClassifications": [
-          {
-            "description": "Research services",
-            "id": "73110000",
-            "scheme": "CPV"
-          }
-        ],
-        "deliveryAddresses": [
-          {
-            "country": "GB",
-            "countryName": "United Kingdom",
-            "region": "UK"
-          }
-        ],
-        "id": "2",
-        "relatedLot": "2"
       }
     ],
     "legalBasis": {
@@ -121,17 +151,7 @@
         "awardCriteria": {
           "criteria": [
             {
-              "name": "Commercial",
-              "numbers": [
-                {
-                  "number": 20,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "price"
-            },
-            {
-              "name": "Technical Quality",
+              "name": "Technical",
               "numbers": [
                 {
                   "number": 70,
@@ -141,107 +161,57 @@
               "type": "quality"
             },
             {
-              "name": "Social Value",
+              "name": "Price",
               "numbers": [
                 {
-                  "number": 10,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            }
-          ]
-        },
-        "contractPeriod": {
-          "endDate": "2030-04-30T23:59:59+01:00",
-          "maxExtentDate": "2031-04-30T23:59:59+01:00",
-          "startDate": "2027-05-01T00:00:00+01:00"
-        },
-        "description": "Provision of operational delivery and administration services for the Energy Technology List (ETL) Scheme on behalf of the Department for Energy Security and Net Zero (DESNZ). The services are expected to include management of product applications and listings; assessment of products against ETL eligibility criteria; maintenance and quality assurance of scheme and website content; stakeholder and applicant support; communications and engagement; data and document management; and implementation of changes arising from the annual review of ETL technologies and eligibility criteria. The supplier will be expected to work closely with DESNZ, the Lot 2 supplier and the separately contracted ETL IT service provider to support effective delivery and continuous improvement of the Scheme.",
-        "hasRenewal": true,
-        "id": "1",
-        "renewal": {
-          "description": "3+1"
-        },
-        "status": "planned",
-        "title": "Energy Technology List (ETL) Scheme Delivery Services",
-        "value": {
-          "amount": 2166667,
-          "amountGross": 2600000,
-          "currency": "GBP"
-        }
-      },
-      {
-        "awardCriteria": {
-          "criteria": [
-            {
-              "name": "Technical Quality",
-              "numbers": [
-                {
-                  "number": 60,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "name": "Commercial",
-              "numbers": [
-                {
-                  "number": 20,
+                  "number": 30,
                   "weight": "percentageExact"
                 }
               ],
               "type": "price"
-            },
-            {
-              "name": "Social Value",
-              "numbers": [
-                {
-                  "number": 20,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
             }
           ]
         },
         "contractPeriod": {
-          "endDate": "2030-04-30T23:59:59+01:00",
-          "maxExtentDate": "2031-04-30T23:59:59+01:00",
-          "startDate": "2027-05-01T00:00:00+01:00"
+          "endDate": "2027-03-31T23:59:59+01:00",
+          "maxExtentDate": "2027-04-30T23:59:59+01:00",
+          "startDate": "2027-02-05T00:00:00+00:00"
         },
-        "description": "Provision of specialist technical research, analysis, modelling and policy-support services for the Energy Technology List (ETL) and Energy-related Products (ErP) policy areas. The services will comprise two work strands:(A) ETL research services, including assessment of existing and emerging technologies, review and development of eligibility criteria, market and technical research, and evidence-based recommendations for development of the Scheme; and(B) Energy-related Products policy support, including technical research, modelling, impact and cost-benefit analysis, evidence gathering and specialist advice to support the development and implementation of product energy-efficiency and environmental policy. The supplier will provide responsive technical expertise and work collaboratively with DESNZ and relevant delivery partners and stakeholders.",
+        "description": null,
         "hasRenewal": true,
-        "id": "2",
+        "id": "1",
         "renewal": {
-          "description": "3+1"
+          "description": "Time only, in extremis."
         },
-        "status": "planned",
-        "title": "Energy Technology List Research Programme and Energy-related Products Policy Support",
+        "status": "active",
         "value": {
-          "amount": 5600000,
-          "amountGross": 6720000,
+          "amount": 195000,
+          "amountGross": 200000,
           "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
-    "procurementMethod": "open",
-    "procurementMethodDetails": "Open procedure",
-    "status": "planned",
+    "procedure": {
+      "features": "The Authority will conduct a single tender stage under a competitive flexible procedure by reference to membership of the Commercial X Dynamic Market. There will be no separate participation stage or interim down-selection. \nConditions of participation will be assessed alongside tenders. The Authority intends to award on initial proposals but reserves the right to conduct negotiation and request best and final offers. It may award one or more contracts, or none."
+    },
+    "procurementMethod": "selective",
+    "procurementMethodDetails": "Competitive flexible procedure",
+    "specialRegime": [
+      "defenceSecurity"
+    ],
+    "status": "active",
+    "submissionMethodDetails": "https://contracts.mod.uk/",
     "submissionTerms": {
+      "electronicSubmissionPolicy": "allowed",
       "languages": [
         "en"
       ]
     },
-    "tenderPeriod": {
-      "endDate": "2027-03-08T23:59:00+00:00"
-    },
-    "title": "Energy Related Products (ERP): Procurement of the Energy Technology List (ETL) Scheme Delivery services; and ERP and ETL Research Programme Services",
+    "title": "Remote Weapon Station - RFP for Technology Demonstration",
     "value": {
-      "amount": 7766667,
-      "amountGross": 9320000,
+      "amount": 195000,
+      "amountGross": 200000,
       "currency": "GBP"
     }
   }
