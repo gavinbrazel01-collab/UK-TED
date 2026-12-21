@@ -1,93 +1,99 @@
 {
   "buyer": {
-    "id": "GB-PPON-PXTW-7647-VDLV",
-    "name": "London Borough of Southwark"
+    "id": "GB-PPON-PLMV-4859-MQXP",
+    "name": "Northumbria Healthcare Facilities Management"
   },
   "buyerID": [],
-  "date": "2026-12-19T18:47:55Z",
-  "id": "120642-2026",
+  "date": "2026-12-21T12:55:08Z",
+  "id": "120887-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07d752",
+  "ocid": "ocds-h6vhtk-07d7cb",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "London",
-        "postalCode": "SE1 2QH",
-        "region": "UKI44",
-        "streetAddress": "Southwark Council"
+        "locality": "North Shields",
+        "postalCode": "NE27 0QJ",
+        "region": "UKC22",
+        "streetAddress": "Northumbria House, Unit 7 & 8 Silver Fox Way, Cobalt Business Park"
       },
       "contactPoint": {
-        "email": "sohail.aboobakar@southwark.gov.uk",
-        "name": "Sohail Aboobakar",
-        "telephone": "+44 2075251102"
+        "email": "ridhi.kapila@nhct.nhs.uk",
+        "name": "Ridhi White"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - sub-central government",
-            "id": "publicAuthoritySubCentralGovernment",
+            "description": "Public authority - central government",
+            "id": "publicAuthorityCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
         ],
-        "url": "http://www.southwark.gov.uk"
+        "url": "https://www.northumbria.nhs.uk/"
       },
-      "id": "GB-PPON-PXTW-7647-VDLV",
+      "id": "GB-PPON-PLMV-4859-MQXP",
       "identifier": {
-        "id": "PXTW-7647-VDLV",
+        "id": "PLMV-4859-MQXP",
         "scheme": "GB-PPON"
       },
-      "name": "London Borough of Southwark",
+      "name": "Northumbria Healthcare Facilities Management",
       "roles": [
         "buyer"
       ]
     }
   ],
-  "planning": {
-    "documents": [
-      {
-        "datePublished": "2026-12-19T18:47:55Z",
-        "description": "Preliminary market engagement notice on Find a Tender",
-        "documentType": "marketEngagementNotice",
-        "format": "text/html",
-        "id": "120642-2026",
-        "noticeType": "UK2",
-        "url": "https://www.find-tender.service.gov.uk/Notice/120642-2026"
-      }
-    ],
-    "milestones": [
-      {
-        "description": "Interested parties are to complete the enclosed questionnaire (appendix A) and submit the response via the messaging service and/or the response section within the Pro-Contract portal at https://procontract.due-north.com.  \nPlease respond by 12 Noon on 18 January 2026",
-        "dueDate": "2027-01-18T23:59:59+00:00",
-        "id": "engagement",
-        "status": "scheduled",
-        "type": "engagement"
-      }
-    ]
-  },
   "tag": [
-    "planning"
+    "tender"
   ],
   "tender": {
     "aboveThreshold": true,
-    "communication": {
-      "futureNoticeDate": "2027-05-01T23:59:59+01:00"
+    "awardPeriod": {
+      "endDate": "2027-01-29T23:59:59Z"
     },
-    "description": "Southwark Council is preparing to commission it’s Shared Lives service for adults with learning disabilities. Shared Lives is a regulated form of community-based care in which an adult is matched with an approved Shared Lives carer and receives support in the carer’s home. Arrangements may include long-term support, short breaks or daytime support.",
-    "id": "DN839581",
+    "description": "Provision of Cisco Equipment and maintenance of delivered equipment",
+    "documents": [
+      {
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
+      },
+      {
+        "datePublished": "2026-12-21T12:55:08Z",
+        "description": "Tender notice on Find a Tender",
+        "documentType": "tenderNotice",
+        "format": "text/html",
+        "id": "120887-2026",
+        "noticeType": "UK4",
+        "url": "https://www.find-tender.service.gov.uk/Notice/120887-2026"
+      }
+    ],
+    "enquiryPeriod": {
+      "endDate": "2027-01-12T12:00:00Z"
+    },
+    "hasRecurrence": true,
+    "id": "C498284",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Health and social work services",
-            "id": "85000000",
+            "description": "Computer equipment and supplies",
+            "id": "30200000",
             "scheme": "CPV"
           },
           {
-            "description": "Other community, social and personal services",
-            "id": "98000000",
+            "description": "Hardware",
+            "id": "44316400",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Network servers",
+            "id": "48821000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Maintenance and repair of computer equipment",
+            "id": "50312000",
             "scheme": "CPV"
           }
         ],
@@ -95,7 +101,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKI44"
+            "region": "UK"
           }
         ],
         "id": "1",
@@ -109,28 +115,91 @@
     },
     "lots": [
       {
+        "awardCriteria": {
+          "criteria": [
+            {
+              "description": "Cost of goods and maintenance",
+              "name": "Price",
+              "numbers": [
+                {
+                  "number": 50.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
+            },
+            {
+              "description": "Quality and Social Value Questions",
+              "name": "Quality",
+              "numbers": [
+                {
+                  "number": 50.0,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            }
+          ]
+        },
         "contractPeriod": {
-          "endDate": "2028-08-31T23:59:59+01:00",
-          "startDate": "2027-09-01T00:00:00+01:00"
+          "endDate": "2030-02-09T23:59:59Z",
+          "maxExtentDate": "2035-02-09T23:59:59Z",
+          "startDate": "2027-02-10T00:00:00Z"
         },
         "description": null,
+        "hasOptions": true,
+        "hasRenewal": true,
         "id": "1",
-        "status": "planning",
-        "suitability": {
-          "sme": true,
-          "vcse": true
+        "options": {
+          "description": "N/A"
+        },
+        "renewal": {
+          "description": "Framework to be reopened at the end of Year 3. Maximum length of framework agreement not to exceed 8 years. In any event, if at any time only 1 supplier is successful in being awarded a place on the framework agreement the term will then be limited to 4 years"
+        },
+        "status": "active",
+        "value": {
+          "amount": 12000000.0,
+          "amountGross": 14400000.0,
+          "currency": "GBP"
         }
       }
     ],
-    "mainProcurementCategory": "services",
-    "specialRegime": [
-      "lightTouch"
-    ],
-    "status": "planning",
-    "title": "Shared Lives (Learning Disabilities)",
+    "mainProcurementCategory": "goods",
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "recurrence": {
+      "dates": [
+        {
+          "startDate": "2029-12-18T23:59:59Z"
+        }
+      ]
+    },
+    "status": "active",
+    "submissionMethodDetails": "https://atamis-1928.my.salesforce.com/",
+    "submissionTerms": {
+      "electronicSubmissionPolicy": "allowed",
+      "languages": [
+        "en"
+      ]
+    },
+    "techniques": {
+      "frameworkAgreement": {
+        "description": "Max 5 suppliers, call offs to be awarded following further competition",
+        "isOpenFrameworkScheme": true,
+        "maximumParticipants": 5,
+        "method": "withReopeningCompetition",
+        "openFrameworkSchemeEndDate": "2035-02-09T23:59:59Z",
+        "type": "closed"
+      },
+      "hasFrameworkAgreement": true
+    },
+    "tenderPeriod": {
+      "endDate": "2027-01-20T12:00:00Z"
+    },
+    "title": "Framework Agreement for the provision of Cisco Network Equipment",
     "value": {
-      "amount": 250000.0,
-      "amountGross": 250000.0,
+      "amount": 12000000.0,
+      "amountGross": 14400000.0,
       "currency": "GBP"
     }
   }
