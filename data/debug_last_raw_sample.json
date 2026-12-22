@@ -1,44 +1,43 @@
 {
   "buyer": {
-    "id": "GB-PPON-PLMV-4859-MQXP",
-    "name": "Northumbria Healthcare Facilities Management"
+    "id": "GB-PPON-PHBZ-5546-NZBQ",
+    "name": "Sleaford Town Council"
   },
   "buyerID": [],
-  "date": "2026-12-21T12:55:08Z",
-  "id": "120887-2026",
+  "date": "2026-12-22T12:41:55Z",
+  "id": "121373-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07d7cb",
+  "ocid": "ocds-h6vhtk-07d8e4",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "North Shields",
-        "postalCode": "NE27 0QJ",
-        "region": "UKC22",
-        "streetAddress": "Northumbria House, Unit 7 & 8 Silver Fox Way, Cobalt Business Park"
+        "locality": "Sleaford",
+        "postalCode": "NG34 7TW",
+        "region": "UKF30",
+        "streetAddress": "The Town Hall"
       },
       "contactPoint": {
-        "email": "ridhi.kapila@nhct.nhs.uk",
-        "name": "Ridhi White"
+        "email": "enquiries@sleaford.gov.uk",
+        "name": "Rob Oliver"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - central government",
-            "id": "publicAuthorityCentralGovernment",
+            "description": "Public authority - sub-central government",
+            "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ],
-        "url": "https://www.northumbria.nhs.uk/"
+        ]
       },
-      "id": "GB-PPON-PLMV-4859-MQXP",
+      "id": "GB-PPON-PHBZ-5546-NZBQ",
       "identifier": {
-        "id": "PLMV-4859-MQXP",
+        "id": "PHBZ-5546-NZBQ",
         "scheme": "GB-PPON"
       },
-      "name": "Northumbria Healthcare Facilities Management",
+      "name": "Sleaford Town Council",
       "roles": [
         "buyer"
       ]
@@ -50,50 +49,38 @@
   "tender": {
     "aboveThreshold": true,
     "awardPeriod": {
-      "endDate": "2027-01-29T23:59:59Z"
+      "endDate": "2027-02-17T23:59:59Z"
     },
-    "description": "Provision of Cisco Equipment and maintenance of delivered equipment",
+    "description": "The supply, manufacture, fitting out, delivery, off-loading and positioning of two prefabricated modular units at Boston Road Recreation Ground, Sleaford: one café/kiosk unit and one public toilet block.\nThe café/kiosk unit must include a kitchen and food preparation area, customer seating area and serving facilities. The toilet block must provide two accessible unisex toilets and three standard unisex toilets, including appropriate sanitaryware, wash hand basins, mirrors, fittings and a baby-changing facility within one accessible toilet.\nTenderers must provide detailed design proposals and plans for both units, including floor plans, approximate dimensions, external elevations, materials, finishes and specifications. The successful supplier must manufacture and fully fit out both units, then deliver, off-load and position them at the site.\nThe supplier must also provide final dimensions, weights and bearing loads (where available), foundation requirements and details of all required service connections, including electricity, water and drainage, to enable the Council to arrange the necessary foundations, groundworks and external service connections separately.\nThe estimated contract value is £102,000 excluding VAT (£122,400 including VAT).\nFoundations, groundworks and external service connections are expressly excluded from this procurement and will be arranged separately by the Council.",
     "documents": [
       {
+        "description": "Not published",
         "documentType": "conflictOfInterest",
         "id": "conflictOfInterest"
       },
       {
-        "datePublished": "2026-12-21T12:55:08Z",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-28172",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28172"
+      },
+      {
+        "datePublished": "2026-12-22T12:41:55Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "120887-2026",
+        "id": "121373-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/120887-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/121373-2026"
       }
     ],
-    "enquiryPeriod": {
-      "endDate": "2027-01-12T12:00:00Z"
-    },
-    "hasRecurrence": true,
-    "id": "C498284",
+    "id": "ocds-h6vhtk-07d8e4",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Computer equipment and supplies",
-            "id": "30200000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Hardware",
-            "id": "44316400",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Network servers",
-            "id": "48821000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Maintenance and repair of computer equipment",
-            "id": "50312000",
+            "description": "Prefabricated buildings",
+            "id": "44211000",
             "scheme": "CPV"
           }
         ],
@@ -118,22 +105,44 @@
         "awardCriteria": {
           "criteria": [
             {
-              "description": "Cost of goods and maintenance",
+              "description": "Total fixed price for the supply, delivery and installation of the modular café unit, including all associated costs. The quotation must clearly identify VAT, exclusions and any additional charges.",
               "name": "Price",
               "numbers": [
                 {
-                  "number": 50.0,
+                  "number": 40,
                   "weight": "percentageExact"
                 }
               ],
               "type": "price"
             },
             {
-              "description": "Quality and Social Value Questions",
-              "name": "Quality",
+              "description": "Quality and suitability of the proposed design, including the detailed plans submitted with the quotation, internal layout, external appearance, materials, finishes, kitchen and serving facilities, and overall functionality.",
+              "name": "Quality and proposed design",
               "numbers": [
                 {
-                  "number": 50.0,
+                  "number": 35,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Relevant experience in supplying and installing similar modular buildings or café units, including examples of previous projects and evidence of the contractor's ability to deliver the proposed scheme.",
+              "name": "Experience and capability",
+              "numbers": [
+                {
+                  "number": 15,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Proposed delivery and installation timescale, project management arrangements, warranties, aftercare and ongoing support.",
+              "name": "Delivery, installation and aftercare",
+              "numbers": [
+                {
+                  "number": 10,
                   "weight": "percentageExact"
                 }
               ],
@@ -142,24 +151,27 @@
           ]
         },
         "contractPeriod": {
-          "endDate": "2030-02-09T23:59:59Z",
-          "maxExtentDate": "2035-02-09T23:59:59Z",
-          "startDate": "2027-02-10T00:00:00Z"
+          "endDate": "2027-06-30T23:59:59+01:00",
+          "maxExtentDate": "2027-12-30T23:59:59Z",
+          "startDate": "2027-02-18T00:00:00Z"
         },
         "description": null,
         "hasOptions": true,
         "hasRenewal": true,
         "id": "1",
         "options": {
-          "description": "N/A"
+          "description": "unseen items"
         },
         "renewal": {
-          "description": "Framework to be reopened at the end of Year 3. Maximum length of framework agreement not to exceed 8 years. In any event, if at any time only 1 supplier is successful in being awarded a place on the framework agreement the term will then be limited to 4 years"
+          "description": "Depending on time scales"
         },
         "status": "active",
+        "suitability": {
+          "sme": true
+        },
         "value": {
-          "amount": 12000000.0,
-          "amountGross": 14400000.0,
+          "amount": 102000,
+          "amountGross": 122400,
           "currency": "GBP"
         }
       }
@@ -167,39 +179,21 @@
     "mainProcurementCategory": "goods",
     "procurementMethod": "open",
     "procurementMethodDetails": "Open procedure",
-    "recurrence": {
-      "dates": [
-        {
-          "startDate": "2029-12-18T23:59:59Z"
-        }
-      ]
-    },
     "status": "active",
-    "submissionMethodDetails": "https://atamis-1928.my.salesforce.com/",
+    "submissionMethodDetails": "https://www.sleaford.gov.uk/\nenquiries@sleaford.gov.uk\nNOTE: The Council's Standing Orders require a hard copy of submissions but we would also welcome an accompanying electronic copy\nThe Town Clerk\nSleaford Town Council\nQuayside House\nNavigation House\nSleaford\nLincolnshire\nNG34 7TW",
     "submissionTerms": {
       "electronicSubmissionPolicy": "allowed",
       "languages": [
         "en"
       ]
     },
-    "techniques": {
-      "frameworkAgreement": {
-        "description": "Max 5 suppliers, call offs to be awarded following further competition",
-        "isOpenFrameworkScheme": true,
-        "maximumParticipants": 5,
-        "method": "withReopeningCompetition",
-        "openFrameworkSchemeEndDate": "2035-02-09T23:59:59Z",
-        "type": "closed"
-      },
-      "hasFrameworkAgreement": true
-    },
     "tenderPeriod": {
-      "endDate": "2027-01-20T12:00:00Z"
+      "endDate": "2027-01-29T15:30:00Z"
     },
-    "title": "Framework Agreement for the provision of Cisco Network Equipment",
+    "title": "Supply, Delivery and Installation of Modular Café/Kiosk and Public Toilet Facilities at Boston Road Recreation Ground, Sleaford",
     "value": {
-      "amount": 12000000.0,
-      "amountGross": 14400000.0,
+      "amount": 102000,
+      "amountGross": 122400,
       "currency": "GBP"
     }
   }

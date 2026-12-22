@@ -1,313 +1,419 @@
 {
-  "dropped_closed_or_cancelled": 4,
+  "dropped_closed_or_cancelled": 2,
   "lookback_days": 5,
   "new_notices": [
     {
-      "buyer": "Northumbria Healthcare Facilities Management",
-      "category": "goods",
+      "buyer": "ROCHDALE BOROUGHWIDE HOUSING LIMITED",
+      "category": "services",
       "country": "United Kingdom",
       "cpv": [
-        "30200000 Computer equipment and supplies",
-        "44316400 Hardware",
-        "48821000 Network servers",
-        "50312000 Maintenance and repair of computer equipment"
+        "48218000 License management software package",
+        "72500000 Computer-related services"
       ],
-      "days_left": 29,
-      "deadline": "2027-01-20T12:00:00Z",
+      "days_left": 31,
+      "deadline": "2027-01-22T17:00:00Z",
       "deadline_type": "tender submission",
-      "description": "Provision of Cisco Equipment and maintenance of delivered equipment",
-      "enquiry_deadline": "2027-01-12T12:00:00Z",
-      "framework_or_dps": true,
-      "id": "120887-2026",
+      "description": "Rochdale Boroughwide Housing (RBH) is seeking to procure a three-year Microsoft licensing agreement commencing in April 2027.\nThe procurement will consolidate RBH's Microsoft licensing requirements under a single supplier arrangement, covering Microsoft 365, cyber security, server infrastructure, collaboration, analytics, automation and developer tools.\nThe agreement must provide transparent and competitive pricing, effective licence management, flexibility to accommodate changing organisational requirements, and ongoing support to ensure RBH achieves best value throughout the contract term.",
+      "enquiry_deadline": "2027-01-18T17:00:00Z",
+      "framework_or_dps": false,
+      "id": "121339-2026",
       "lots": [
         {
-          "contract_end": "2030-02-09T23:59:59Z",
-          "contract_start": "2027-02-10T00:00:00Z",
+          "contract_end": "2030-03-31T23:59:59+01:00",
+          "contract_start": "2027-04-01T00:00:00+01:00",
           "deadline": null,
           "description": null,
           "id": "1",
           "title": null,
-          "value": "GBP 12,000,000"
+          "value": null
         }
       ],
       "matched_cpvs": [
-        "48821000"
+        "48218000",
+        "72500000"
       ],
       "matched_keywords": [],
       "matched_via": [
         "cpv"
       ],
       "notice_type": "tender",
-      "ocid": "ocds-h6vhtk-07d7cb",
+      "ocid": "ocds-h6vhtk-07d8d1",
       "procedure": "Open procedure",
-      "publication_date": "2026-12-21T12:55:08Z",
+      "publication_date": "2026-12-22T12:11:24Z",
       "stage": "tender",
       "status": "active",
-      "submission_details": "https://atamis-1928.my.salesforce.com/",
-      "title": "Framework Agreement for the provision of Cisco Network Equipment",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120887-2026",
-      "value": "GBP 12,000,000"
+      "submission_details": "Please register your interest on The Chest portal.\nPlease go to www.the-chest.org.uk to access the tender documentation.\nPlease can all correspondence relating to the RFQ (ITT) be communicated via The Chest portal's messaging service.",
+      "title": "ITT for Microsoft Licensing Agreement",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121339-2026",
+      "value": null
     },
     {
-      "buyer": "UK Research and Innovation",
-      "category": "goods",
+      "buyer": "British Council",
+      "category": "services",
       "country": "United Kingdom",
       "cpv": [
-        "48000000 Software package and information systems"
+        "72212517 IT software development services"
       ],
-      "days_left": 36,
-      "deadline": "2027-01-27T11:00:00Z",
+      "days_left": 27,
+      "deadline": "2027-01-19T12:00:00Z",
       "deadline_type": "tender submission",
-      "description": "Research England (RE) seeks to establish a first public-facing UK University Patent Register that provides a centralised, searchable, and filterable record of patents filed by UK Higher Education Providers (HEPs).\nThe solution will integrate PATSTAT data, enable patent search and analysis, support patent family grouping, provide summary dashboards and reporting functionality, and allow non-technical Research England users to manage website content and information pages.",
-      "enquiry_deadline": "2027-01-15T11:00:00Z",
+      "description": "The British Council seeks an experienced software development firm to redesign the BDRIS citizen-facing portal as a secure, independent web application with its own codebase, web address, citizen accounts, and dashboard, separate from the existing BDRIS system. The new portal will enable citizens to create accounts, initiate and save birth and death registration applications, upload required documents, make online payments, submit applications, and track their status. Upon submission, application data will be securely transferred to the existing BDRIS system through a private API for verification, review, and approval by the registrar offices. BDRIS will remain the authoritative system for civil registration records, registration numbers, approvals, and certificates, while the new portal will manage citizen applications and communications. This separation will strengthen system security by reducing public access to the BDRIS back-office environment while improving the overall citizen experience.",
+      "enquiry_deadline": "2027-01-11T12:00:00Z",
       "framework_or_dps": false,
-      "id": "120836-2026",
+      "id": "121138-2026",
       "lots": [
         {
-          "contract_end": "2028-06-05T23:59:59+01:00",
+          "contract_end": "2028-02-29T23:59:59Z",
           "contract_start": "2027-03-01T00:00:00Z",
           "deadline": null,
           "description": null,
           "id": "1",
           "title": null,
-          "value": "GBP 90,000"
+          "value": "GBP 61,818"
         }
       ],
       "matched_cpvs": [
-        "48000000"
+        "72212517"
       ],
       "matched_keywords": [
-        "dashboard*"
+        "API*",
+        "dashboard*",
+        "software development",
+        "web application"
       ],
       "matched_via": [
         "cpv",
         "keyword"
       ],
       "notice_type": "tender",
-      "ocid": "ocds-h6vhtk-06f5af",
+      "ocid": "ocds-h6vhtk-07d857",
       "procedure": "Below threshold - open competition",
-      "publication_date": "2026-12-21T11:56:14Z",
+      "publication_date": "2026-12-22T07:31:04Z",
       "stage": "tender",
       "status": "active",
-      "submission_details": "DO NOT apply directly to the buyer.\nAll tender information MUST be submitted through the Jaggaer eSourcing Portal.\nHow to Apply\nUK Shared Business Services Ltd (UK SBS) is using the Jaggaer eSourcing Portal for this procurement.\nTo register on the Jaggaer eSourcing portal please\nuse the link and follow the instructions to register as a supplier.: https://beisgroup.ukp.app.jaggaer.com/esop/ogc-host",
-      "title": "DDaT26451 - The Provision of a Patent Register",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120836-2026",
-      "value": "GBP 90,000"
+      "submission_details": "Supplier Self Registration (British Council MyProcurement): https://tap.tcsapps.com/tap2/#/bc-supplier-registration\nView Public Tender (British Council MyProcurement): https://tap.tcsapps.com/tap2sup/#/staticPreviewPage?eventUuid=0cc70455-a090-43e8-a7c9-556223706075",
+      "title": "E-ffective Governance Project: BDRIS Citizen Portal Design and Development",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121138-2026",
+      "value": "GBP 61,818"
     },
     {
-      "buyer": "SUPPLY CHAIN COORDINATION LIMITED",
+      "buyer": "NATIONAL GRID UK LIMITED",
       "category": "goods",
       "country": "United Kingdom",
       "cpv": [
-        "31211110 Control panels",
-        "31500000 Lighting equipment and electric lamps",
-        "31520000 Lamps and light fittings",
-        "31524000 Ceiling or wall light fittings",
-        "31682200 Instrument panels",
-        "33100000 Medical equipments",
-        "33110000 Imaging equipment for medical, dental and veterinary use",
-        "33111000 X-ray devices",
-        "33111100 X-ray table",
-        "33111400 X-ray fluoroscopy devices",
-        "33111610 Magnetic resonance unit",
-        "33111650 Mammography devices",
-        "33111700 Angiography room",
-        "33111710 Angiography supplies",
-        "33111720 Angiography devices",
-        "33111721 Digital angiography devices",
-        "33111800 Diagnostic X-ray system",
-        "33112000 Echo, ultrasound and doppler imaging equipment",
-        "33112200 Ultrasonic unit",
-        "33112300 Ultrasound scanners",
-        "33113000 Magnetic resonance imaging equipment",
-        "33113110 Nuclear magnetic resonance scanners",
-        "33115000 Tomography devices",
-        "33115100 CT scanners",
-        "33115200 CAT scanners",
-        "33120000 Recording systems and exploration devices",
-        "33123220 Cardio-angiography devices",
-        "33124100 Diagnostic devices",
-        "33124120 Diagnostic ultrasound devices",
-        "33125000 Urology, exploration devices",
-        "33128000 Medical laser other than for surgery",
-        "33150000 Radiotherapy, mechanotherapy, electrotherapy and physical therapy devices",
-        "33151000 Radiotherapy devices and supplies",
-        "33151100 Gamma therapy devices",
-        "33151400 Radiotherapy supplies",
-        "33153000 Lithotripter",
-        "33161000 Electrosurgical unit",
-        "33162000 Operating theatre devices and instruments",
-        "33162100 Operating-theatre devices",
-        "33164100 Colposcope",
-        "33166000 Dermatological devices",
-        "33167000 Surgical lights",
-        "33168000 Endoscopy, endosurgery devices",
-        "33168100 Endoscopes",
-        "33169100 Surgical laser",
-        "33169500 Surgical tracking and tracing systems",
-        "33172000 Anaesthesia and resuscitation devices",
-        "33172200 Resuscitation devices",
-        "33191110 Autoclaves",
-        "33192160 Stretchers",
-        "33192210 Examination tables",
-        "33192230 Operating tables",
-        "33192340 Operating theatre furniture except tables",
-        "33195000 Patient-monitoring system",
-        "33195100 Monitors",
-        "33195200 Central monitoring station",
-        "33696000 Reagents and contrast media",
-        "33696800 X-ray contrast media",
-        "34911100 Trolleys",
-        "34991000 Field operating lights",
-        "35261000 Information panels",
-        "38341200 Radiation dosimeters",
-        "38500000 Checking and testing apparatus",
-        "38510000 Microscopes",
-        "38511100 Scanning electron microscopes",
-        "38512200 Molecular microscopes",
-        "38513100 Inverted microscopes",
-        "38514100 Darkfield microscopes",
-        "38515000 Fluorescent and polarising microscopes",
-        "38518100 Wide field microscopes",
-        "38519000 Miscellaneous compounds for microscopes",
-        "38519200 Microscope objectives",
-        "38519400 Automated microscope stages",
-        "38519610 Microscope eyepieces",
-        "38519660 Microscope covers",
-        "38634000 Optical microscopes",
-        "39714100 Ventilators",
-        "42912000 Liquid filtering or purifying machinery and apparatus",
-        "42912300 Machinery and apparatus for filtering or purifying water",
-        "42924730 Pressurised water cleaning apparatus",
-        "44115710 Canopies",
-        "45200000 Works for complete or part construction and civil engineering work",
-        "48180000 Medical software package",
-        "50000000 Repair and maintenance services",
-        "51400000 Installation services of medical and surgical equipment",
-        "71541000 Construction project management services",
-        "72212180 Medical software development services"
+        "48000000 Software package and information systems",
+        "72000000 IT services: consulting, software development, Internet and support"
       ],
-      "days_left": 17,
-      "deadline": "2027-01-07T15:00:00+00:00",
-      "deadline_type": "tender submission",
-      "description": "NHS Supply Chain intends to etablish a National Framework Agreement for the provision of Diagnostic and Capital Equipment and Related Accessories and Services.\nThe requirements have been divided into the following Lots:\nLot 1 – Diagnostic Imaging and Radiology \nLot 2 – Specialist Imaging Equipment\nLot 3 – Decontamination Capital Equipment \nLot 4 –  Radiotherapy  \nLot 5 – Endoscopic Imaging Equipment, Reusable Endoscopes and Robotics \nLot 6 – Internal Radiation Therapies \nLot 7 – Capital Medical Devices \nThe Authority intends to establish an eight (8) year Open Framework. This Tender Notice relates to the award of the first Framework under the Open Framework, which will have a term of three (3) years.\nThe Authority estimates that the total value of purchases under the first three (3) year Framework will be approximately £4,325,783,082 excluding VAT. This value is approximate only and may vary depending on the requirements of the bodies purchasing under the Framework.\nThe anticipated total value of purchases across the full eight (8) year Open Framework is approximately £12,768,690,438 excluding VAT.\nThe values provided are for guidance only and do not constitute a guarantee of business to any successful Tenderer.\nSubmission of expression of interest and procurement specific information:\nThis procurement exercise will be conducted on the NHS Supply Chain eTendering portal at https://nhssupplychain.app.jaggaer.com//\nCandidates wishing to be considered for this contract must register their expression of interest and provide additional procurement – specific information (if required) through the NHS Supply Chain eTendering portal as follows:\n1. Use URL https://nhssupplychain.app.jaggaer.com// to access the NHS Supply Chain Procurement portal.\n2. If not yet registered:\n— Click on the ‘Not Registered Yet’ link to access the registration page.\nComplete the registration pages as guided by the mini guide found on the landing page.\nPortal access.\nIf registration has been completed:\n— Login with URL https://nhssupplychain.app.jaggaer.com//\n— Click on ITTs Open to All Suppliers.\n— Select from the following ITTs:\nITT_2352 - Lot 1 – Diagnostic Imaging and Radiology\nITT_2353 - Lot 2 – Specialist Imaging Equipment\nITT_2354 - Lot 3 – Decontamination Capital Equipment\nITT_2355 - Lot 4 – Radiotherapy\nITT_2356  -  Lot 5 – Endoscopic Imaging Equipment, Reusable Endoscopes and Robotics\nITT_2357 - Lot 6 – Internal Radiation Therapies\nITT_2358 - Lot 7 – Capital Medical Devices - Excluding ASMS\nITT_2359 - Lot 7 – Capital Medical Devices - 7c - Architectural Surgical Medical Systems, Integrated Theatre Solutions (ASMS) only\nTenderers must respond to ITT_2351 - Diagnostic and Capital Equipment and Related Accessories and Services in addition to any Lots you intend to respond to.\nClick on Express Interest.\n— If you intend to respond select Intend to Respond.\nTenderers are encouraged to download the supplier handbook located within the eProcurement portal by following the 'Supplier Helpcentre' link within the Useful Links section of the Dashboard.\nFor any technical help with the portal please contact: Tel: 0800 069 8630",
-      "enquiry_deadline": "2026-11-18T15:00:00+00:00",
-      "framework_or_dps": true,
-      "id": "120725-2026",
+      "days_left": 31,
+      "deadline": "2027-01-22T18:00:00Z",
+      "deadline_type": "request to participate",
+      "description": "National Grid Electricity Transmission is seeking a supplier to provide a governed Network Model Manager (NMM) that will act as the authoritative source for the agreed electricity transmission network configuration, connectivity and topology.\nThe NMM will establish and maintain a canonical network model aligned with IEC CIM and CGMES 3.0 standards. It will support controlled model changes, validation, engineering approval, version management, auditability and publication of approved network-model baselines to authorised engineering applications.\nThe anticipated scope includes:\nEstablishing a governed canonical network model using NGET's existing DIgSILENT PowerFactory master model as the primary source\nSupporting persistent identifiers, model lineage and traceability\nManaging baselines, versions, branches, scenarios, comparisons and controlled merges\nApplying configurable model-quality, validation and engineering approval workflows\nProviding a controlled bidirectional model exchange with PowerFactory\nSupporting standards-based model intake and exchange with NESO, DNOs and other Transmission Owners\nProviding secure APIs and integration capability for relevant engineering, asset and operational systems\nSupporting secure deployment, migration, testing, training, transition and ongoing service operation\nProviding the foundations for future alignment between planning models and the as-operated network\nThe NMM will not replace specialist systems such as PowerFactory, PSCAD, SCADA/EMS. It is not intended to provide real-time network control, state estimation or advanced operational optimisation. These systems will continue to perform their specialist engineering, operational and asset-management functions.\nSuppliers may propose either:\nRoute A: An established commercial off-the-shelf product with implementation, integration and support services; or\nRoute B: A bespoke solution designed, developed and supported for NGET within its Microsoft Azure environment.",
+      "enquiry_deadline": "2027-01-17T22:00:00Z",
+      "framework_or_dps": false,
+      "id": "121085-2026",
       "lots": [
         {
-          "contract_end": "2031-04-02T23:59:59+01:00",
-          "contract_start": "2028-04-03T00:00:00+01:00",
+          "contract_end": "2030-06-14T23:59:59+01:00",
+          "contract_start": "2027-06-15T00:00:00+01:00",
           "deadline": null,
-          "description": "This lot includes the below sub-categories:\n\t1a - Computed Tomography (CT) Scanners and Related Accessories and Services \n\t1b - Magnetic Resonance Imaging (MRI) Scanners and Related Accessories and Service\n        1c - Mobile X-Ray and Related Accessories and Services \n\t1d - Static X-Ray and Related Accessories and Services \n\t1e - Angiography Equipment and Related Accessories and Services \n\t1f - Fluoroscopy and Related Accessories and Services\n\t1g - Nuclear Medicine Imaging and Related Accessories and Services \n\t1h - Ultrasound and Related Accessories and Services \n\t1i - Specialist Ultrasound and Related Accessories and Services",
+          "description": null,
           "id": "1",
-          "title": "Diagnostic Imaging and Radiology​",
-          "value": "GBP 1,203,052,107"
-        },
-        {
-          "contract_end": "2031-04-02T23:59:59+01:00",
-          "contract_start": "2028-04-03T00:00:00+01:00",
-          "deadline": null,
-          "description": "This lot includes the below sub-categories:\n\t2a - Digital Mammography, Breast Density Assessment Solutions and Related Accessories and Services\n\t2b - Mobile Image Intensifiers (MII) and Related Accessories and Services \n\t2c - Lithotripsy and Related Accessories and Services \n\t2d - Bone Densitometers and Related Accessories and Services \n\t2e - Specimen Imaging and Related Accessories and Services",
-          "id": "Lot 2",
-          "title": "Specialist Imaging Equipment​",
-          "value": "GBP 134,426,047"
-        },
-        {
-          "contract_end": "2031-04-02T23:59:59+01:00",
-          "contract_start": "2028-04-03T00:00:00+01:00",
-          "deadline": null,
-          "description": "This lot includes the below sub-categories:\n\t3a – Endoscopy Decontamination Solutions and Related Accessories and Services\n\t3b – Centralised Decontamination and Related Accessories and Services \n\t3c – Water Treatment for Decontamination Equipment and Related Accessories and Services \n\t3d – High Level Disinfection of Ultrasound Probes and Non-Lumened Devices and Related Accessories and Services",
-          "id": "Lot 3",
-          "title": "Decontamination Capital Equipment ​",
-          "value": "GBP 66,944,942"
-        },
-        {
-          "contract_end": "2031-04-02T23:59:59+01:00",
-          "contract_start": "2028-04-03T00:00:00+01:00",
-          "deadline": null,
-          "description": "This lot includes the below sub-categories:\n\t4a – Radiotherapy Treatment Systems and IT Solutions and Related Accessories and Services\n\t4b – Radiotherapy Ancillary Devices and Related Accessories and Services",
-          "id": "Lot 4",
-          "title": "Radiotherapy​",
-          "value": "GBP 565,956,783"
-        },
-        {
-          "contract_end": "2031-04-02T23:59:59+01:00",
-          "contract_start": "2028-04-03T00:00:00+01:00",
-          "deadline": null,
-          "description": "This lot includes the below sub-categories:\n\t5a – Camera Stacks and Integrated Systems and Related Accessories and Services\n\t5b – Surgical Robots and Related Accessories and Services \n\t5c – Specialist Robots and Related Accessories and Services \n\t5d – Arthroscopy and Specialist Scopes and Related Accessories and Services \n\t5e – General Laparoscopy Scopes and Related Accessories and Services\n\t5f – Respiratory and Thoracic Scopes and Related Accessories and Services\n\t5g – Gastrointestinal (GI) Scopes and Relates Accessories and Services\n\t5h – Ear, Nose and Throat (ENT) Scopes and Related Accessories and Services\n\t5i – Urology Scopes and Related Accessories and Services",
-          "id": "Lot 5",
-          "title": "Endoscopic Imaging Equipment, Reusable Endoscopes and Robotics​",
-          "value": "GBP 1,016,771,269"
-        },
-        {
-          "contract_end": "2031-04-02T23:59:59+01:00",
-          "contract_start": "2028-04-03T00:00:00+01:00",
-          "deadline": null,
-          "description": "This lot includes below sub-categories:\n6a – Brachytherapy Seeds and Related Accessories \n6b – Selective Internal Radiation Therapy (SIRT) and Related Accessories",
-          "id": "6",
-          "title": "Internal Radiation Therapies",
-          "value": "GBP 23,919,860"
-        },
-        {
-          "contract_end": "2031-04-02T23:59:59+01:00",
-          "contract_start": "2028-04-03T00:00:00+01:00",
-          "deadline": null,
-          "description": "This lot includes the below sub-categories:\n7a – Patient Transfer Equipment and Related Accessories and Services\n7b – Operating and Mobile Interventional Radiology Tables and Related Accessories and Services \n7c – Architectural Surgical Medical Systems and Integrated Theatre Solutions and Related Accessories and Services \n7d – Electrosurgical Equipment and Related Accessories and Services\n7e – Medical Lasers and Related Accessories and Services\n7f – Anaesthesia Machines, Volatile Anaesthetic Gas Capture Systems and Related Accessories and Services\n7g – Neonatal Equipment and Relates Accessories and Services\n7h – Adult Paediatric Phototherapy Devices and Related Accessories and Services\n7i – Ventilator Equipment and Related Accessories and Services\n7j – Clinical and Pathology Microscopes and Related Accessories and Services\n7k – Contrast Media and Radiopharmaceutical Injectors, Consumables and Related Accessories and Services\n7l – Radiation Protection Products and Related Accessories and Services\n7m – Patient Monitoring Equipment, Bedside Equipment Alarm Monitoring Systems and Related Accessories and Services\n7n – Surgical Navigation Systems and Related Accessories and Services\n7o – Bladder Scanners and Related Accessories and Services",
-          "id": "7",
-          "title": "Capital Medical Devices",
-          "value": "GBP 1,314,712,075"
+          "title": null,
+          "value": "GBP 0"
         }
       ],
       "matched_cpvs": [
-        "48180000",
-        "72212180"
+        "48000000",
+        "72000000"
       ],
       "matched_keywords": [
-        "dashboard*"
+        "API*"
       ],
       "matched_via": [
         "cpv",
         "keyword"
       ],
-      "notice_type": "tenderUpdate",
-      "ocid": "ocds-h6vhtk-061262",
-      "procedure": "Open procedure",
-      "publication_date": "2026-12-21T10:11:28Z",
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-068c03",
+      "procedure": "Competitive flexible procedure",
+      "publication_date": "2026-12-21T16:42:15Z",
       "stage": "tender",
       "status": "active",
-      "submission_details": "https://nhssupplychain.app.jaggaer.com/",
-      "title": "Diagnostic and Capital Equipment and Related Accessories and Services",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120725-2026",
-      "value": "GBP 4,325,783,082"
+      "submission_details": "Tenders should be submitted through the SAP-Ariba system.\nwww.ariba.com",
+      "title": "Digital Twin - Network Model Manager",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121085-2026",
+      "value": "GBP 0"
     },
     {
-      "buyer": "Oxford City Council",
+      "buyer": "Rotherham Doncaster and South Humber NHS Foundation Trust",
       "category": "services",
       "country": "United Kingdom",
       "cpv": [
-        "38221000 Geographic information systems (GIS or equivalent)",
-        "48000000 Software package and information systems",
-        "48326000 Mapping software package",
-        "48326100 Digital mapping system",
-        "72000000 IT services: consulting, software development, Internet and support",
-        "72261000 Software support services",
-        "72263000 Software implementation services",
-        "72267000 Software maintenance and repair services",
-        "72311100 Data conversion services",
-        "72322000 Data management services"
+        "72260000 Software-related services"
       ],
-      "days_left": 37,
-      "deadline": "2027-01-28T12:00:00+00:00",
+      "days_left": 30,
+      "deadline": "2027-01-22T12:00:00Z",
       "deadline_type": "tender submission",
-      "description": "The Council requires a corporate GIS solution to support spatial data creation, management, analysis, integration, publishing and collaboration. The solution must be capable of supporting current service requirements and future organisational change, including collaboration and data sharing with other councils in the context of Local Government Reorganisation (LGR).",
-      "enquiry_deadline": null,
+      "description": "Restricted to G Cloud 15 Provision of Network connectivity to Rdash NHS FT",
+      "enquiry_deadline": "2027-01-04T12:00:00Z",
       "framework_or_dps": false,
-      "id": "120683-2026",
+      "id": "121027-2026",
       "lots": [
         {
-          "contract_end": "2028-04-21T23:59:59+01:00",
-          "contract_start": "2027-04-21T00:00:00+01:00",
+          "contract_end": "2031-02-28T23:59:59Z",
+          "contract_start": "2027-03-01T00:00:00Z",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": "GBP 350,000"
+        }
+      ],
+      "matched_cpvs": [
+        "72260000"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07d81b",
+      "procedure": "Competitive flexible procedure",
+      "publication_date": "2026-12-21T15:22:07Z",
+      "stage": "tender",
+      "status": "active",
+      "submission_details": "Via the Atamis System",
+      "title": "Restricted to G Cloud 15 Provision of Network connectivity",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121027-2026",
+      "value": "GBP 350,000"
+    },
+    {
+      "buyer": "Anchor Hanover Group",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "72222000 Information systems or technology strategic review and planning services"
+      ],
+      "days_left": 41,
+      "deadline": "2027-02-01T17:00:00Z",
+      "deadline_type": "tender submission",
+      "description": "Anchor is mobilising a Finance Future State Systems programme as part of its wider Finance transformation and Corporate Systems agenda. The programme is intended to establish a modern, scalable and sustainable Finance technology architecture, supported by appropriate processes, data, controls, integration and operating-model arrangements.\nAnchor is seeking to appoint an independent and experienced Finance Systems Selection Partner to support the controlled definition, market assessment and selection of its future core Finance technology solution.\nThe appointment is an enabling stage within Anchor’s wider Finance Future State Systems programme. It is not an appointment to supply the Finance software itself or to act as the subsequent implementation partner.\nConsiderable preparatory work has already been undertaken (via a consultant PwC and internally), including:\n• assessment of the current Finance technology estate;\n• documentation of current processes;\n• finance maturity and capability assessments;\n• stakeholder-alignment activity;\n• high level functional requirements\n• high-level fit-gap and options work;\n• development of a Finance systems roadmap and programme charter; and\n• initial consideration of system, data, reporting, integration and organisational dependencies.\nThe selected partner will be expected to build on and critically assess and revalidate this existing evidence rather than repeat work unnecessarily.\nThe scope will include:\n• reviewing and assuring existing discovery, fit-gap, process, capability and requirements material;\n• working with Finance, Change, IT and other relevant business stakeholders to validate and deepen functional and non-functional requirements;\n• supporting the definition of future-state Finance capabilities and ensuring alignment with the emerging Finance Target Operating Model;\n• assessing relevant Finance systems and market options without predetermining a supplier or product;\n• helping Anchor distinguish essential requirements from areas where processes could be standardised or redesigned;\n• developing a proportionate and defensible evaluation framework;\n• supporting market engagement, longlisting and shortlisting;\n• designing structured supplier demonstrations, use cases, workshops, scenarios and, where appropriate, testing or sandbox activity;\n• supporting supplier evaluation, moderation, due diligence and reference activity;\n• providing independent challenge concerning product fit, implementation implications, integration, data, architecture, security, controls and deliverability;\n• supporting commercial and procurement activity alongside Anchor’s Procurement team;\n• producing a clear, evidence-based recommendation for the preferred future Finance solution; and\n• supporting the development of the subsequent investment business case and transition into implementation mobilisation.\nThe initial programme scope is expected to include core Finance capabilities such as:\n• core accounting and general ledger;\n• procure-to-pay and purchasing;\n• accounts payable and receivable;\n• income-related Finance processes;\n• fixed assets;\n• cash, treasury interfaces and banking;\n• financial reporting, controls and auditability;\n• financial planning and analysis;\n• relevant data, master-data and integration requirements; and\n• interfaces with Finance-adjacent and wider corporate systems.\nThe work must consider dependencies across Finance, Procurement, Technology, Data, People, Housing, Care and other relevant services. It must also recognise that the Finance technology solution and the Finance Target Operating Model will evolve iteratively, with operating-model decisions informing technology requirements and technology opportunities informing future processes, roles and ways of working.\nAnchor is not seeking a simple product comparison based on a large static list of features. We are interested in a structured, outcome-led and evidence-based selection approach that uses representative business scenarios a",
+      "enquiry_deadline": "2027-01-25T17:00:00Z",
+      "framework_or_dps": false,
+      "id": "121021-2026",
+      "lots": [
+        {
+          "contract_end": "2028-04-30T23:59:59+01:00",
+          "contract_start": "2027-05-01T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [
+        "72222000"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-078f55",
+      "procedure": "Competitive flexible procedure",
+      "publication_date": "2026-12-21T15:18:30Z",
+      "stage": "tender",
+      "status": "active",
+      "submission_details": "Submissions MUST be made via Anchor's e-sourcing platform:\nhttps://anchor.my.salesforce-sites.com/?searchtype=Projects\nProject 00404- Finance Selection Partner",
+      "title": "Finance Selection Partner",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121021-2026",
+      "value": null
+    },
+    {
+      "buyer": "Guy's and St Thomas' NHS Foundation Trust",
+      "category": "goods",
+      "country": "United Kingdom",
+      "cpv": [
+        "22000000 Printed matter and related products",
+        "30000000 Office and computing machinery, equipment and supplies except furniture and software packages",
+        "35120000 Surveillance and security systems and devices",
+        "48000000 Software package and information systems",
+        "50300000 Repair, maintenance and associated services related to personal computers, office equipment, telecommunications and audio-visual equipment",
+        "51000000 Installation services (except software)",
+        "63121000 Storage and retrieval services",
+        "64000000 Postal and telecommunications services",
+        "72000000 IT services: consulting, software development, Internet and support",
+        "72200000 Software programming and consultancy services",
+        "72512000 Document management services",
+        "79000000 Business services: law, marketing, consulting, recruitment, printing and security",
+        "79500000 Office-support services",
+        "79900000 Miscellaneous business and business-related services"
+      ],
+      "days_left": 38,
+      "deadline": "2027-01-29T13:00:00Z",
+      "deadline_type": "tender submission",
+      "description": "The Digital Office and Transformation Solutions (DOTS) framework aligns and supports the delivery of the NHS 10-year Plan and New Hospital Programme (NHP) competencies utilising the Procurement Act 2023 Open Framework process to deliver a “solution focused” route to market for digital office technologies supported by holistic transformational services.\nThis framework replaces the Digital Document Solutions (DDS) Framework and significantly expands its scope to reflect:\n• The shift from document-centric services to digital operating models.\n• The need for ICS-level interoperability and standardisation.\n• NHS priorities around productivity, workforce efficiency, digital maturity, and sustainability.\n• National policy requirements under the Procurement Act 2023, relevant PPNs, and the Social Value Model.\nIt’s a strategic imperative that this new framework doesn’t just support the current state but enables the delivery of the future healthcare vision.",
+      "enquiry_deadline": "2027-01-25T12:00:00Z",
+      "framework_or_dps": true,
+      "id": "120985-2026",
+      "lots": [
+        {
+          "contract_end": "2030-05-09T23:59:59+01:00",
+          "contract_start": "2027-05-10T00:00:00+01:00",
+          "deadline": null,
+          "description": "This Lot covers the provision of Digital Office Solutions, including software, hardware, and associated services, that support the digitisation, automation, management, storage, processing and secure handling of information and office functions.\nServices and solutions procured under this Lot must align with the CPV codes published in the FTS notice (included below) and may include, by means of example only:\n• Digital office services, software and platforms\n• Hardware and office equipment\n• Maintenance and repair\n• Outsourced solutions\n• Printed Goods and Signage solutions\n• Integration, implementation, hosting, support, and managed services\n• AI supported and enabled solutions including automation and robotics for back office\n• Security, storage, and information management solutions.\nThe solutions delivered may be standalone, combined or integrated, delivered directly or in partnership with third party (sub-contractors) and must support the Contracting Authority’s defined outcomes.\nServices may be procured independently or in support of solutions delivered under Lot 2.",
+          "id": "1",
+          "title": "Digital Office Solutions",
+          "value": "GBP 735,000,000"
+        },
+        {
+          "contract_end": "2030-05-09T23:59:59+01:00",
+          "contract_start": "2027-05-10T00:00:00+01:00",
+          "deadline": null,
+          "description": "This Lot covers digital and organisational transformation consultancy services that will support the design, implementation, adoption and optimisation of Digital Office Solutions including reporting and the realisation of benefits of digital compliancy.\nThe solutions delivered may be standalone, combined or integrated, delivered directly or in partnership with third party (sub-contractors) and must support the Contracting Authority’s defined outcomes.\nConsultancy Services may be procured independently or in support of solutions delivered under Lot 1.",
+          "id": "Lot 2",
+          "title": "Transformation Consultancy Services",
+          "value": "GBP 735,000,000"
+        }
+      ],
+      "matched_cpvs": [
+        "48000000",
+        "72000000",
+        "72200000",
+        "72512000"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-05cec4",
+      "procedure": "Open procedure",
+      "publication_date": "2026-12-21T14:45:03Z",
+      "stage": "tender",
+      "status": "active",
+      "submission_details": "The Tendering Portal can be accessed via the link: https://health-family.force.com/s/Welcome \nAll communications (including submission of Tenders) should be carried out via the e-Tendering Portal. \nThe procurement documents are available for unrestricted full direct access, free of charge via the e-Tendering Portal. \nTo access this opportunity you will need to register at https://health-family.for",
+      "title": "Framework for Digital Office and Transformation Solutions (DOTS)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/120985-2026",
+      "value": "GBP 735,000,000"
+    },
+    {
+      "buyer": "Downham Market Town Council",
+      "category": "works",
+      "country": "United Kingdom",
+      "cpv": [
+        "45212140 Recreation installation",
+        "92000000 Recreational, cultural and sporting services"
+      ],
+      "days_left": 39,
+      "deadline": "2027-01-31",
+      "deadline_type": "tender submission",
+      "description": "DMTC is seeking to appoint a single Contractor to work with it to Design & Build a skatepark facility for the Local Community. The design is also requested to consider the aesthetics and usage of the area surrounding the skatepark. The requirement is for \nplanning permission to be obtained by the contractor. The information submitted within the Applicant's Offer shall be used by the Authority as the means to make a Contract award decision.\ntwo.1.5) Estimated total value",
+      "enquiry_deadline": null,
+      "framework_or_dps": true,
+      "id": "120922-2026",
+      "lots": [
+        {
+          "contract_end": null,
+          "contract_start": null,
+          "deadline": null,
+          "description": "The purpose of this tender is to identify and appoint a single contractor to deliver the project from community consultation and stakeholder engagement, through to final design and construction of a high-quality concrete skatepark. Undertaking necessary \nsite surveys, investigations and assessments, including drainage, ground conditions, utilities and levels, as required and preparing initial concept designs, developed designs and final construction drawings.\nThe facility should meet the needs of local people and accommodate a range of users, including scooters, skateboards, BMX bikes, and skates, across various ages and abilities. The requirement is for planning permission to be obtained by the contractor.\nThe skatepark shall be designed and constructed in accordance with BS EN 14974:2019, Skateparks - Safety requirements and test methods, and all other applicable legislation, standards and relevant industry guidance. The contractor shall \ndemonstrate how compliance will be achieved and provide appropriate inspection and handover documentation before the facility opens to the public. Providing a fully itemised cost plan, including design, site preparation, construction, landscaping, \ndrainage, ancillary works and handover.\nThe successful contractor will be selected based on a combination of factors, including demonstrated experience on similar projects, financial stability, health and safety procedures, relevant skills, a proven track record of working with councils and \ncom",
+          "id": "1",
+          "title": null,
+          "value": "GBP 300,000"
+        }
+      ],
+      "matched_cpvs": [],
+      "matched_keywords": [
+        "investigat*"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "planning,tender",
+      "ocid": "ocds-h6vhtk-07d7e2",
+      "procedure": "Competitive procedure with negotiation",
+      "publication_date": "2026-12-21T13:44:04Z",
+      "stage": "tender",
+      "status": "active",
+      "submission_details": null,
+      "title": "Skatepark construction",
+      "url": "https://www.find-tender.service.gov.uk/Notice/120922-2026",
+      "value": "GBP 300,000"
+    },
+    {
+      "buyer": "Wigan and Leigh College",
+      "category": "goods",
+      "country": "United Kingdom",
+      "cpv": [
+        "48450000 Time accounting or human resources software package"
+      ],
+      "days_left": 36,
+      "deadline": "2027-01-28T12:00:00Z",
+      "deadline_type": "tender submission",
+      "description": "HR & Payroll Software service requirement for Wigan & Leigh College.",
+      "enquiry_deadline": "2027-01-15T12:00:00Z",
+      "framework_or_dps": false,
+      "id": "120909-2026",
+      "lots": [
+        {
+          "contract_end": "2032-07-25T23:59:59+01:00",
+          "contract_start": "2027-07-26T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": "GBP 275,000"
+        }
+      ],
+      "matched_cpvs": [
+        "48450000"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07d7db",
+      "procedure": "Open procedure",
+      "publication_date": "2026-12-21T13:24:05Z",
+      "stage": "tender",
+      "status": "active",
+      "submission_details": "To access this opportunity, log in to https://suppliers.multiquote.com and view the opportunity. If you are not registered with MultiQuote, please visit https://suppliers.multiquote.com, complete the registration form on the log in page and quote the title and reference of the notice in your registration.",
+      "title": "Wigan & Leigh College HR & Payroll Software",
+      "url": "https://www.find-tender.service.gov.uk/Notice/120909-2026",
+      "value": "GBP 275,000"
+    }
+  ],
+  "releases_scanned": 447,
+  "run_date": "2026-12-22",
+  "source": "UK Find a Tender Service",
+  "total_matches_this_run": 45,
+  "total_planning_matches_this_run": 49,
+  "upcoming_notices": [
+    {
+      "buyer": "POLICE DIGITAL SERVICE",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000 Software package and information systems",
+        "72200000 Software programming and consultancy services",
+        "73000000 Research and development services and related consultancy services"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "Police Digital Service (PDS) is exploring future delivery options for Asset Recovery IT (ARIT), a proposed secure national service to support asset recovery and financial investigation across policing and partner agencies that is compliant with the Proceeds of Crime Act 2002. ARIT is intended to succeed the Joint Asset Recovery Database (JARD).\nPDS wishes to understand supplier appetite, capability, capacity and potential viable delivery approaches before determining a future procurement strategy.\nPDS welcomes expressions of interest from a wide range of potential providers, if you think your organisation could provide a suitable solution and wish to find out more information then please see instructions below.",
+      "engagement_deadline": "2027-03-31T23:59:59+01:00",
+      "enquiry_deadline": null,
+      "expected_tender_date": null,
+      "framework_or_dps": false,
+      "id": "121189-2026",
+      "lots": [
+        {
+          "contract_end": "2032-03-31T23:59:59+01:00",
+          "contract_start": "2027-08-01T00:00:00+01:00",
           "deadline": null,
           "description": null,
           "id": "1",
@@ -317,70 +423,45 @@
       ],
       "matched_cpvs": [
         "48000000",
-        "48326000",
-        "48326100",
-        "72000000",
-        "72261000",
-        "72263000",
-        "72267000",
-        "72311100",
-        "72322000"
+        "72200000"
       ],
-      "matched_keywords": [],
+      "matched_keywords": [
+        "asset recovery",
+        "investigat*",
+        "proceeds of crime"
+      ],
       "matched_via": [
-        "cpv"
+        "cpv",
+        "keyword"
       ],
-      "notice_type": "tender",
-      "ocid": "ocds-h6vhtk-07d76b",
-      "procedure": "Open procedure",
-      "publication_date": "2026-12-21T09:29:38Z",
-      "stage": "tender",
-      "status": "active",
-      "submission_details": "https://in-tend.co.uk/ocfordcc",
-      "title": "Corporate Geographic Information System (GIS)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120683-2026",
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d872",
+      "planning_notice": "UK2 preliminary market engagement",
+      "procedure": null,
+      "publication_date": "2026-12-22T09:47:12Z",
+      "stage": "planning",
+      "status": "planning",
+      "submission_details": null,
+      "title": "Asset Recovery IT Services",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121189-2026",
       "value": null
-    }
-  ],
-  "releases_scanned": 496,
-  "run_date": "2026-12-21",
-  "source": "UK Find a Tender Service",
-  "total_matches_this_run": 52,
-  "total_planning_matches_this_run": 50,
-  "upcoming_notices": [
+    },
     {
-      "buyer": "Havant Borough Council",
-      "category": "services",
+      "buyer": "Salford City Council",
+      "category": "goods",
       "country": "United Kingdom",
       "cpv": [
-        "71240000 Architectural, engineering and planning services",
-        "71311000 Civil engineering consultancy services",
-        "71312000 Structural engineering consultancy services",
-        "71313000 Environmental engineering consultancy services",
-        "71322000 Engineering design services for the construction of civil engineering works",
-        "71324000 Quantity surveying services",
-        "71325000 Foundation-design services",
-        "71330000 Miscellaneous engineering services",
-        "71400000 Urban planning and landscape architectural services",
-        "71510000 Site-investigation services",
-        "71520000 Construction supervision services",
-        "71530000 Construction consultancy services",
-        "71540000 Construction management services",
-        "71600000 Technical testing, analysis and consultancy services",
-        "71700000 Monitoring and control services",
-        "71900000 Laboratory services",
-        "73110000 Research services",
-        "73200000 Research and development consultancy services"
+        "48000000 Software package and information systems"
       ],
       "days_left": null,
       "deadline": null,
       "deadline_type": null,
-      "description": "Havant Borough Council (the council) on behalf of Southern Coastal Group (SCG) and the Standing Conference on Problems Associated with the Coastaline (SCOPAC), is seeking feedback from interested suppliers on its proposal to establish the fourth iteration of its Coastal, Flood and Infrastructure Professional Services Framework.\nBACKGROUND\nSCG and SCOPAC is the Regional Coastal Group for central southern England.  They are a technical group principally comprising coastal managers, planners and others with a knowledge of shoreline management, who operate in a strategic framework, with the primary objectives of:\n•\tBeing a source of expertise on the coast and to advise and influence the Regional Flood and Coastal Committees (RFCC) and other stakeholders on matters relating to the 648km of coastline from Portland Bill in Dorset to Selsey Bill in West Sussex and including the whole of the Isle of Wight coastline.\n•\tTo contribute to the Environment Agency's preparation and implementation of an investment strategy for the management of flood and coastal erosions risks, including both long-term plans and delivery of annual programmes of works and maintenance.\nFRAMEWORK INFORMATION\nTo support these activities, SCG and SCOPAC plan to establish this professional services framework.  The proposed framework will run for an initial term of 4 years, from May 2027 to April 2031.  It is proposed the framework will include an option to extend to a further 2 years to April 2033, if required, to take into account both the funding cycle of the Environment Agency, and to provide sufficient support to projects.\nThe framework will be available to:\n•\tAll members of SCG and SCOPAC who are Contracting Authorities, as defined by Section 2 of the Procurement Act, 2023.\n•\tAll Contracting Authorities, as defined by Section 2 of the Procurement Act, 2023, that sit, either fully or in part, within the geographical boundary of the Southern Regional Flood and Coastal Committee, the Wessex Regional Flood and Coastal Committee, and the South West Regional Flood and Coastal Committee\n•\tAny other Contracting Authority, as defined by Section 2 of the Procurement Act, 2023, not included in the above, with the express written authority of the Framework Manager.\nWhile this framework will be open to those contracting authorities, it should be noted that it is anticipated that the framework will predominantly be used by SCG and SCOPAC members.\nThe estimated value of the framework is £10million (ten million pounds), taking into account the potential usage across the framework period.\nFRAMEWORK SCOPE\nThe proposed scope of the framework will include the following disciplines:\n•\tFlood and Coastal Erosion Risk Management\n•\tFlood Risk Modelling\n•\tCoastal Engineering\n•\tCoastal Processes\n•\tFluvial and Pluvial Flooding\n•\tSurface Water Management\n•\tDrainage Engineering\n•\tGroundwater Flooding\n•\tCivil and Infrastructure Engineering\n•\tHighway Engineering\n•\tStructural Engineering\n•\tPort, Harbour and Maritime Engineering Infrastructure\n•\tLandscape Architecture and Design\n•\tStakeholder Engagement\n•\tProject Management and Client Support Services\n•\tQuantity Surveying and Cost Consultancy\n•\tHealth and Safety Consultancy\n•\tGround and Site Investigations\n•\tGeotechnical Engineering\n•\tEconomic Appraisal, Business Case Preparation and Funding Applications\n•\tContaminated Land Consultancy\n•\tMaster Planning\n•\tPlanning and Regeneration Consultancy\n•\tEnvironmental Engineering, Management and Consultancy\n•\tLicencing and Consenting\n•\tLand Agency, Property/Land Valuation and Compensation\nThe scope will also include all services and resources in connection with the provision of these disciplines.\nFRAMEWORK STRUCTURE AND OPERATION\nThe council is proposing a framework consisting of a maximum of 4 suppliers in a single, multi-disciplinary Lot.  All framework suppliers must be capable of providing the full scope services either directly (including via a Joint Venture or Partnership arrangement), or through t",
-      "engagement_deadline": "2027-01-25T23:59:59Z",
+      "description": "The Council is inviting insterested parties to express their interest in supplying a Legal Case Management Software System.",
+      "engagement_deadline": "2027-01-15T23:59:59Z",
       "enquiry_deadline": null,
       "expected_tender_date": null,
-      "framework_or_dps": true,
-      "id": "120877-2026",
+      "framework_or_dps": false,
+      "id": "121166-2026",
       "lots": [
         {
           "contract_end": "2031-04-30T23:59:59+01:00",
@@ -392,205 +473,48 @@
           "value": null
         }
       ],
-      "matched_cpvs": [],
-      "matched_keywords": [
-        "investigat*"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "planningUpdate",
-      "ocid": "ocds-h6vhtk-07d7c1",
-      "planning_notice": "UK2 preliminary market engagement",
-      "procedure": null,
-      "publication_date": "2026-12-21T12:46:45Z",
-      "stage": "planning",
-      "status": "planning",
-      "submission_details": null,
-      "title": "Coastal, Flood and Infrastructure Professional Services Framework 2027 - 2031",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120877-2026",
-      "value": "GBP 10,000,000"
-    },
-    {
-      "buyer": "CONNECTED PLACES CATAPULT",
-      "category": "services",
-      "country": "United Kingdom",
-      "cpv": [
-        "09332000 Solar installation",
-        "45262640 Environmental improvement works",
-        "45321000 Thermal insulation work",
-        "45330000 Plumbing and sanitary works",
-        "45453100 Refurbishment work",
-        "48000000 Software package and information systems",
-        "70331000 Residential property services",
-        "70333000 Housing services",
-        "71314000 Energy and related services",
-        "72212100 Industry specific software development services",
-        "72212460 Analytical, scientific, mathematical or forecasting software development services",
-        "72222300 Information technology services",
-        "72230000 Custom software development services"
-      ],
-      "days_left": null,
-      "deadline": null,
-      "deadline_type": null,
-      "description": "PRELIMINARY MARKET ENGAGEMENT NOTIFICATION\nRetrofit for Missing Middle Households - Introduction\nLiverpool City Region Combined Authority's (LCRCA) i-Team, supported through the Innovation Procurement Empowerment Centre (IPEC), a programme delivered by Connected Places Catapult (CPC), is undertaking preliminary market engagement to understand innovative solutions that could help accelerate domestic retrofit uptake amongst Missing Middle residents.\nThis Preliminary Market Notification aims to raise awareness of the engagement exercise and invite organisations with relevant products, services, technologies, business models, financing mechanisms, delivery approaches or behavioural interventions to express interest.\nThe LCRCA i-Team wants to understand market capability, available innovations and potential delivery approaches to help inform the development of a future retrofit challenge and potential pilot activity.\nThe Challenge\nLCRCA’s i-Team is seeking innovation-led retrofit solutions that reduce the upfront barriers to investment for Missing Middle residents who sit between grant eligibility and are unable to self-fund through market-rate options and often choose not to invest in the upfront cost of retrofit measures.\nThe Missing Middle is the largest proportion of existing housing stock with an estimated 245,000 homes representing 34% of the city region. We are looking for solutions that deliver good value for money, improve installation and operational efficiency and strengthen long-term home value, and make retrofit a more attractive and accessible investment for the Missing Middle.\nThe pilot will test innovative retrofit solutions through neighbourhood-scale approaches that unlock previously untapped markets, increase uptake among the Missing Middle and support viable local markets for retrofit investment.\n________________________________________\nChallenge Summary\nThe LCRCA i-Team wants to understand innovative retrofit solutions that could reduce barriers to investment, improve affordability and strengthen the long-term value of homes for Missing Middle residents who fall between grant-funded and market-rate retrofit options.\nThese residents may have limited disposable income, lack confidence in retrofit investment or struggle to see a clear financial benefit.\nThe i-Team is interested in solutions that:\n•\tReduce financial and practical barriers to retrofit.\n•\tImprove installation efficiency and whole-life performance.\n•\tIncrease resident confidence and participation.\n•\tDemonstrate clear financial, environmental and practical benefits.\n•\tStrengthen the long-term value and resilience of homes.\nSolutions should support area-based delivery and engagement models and may enhance, optimise or future-proof existing or planned retrofit measures, including:\n•\tHeat pumps.\n•\tSolar PV systems.\n•\tBattery storage.\n•\tHome energy management systems.\n•\tRetrofit solutions that complement established financing mechanisms.\n•\tDigital tools supporting retrofit journeys.\n•\tCommunity engagement and behaviour-change approaches.\n•\tAsset performance optimisation solutions.\nInnovation may relate to the commercial model, delivery approach, customer engagement, or the application and packaging of proven technologies. Solutions do not need to be entirely new to the market but should be market-ready or close to market and suitable for testing.\nAreas of Interest\nEnhancing retrofit technologies\n•\tEnhancing existing retrofit technologies.\n•\tHome monitoring technologies.\n•\tIntegrated retrofit packages.\n•\tImproving the performance of existing or planned retrofit measures.\nImproving delivery and affordability\n•\tReducing installation costs.\n•\tMinimising disruption for residents.\n•\tArea-based engagement and delivery approaches.\n•\tDemand aggregation to increase uptake and create stronger business cases for residents.\nBuilding resident confidence\n•\tImproving customer journeys.\n•\tIncreasing trust and understanding.\n•\tSupporting informed decision-making.\n•\tProvidin",
-      "engagement_deadline": "2027-01-29T23:59:59Z",
-      "enquiry_deadline": null,
-      "expected_tender_date": null,
-      "framework_or_dps": false,
-      "id": "120852-2026",
-      "lots": [
-        {
-          "contract_end": "2032-04-30T23:59:59+01:00",
-          "contract_start": "2027-04-30T00:00:00+01:00",
-          "deadline": null,
-          "description": null,
-          "id": "1",
-          "title": null,
-          "value": null
-        }
-      ],
       "matched_cpvs": [
-        "48000000",
-        "72212100",
-        "72212460",
-        "72222300",
-        "72230000"
-      ],
-      "matched_keywords": [],
-      "matched_via": [
-        "cpv"
-      ],
-      "notice_type": "planning",
-      "ocid": "ocds-h6vhtk-07d7b2",
-      "planning_notice": "UK2 preliminary market engagement",
-      "procedure": null,
-      "publication_date": "2026-12-21T12:12:38Z",
-      "stage": "planning",
-      "status": "planning",
-      "submission_details": null,
-      "title": "Retrofit for Missing Middle Households",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120852-2026",
-      "value": null
-    },
-    {
-      "buyer": "London and South East University Group",
-      "category": "services",
-      "country": "United Kingdom",
-      "cpv": [
-        "48421000 Facilities management software package",
-        "70330000 Property management services of real estate on a fee or contract basis",
-        "79993100 Facilities management services"
-      ],
-      "days_left": null,
-      "deadline": null,
-      "deadline_type": null,
-      "description": "The London and South East University Group currently delivers its facilities management services via an Integrated FM contract for some of its sites. The contract will end in the autumn of 2028 and as part of its business case procedure, the group is exploring a range of future delivery options for facilities management services including the use of a preliminary market engagement process.\nThe purpose of the preliminary market engagement is to consult with the facilities management market to enable us to better understand our service requirements and the capabilities of the market.\nSeveral options are being explored in respect of providing facilities services to the University across its campuses which are primarily in London and the south east. It wishes to explore three key options: 1. Joint Venture, 2. Hybrid (in-house and external services) 3.Fully Managed Integrated Facilities Management Contract and an in house model. This contract may be split into lots after the market engagement and some or all of the services may be procured through Frameworks.\nTo respond to this opportunity, please click here:\nhttps://www.delta-esourcing.com Access Code: 6V37857NJ6",
-      "engagement_deadline": "2027-02-28T23:59:59Z",
-      "enquiry_deadline": null,
-      "expected_tender_date": null,
-      "framework_or_dps": false,
-      "id": "120849-2026",
-      "lots": [
-        {
-          "contract_end": "2033-09-01T23:59:59+01:00",
-          "contract_start": "2028-09-01T00:00:00+01:00",
-          "deadline": null,
-          "description": null,
-          "id": "1",
-          "title": null,
-          "value": null
-        }
-      ],
-      "matched_cpvs": [
-        "48421000"
-      ],
-      "matched_keywords": [],
-      "matched_via": [
-        "cpv"
-      ],
-      "notice_type": "planningUpdate",
-      "ocid": "ocds-h6vhtk-050e69",
-      "planning_notice": "UK2 preliminary market engagement",
-      "procedure": null,
-      "publication_date": "2026-12-21T12:08:52Z",
-      "stage": "planning",
-      "status": "planning",
-      "submission_details": null,
-      "title": "Facilities Management",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120849-2026",
-      "value": null
-    },
-    {
-      "buyer": "Essex County Council",
-      "category": "services",
-      "country": "United Kingdom",
-      "cpv": [
-        "75241000 Public security services"
-      ],
-      "days_left": null,
-      "deadline": null,
-      "deadline_type": null,
-      "description": "Essex County Council is looking to commission a visible security operation in Braintree, Chelmsford and Colchester.\nThe service is intended to provide reassurance to residents, visitors and businesses at identified transport arrival/departure locations and surrounding public realm, to deter nuisance and inappropriate behaviour through visible presence, to observe and report incidents, and to support proportionate escalation to Essex Police or other statutory agencies where appropriate. It is also intended to support business premises against theft.\nThe service is observation, deterrence by presence and reporting; it is not immigration enforcement, investigative policing or a substitute for police crowd control. Operatives must act with integrity, restraint, courtesy, proportionality and compliance with respective legislation.\nThe service must support all communities equally and in line with the Public Sector Equality Duty.\nCurrent service provides high-visibility public realm security foot patrols by accredited SIA-licensed staff in Braintree, Chelmsford and Colchester. Two (2) Operatives are deployed at each location, seven (7) days a week. Each Operative works an eight-hour shift, normally from 09:30am to 5:30pm. Operating times may be varied as reasonably required to reflect crime patterns and operational need, subject to agreement with the Client. The standard total deployment is 336 hours per week.\nEssex County Council are currently exploring options for future services. This notice is issued for preliminary market engagement purposes only and does not constitute a call for competition or a commitment to undertake any future procurement exercise",
-      "engagement_deadline": "2027-01-18T23:59:59Z",
-      "enquiry_deadline": null,
-      "expected_tender_date": null,
-      "framework_or_dps": false,
-      "id": "120827-2026",
-      "lots": [
-        {
-          "contract_end": "2028-06-19T23:59:59+01:00",
-          "contract_start": "2027-06-20T00:00:00+01:00",
-          "deadline": null,
-          "description": null,
-          "id": "1",
-          "title": null,
-          "value": null
-        }
-      ],
-      "matched_cpvs": [
-        "75241000"
+        "48000000"
       ],
       "matched_keywords": [
-        "investigat*"
+        "case management"
       ],
       "matched_via": [
         "cpv",
         "keyword"
       ],
       "notice_type": "planning",
-      "ocid": "ocds-h6vhtk-07d7a9",
+      "ocid": "ocds-h6vhtk-07d866",
       "planning_notice": "UK2 preliminary market engagement",
       "procedure": null,
-      "publication_date": "2026-12-21T11:47:02Z",
+      "publication_date": "2026-12-22T09:23:31Z",
       "stage": "planning",
       "status": "planning",
       "submission_details": null,
-      "title": "Public Realm Security and Reassurance Service",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120827-2026",
+      "title": "Legal Case Management System",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121166-2026",
       "value": null
     },
     {
-      "buyer": "Tower Hamlets",
-      "category": "services",
+      "buyer": "Islington",
+      "category": "goods",
       "country": "United Kingdom",
       "cpv": [
-        "71500000 Construction-related services",
-        "72224000 Project management consultancy services"
+        "48000000 Software package and information systems"
       ],
       "days_left": null,
       "deadline": null,
       "deadline_type": null,
-      "description": "The London Borough of Tower Hamlets is seeking two appointments with regard to the refurbishment of Whitechapel Idea Store. The Idea Store Whitechapel is the Council's flagship library, adult learning and information centre and plays a critical role in delivering educational, cultural and community outcomes across the borough. The proposed refurbishment will protect the long-term future of the Idea Store facility to provide a strong and enhanced library and information offer for years to come for the local community. The procurement will be split into two Lots as follows: \nLot 1: Multidisciplinary Design Team (MDDT). To procure and appoint a Multidisciplinary Design Team who will be responsible for leading on RIBA Stages 0-3 including options appraisals, feasibility and working up the detailed design and obtaining Planning Consent. As well as supporting RIBA Stages 4-6 (Technical Design, Construction and Handover) in a Design and Build contract, acting as an advisor to respond to design and technical queries as per project requirements. \nLot 2: Quantity Surveyor / Employers Agent. To procure and appoint an Employers Agent/Quantity Surveyor who will help to support the delivery of the project through a Design and Build Contract from RIBA Stages 0-7, including overseeing the construction contract, managing the financial budget, providing cost estimates at key stages of the project and managing the commercial risks associated with the project, as well as other tasks\nBidders cannot tender for both Lots. To maintain independence between the multidisciplinary design function and the independent Quantity Surveyor/ Employer’s Agent assurance role, bidders are not permitted to submit tenders for both Lots.",
+      "description": "Islington Council is seeking to appoint a suitably qualified and experienced supplier to provide a cloud-based Health & Safety Certificates Compliance Software solution to support the management, validation, monitoring and reporting of property compliance certificates across its housing portfolio.\nThe solution will support the Council in maintaining effective oversight of its statutory and regulatory compliance obligations, including areas such as gas safety, electrical safety, fire safety, asbestos, water hygiene and other relevant property compliance requirements.\nThe scope of the contract will include the provision of the software solution, implementation and configuration, data migration, system integration, training, ongoing support and maintenance, and associated professional services.\nLots\nThis services contract is not being divided into lots. Further details will be provided in the invitation to tender.\nContract period\nThe duration will be 36 months from an estimated start date of  26 March 2027\nwith options to extend once for a period of 12 months.  \nValue of the contract \nThe estimated total value of this contract is £400,000 over the maximum 48 months. This is based on £90,000 per annum and £40,000 for implementation costs. However the council is confident the bids received will be lower than the estimated value.\nAward criteria\nThe contract will be awarded to the Most Advantageous Tender(s) (MAT) in accordance with the Procurement Act 2023. Tenders for this contract will be assessed against the following award criteria: \nCost/price 35%\nQuality- 65%-Quality made up of:\n20% - Proposed approach to social value\n20% - Proposed approach to implementation\n10% - Proposed approach to integration with council systems\n10% - Proposed approach to performance reporting\n5% - Proposed approach to environmental credentials\nTotal 100%\n. ",
       "engagement_deadline": null,
       "enquiry_deadline": null,
-      "expected_tender_date": "2026-12-22T23:59:59+00:00",
+      "expected_tender_date": "2027-02-04T23:59:59+00:00",
       "framework_or_dps": false,
-      "id": "120802-2026",
+      "id": "121123-2026",
       "lots": [
         {
-          "contract_end": "2028-03-17T23:59:59+00:00",
-          "contract_start": "2027-03-18T00:00:00+00:00",
+          "contract_end": "2030-03-25T23:59:59+00:00",
+          "contract_start": "2027-03-26T00:00:00+00:00",
           "deadline": null,
           "description": null,
           "id": "1",
@@ -599,221 +523,10 @@
         }
       ],
       "matched_cpvs": [
-        "72224000"
-      ],
-      "matched_keywords": [],
-      "matched_via": [
-        "cpv"
-      ],
-      "notice_type": "planning",
-      "ocid": "ocds-h6vhtk-07d79e",
-      "planning_notice": "UK2 preliminary market engagement",
-      "procedure": null,
-      "publication_date": "2026-12-21T11:19:35Z",
-      "stage": "planning",
-      "status": "planning",
-      "submission_details": null,
-      "title": "HAR6217 Whitechapel Idea Store Refurbishment Project ",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120802-2026",
-      "value": "GBP 700,000"
-    },
-    {
-      "buyer": "Government Commercial Agency",
-      "category": "services",
-      "country": "United Kingdom",
-      "cpv": [
-        "09330000 Solar energy",
-        "18100000 Occupational clothing, special workwear and accessories",
-        "30120000 Photocopying and offset printing equipment",
-        "30160000 Magnetic cards",
-        "30200000 Computer equipment and supplies",
-        "31000000 Electrical machinery, apparatus, equipment and consumables; lighting",
-        "32000000 Radio, television, communication, telecommunication and related equipment",
-        "34000000 Transport equipment and auxiliary products to transportation",
-        "34900000 Miscellaneous transport equipment and spare parts",
-        "35000000 Security, fire-fighting, police and defence equipment",
-        "38000000 Laboratory, optical and precision equipments (excl. glasses)",
-        "39110000 Seats, chairs and related products, and associated parts",
-        "44110000 Construction materials",
-        "44210000 Structures and parts of structures",
-        "44320000 Cable and related products",
-        "44420000 Goods used in construction",
-        "44520000 Locks, keys and hinges",
-        "45230000 Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork",
-        "45310000 Electrical installation work",
-        "48000000 Software package and information systems",
-        "50000000 Repair and maintenance services",
-        "50100000 Repair, maintenance and associated services of vehicles and related equipment",
-        "50200000 Repair, maintenance and associated services related to aircraft, railways, roads and marine equipment",
-        "51300000 Installation services of communications equipment",
-        "63710000 Support services for land transport",
-        "71240000 Architectural, engineering and planning services",
-        "71310000 Consultative engineering and construction services",
-        "71320000 Engineering design services",
-        "71350000 Engineering-related scientific and technical services",
-        "71600000 Technical testing, analysis and consultancy services",
-        "72000000 IT services: consulting, software development, Internet and support",
-        "73000000 Research and development services and related consultancy services",
-        "75240000 Public security, law and order services",
-        "79212000 Auditing services",
-        "79300000 Market and economic research; polling and statistics",
-        "79420000 Management-related services",
-        "79620000 Supply services of personnel including temporary staff",
-        "79710000 Security services",
-        "79930000 Specialty design services",
-        "79940000 Collection agency services",
-        "79950000 Exhibition, fair and congress organisation services",
-        "80520000 Training facilities",
-        "80540000 Environmental training services",
-        "90700000 Environmental services",
-        "90910000 Cleaning services",
-        "92220000 Television services",
-        "98350000 Civic-amenity services"
-      ],
-      "days_left": 144,
-      "deadline": "2027-05-14T23:59:00+01:00",
-      "deadline_type": "tender submission",
-      "description": "This framework is for the provision of transport and mobility goods and services. This agreement supplies goods and services for sustainable urban, rural and intercity transport and mobility. This includes:\n- transport technology for aviation, rail, road, urban and maritime sectors\n- transport system integration,  intelligent transport systems, back office and data\n- professional services and data consultancy related to transport and the transport sector\n- smart ticketing\n- electric vehicle charging solutions and infrastructure\n- parking infrastructure and management\n- environmental monitoring for and of transport solutions\n- enforcement and compliance solutions\n- connected infrastructure and networks, Internet of things and real time data, support for \"Smart Cities\" and \"Connected Places\"",
-      "engagement_deadline": null,
-      "enquiry_deadline": null,
-      "expected_tender_date": "2027-04-05T23:59:59+01:00",
-      "framework_or_dps": true,
-      "id": "120771-2026",
-      "lots": [
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Transport related professional services,\nconsultancy and project management.\nServices include:\n- scope and project feasibility studies\n- training and behavioural change\n- development of strategy for deployment\nof Mobility as a Service (Maas)\n- design consultancy for transport\ninfrastructure\n- Home Office Type Approval (HOTA)\nassurance, testing and evaluation (this\ncovers road traffic enforcement devices\nsuch as speedmeters and breath testing\nequipment)",
-          "id": "1",
-          "title": "Transport Professional Services",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Transport related data services for\ncollecting, processing, analysing and\nsharing data. Services include:\nData acquisition \nData Analytics \nTransport data uses including but not limited to:\n- traffic flow analysis\n- vehicle movement analysis\n- public transit scheduling\n- passenger counting\n- infrastructure utilisation\n- Quality Assurance Testing and Assurance",
-          "id": "2",
-          "title": "Transport Data Services",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Parking related goods and services to\nmanage your parking needs. Includes on-\nstreet and off-street car parking. This\nincludes:\n- Parking professional services\n- parking enforcement services\n- back office parking software and\napplications\n- parking operational management\n- parking infrastructure, including bay\nmark, pay meters, customer service\nkiosks, signage and wayfinding, barriers\nand more",
-          "id": "3",
-          "title": "Parking Management",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Technology that can help you understand\nand address issues that affect the\nenvironment. This includes:\n- professional services\n- data and software services\n- environmental monitoring solutions\n(weather, air quality, light, water, noise,\ndust and vibration)\n- animal and ecological technology to to\nmonitor the location, movement and\nbehaviour of animals and other biological\nelements",
-          "id": "4",
-          "title": "Environmental Monitoring & Climate Resilience",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Enforcement, security, compliance and\nemergency service technologies and\nservices. This includes:\n- enforcement professional services\n- road traffic law enforcement devices\n(RTLED)\n- enforcement systems that allow official\nrecords or measurements to be captured\nusing a verified and approved device\n- technology systems and services to\nprevent trespass, property damage and\ntheft, anti-social behaviour and enhance\nsecurity\n- technologies for incident safety, or for\nemergency response\n- vehicle monitoring technologies\n- vehicle compliance systems and equipment\n- moving traffic and road traffic offences\n- personnel safety and protection\n- theft, nuisance, trespass and crime prevention",
-          "id": "5",
-          "title": "Enforcement, Security and Compliance",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Electric vehicle charging infrastructure.\nThis includes:\n- professional services\n- vehicle charging points\n- energy generation and storage\n- infrastructure and ancillaries associated\nwith charge points, such as barriers,\naccessibility, signage and more\n- back office platforms & applications\n- charge point operational management & maintenance services",
-          "id": "6",
-          "title": "Zero Emission Vehicle Infrastructure",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "This will help you combine your hardware,\nsoftware and other components to create a\nunified transport system. Some services\ninclude:\n- system design, development and integration\n- project management\n- system configuration\n- testing and validation\n- optimising and monitoring\n- maintenance and support\n- security and compliance",
-          "id": "7a",
-          "title": "Transport System Integration",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "System integration specifically for smart\nticketing and integrated travel. This\nincludes:\n- professional and data services\n- ticketing solutions and hardware\n- payment systems\n- customer service account management and other systems services\n- back office tools",
-          "id": "7b",
-          "title": "Smart Ticketing",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Back office requirements within transport.\nThis involves intelligent asset management\ncapabilities, system packages, software\nand services to support network operation\nand management. This includes\n-Intelligent Asset Management\n-Transport Management Systems\n-System Advice, Warnings and Guidance\n-Supervisory Control and Data Acquisition (SCADA)\n-Technology driven transport service providers - including suppliers to deliver managed service for transport for employees, students or vulnerable users, and active travel capabilities of bikes, eBikes, scooters or other transport services",
-          "id": "7c",
-          "title": "Transport Network Management",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Systems and equipment to support the connectivity,\ninstallation and maintenance of wired,\nwireless, and mobile transport\ncommunications.\nMobile data communications infrastructure to support device connectivity and communication\n- IoT device connectivity\n- Data SIMS packages\n- In-vehicle connectivity\n- Short Range Communications equipment",
-          "id": "8a",
-          "title": "Network Devices",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Supply of goods and associated\ninstallation services for:\n- equipment cabinets\n- street furniture\n- fencing\n- security systems\n- equipment storage\n- minor structures\n- related ancillaries and hardware such as\nbracketry, fixings, security features and\nsafety",
-          "id": "8b",
-          "title": "Cabinets, Furniture, Storage & Ancillaries",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Permanently deployed lighting solutions for\nall transport modes and uses, including:\n- professional services that covers lighting\ndesign and review\n- street and exterior lighting equipment\n- associated equipment\n- Electrical connections",
-          "id": "8c",
-          "title": "Lighting & Electrical",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Systems to control traffic flow, both\npermanent and temporary. This includes\nmanaging traffic during roadworks and\nevents, as well as handling legal traffic\norders.",
-          "id": "8d",
-          "title": "Traffic Management Technologies",
-          "value": "GBP 3,498,000,000"
-        },
-        {
-          "contract_end": "2029-10-22T23:59:59+01:00",
-          "contract_start": "2027-10-23T00:00:00+01:00",
-          "deadline": null,
-          "description": "Equipment that spots, shows and shares\ntraffic information, detectors, and Information systems, including but not limited to:\n- cameras and sensors\n- electronic road signs\n- emergency phones and radio systems",
-          "id": "8e",
-          "title": "Detectors, Informing Systems & Communication Technologies",
-          "value": "GBP 3,498,000,000"
-        }
-      ],
-      "matched_cpvs": [
-        "48000000",
-        "72000000",
-        "75240000"
+        "48000000"
       ],
       "matched_keywords": [
-        "data analytics",
+        "software solution",
         "system integration"
       ],
       "matched_via": [
@@ -821,37 +534,128 @@
         "keyword"
       ],
       "notice_type": "planning",
-      "ocid": "ocds-h6vhtk-07d78c",
-      "planning_notice": "UK3 planned procurement",
-      "procedure": "Open procedure",
-      "publication_date": "2026-12-21T10:51:44Z",
+      "ocid": "ocds-h6vhtk-07d850",
+      "planning_notice": "UK2 preliminary market engagement",
+      "procedure": null,
+      "publication_date": "2026-12-21T18:59:26Z",
       "stage": "planning",
-      "status": "planned",
+      "status": "planning",
       "submission_details": null,
-      "title": "Transport Technology (Second Framework)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120771-2026",
-      "value": "GBP 3,498,000,000"
+      "title": "2324-0284 Housing Health & Safety Compliance Software",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121123-2026",
+      "value": "GBP 400,000"
     },
     {
-      "buyer": "University of Southampton",
-      "category": "goods",
+      "buyer": "Anglian Water Services Ltd",
+      "category": "services",
       "country": "United Kingdom",
       "cpv": [
-        "48445000 Customer Relation Management software package"
+        "48214000 Network operating system software package",
+        "48219000 Miscellaneous networking software package",
+        "48800000 Information systems and servers",
+        "72212200 Networking, Internet and intranet software development services",
+        "72212210 Networking software development services",
+        "72212214 Network operating system software development services",
+        "72212215 Networking developers software development services",
+        "72212219 Miscellaneous networking software development services"
       ],
       "days_left": null,
       "deadline": null,
       "deadline_type": null,
-      "description": "The University of Southampton is undertaking a Soft Market Testing Exercise (SMTE) to engage the market in advance of any procurement activity for a proposed Southampton Partnership Management Platform.\nThe platform would use business-to-business customer relationship management (CRM) technology to help teams across the University manage external organisations, contacts, engagement and partnership opportunities consistently. Partnership information is currently spread across teams, spreadsheets and local systems, with some knowledge held only by individuals. This makes it harder to coordinate engagement, track opportunities, maintain data quality and report effectively.\nThe exercise will help the University understand the strengths and limitations of available solutions and inform its approach to meeting these requirements. It also gives suppliers an opportunity to learn about the University’s needs and explain how their products and services could meet them.\nThe exercise is not part of a formal procurement process and will not be used to select suppliers. It does not commit the University to undertaking any subsequent procurement or to publishing any subsequent notices.\nIt is anticipated that Student recruitment and admissions are outside the scope of this requirement.\nAnticipated requirements:\nThe following sets out the University’s current expectations for the platform and its delivery. These may be refined following the Soft Market Testing Exercise.\nThe University is looking for a secure, supported and maintainable platform that can scale as adoption grows. The preference is to use standard, out-of-the-box functionality and configuration rather than bespoke development. The platform should provide a trusted source of partnership information, reduce reliance on manual processes and help teams coordinate their work with external organisations.\nFunctional capability:\nOrganisation and contact management; interaction and engagement history; enquiry, opportunity and pipeline management; sales and marketing support; workflow and task management; reporting and dashboards; role-based administration; and appropriate AI-enabled capabilities with safeguards for university data.\nTechnical and data requirements:\nIntegration with relevant University systems, data sources, and existing CRM services; migration, cleansing, deduplication and validation of agreed active partnership data; open interfaces and data export; and alignment with University architecture, integration and information-management standards.\nDelivery approach:\nA phased implementation, beginning with a minimum viable product for Research and Innovation Services and one or two Faculty groups, initially supporting approximately 50 users. The platform should be capable of expansion to approximately 250 additional users, subject to validated requirements, with wider rollout currently expected over an 18-month period. Suppliers should set out implementation, migration, training, change, handover and University resource requirements.\nSecurity, compliance and service:\nSuitable hosting and processing arrangements; role-based access, auditability, resilience, backup and recovery; compliance with UK GDPR, accessibility, records-management and University information-governance requirements; and clear support, service levels, escalation, update, continuity and exit arrangements. A Data Protection Impact Assessment and relevant University assurance reviews will form part of delivery.\nCommercial context:\nFinal scope, implementation, licensing, support and recurring costs will be determined through procurement. Current planning anticipates procurement commencing in March 2027 and concluding in June or July 2027, subject to University governance, approvals and resource availability.\nThis Soft Market Testing Exercise will help to determine the budget.\nThe University of Southampton  does not meet the criteria of a 'body governed by public law' and is therefore not considered a contracting a",
+      "description": "Anglian Water is undertaking preliminary market engagement for technology managed services. The exercise supports its Digital First ambition and the replacement or insourcing of relevant services ahead of the incumbent's contract expiry on 30 June 2028.",
       "engagement_deadline": "2027-01-22T23:59:59Z",
       "enquiry_deadline": null,
-      "expected_tender_date": null,
-      "framework_or_dps": false,
-      "id": "120659-2026",
+      "expected_tender_date": "2027-03-05T23:59:59Z",
+      "framework_or_dps": true,
+      "id": "121087-2026",
       "lots": [
         {
-          "contract_end": "2031-06-30T23:59:59+01:00",
-          "contract_start": "2027-07-01T00:00:00+01:00",
+          "contract_end": "2031-07-01T23:59:59+01:00",
+          "contract_start": "2028-06-30T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "LOT-0001",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [
+        "48214000",
+        "48219000",
+        "48800000",
+        "72212200",
+        "72212210",
+        "72212214",
+        "72212215",
+        "72212219"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "planningUpdate",
+      "ocid": "ocds-h6vhtk-07d80a",
+      "planning_notice": "UK2 preliminary market engagement",
+      "procedure": null,
+      "publication_date": "2026-12-21T16:44:10Z",
+      "stage": "planning",
+      "status": "planning",
+      "submission_details": null,
+      "title": "IT Sourcing Contracts (Intercity)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121087-2026",
+      "value": "GBP 26,500,000"
+    },
+    {
+      "buyer": "Government Commercial Agency",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "09000000 Petroleum products, fuel, electricity and other sources of energy",
+        "09300000 Electricity, heating, solar and nuclear energy",
+        "09310000 Electricity",
+        "09320000 Steam, hot water and associated products",
+        "09321000 Hot water",
+        "09323000 District heating",
+        "09330000 Solar energy",
+        "09332000 Solar installation",
+        "31000000 Electrical machinery, apparatus, equipment and consumables; lighting",
+        "31100000 Electric motors, generators and transformers",
+        "31120000 Generators",
+        "31121300 Wind-energy generators",
+        "31121340 Wind farm",
+        "31400000 Accumulators, primary cells and primary batteries",
+        "31430000 Electric accumulators",
+        "42511100 Heat-exchange units",
+        "42511110 Heat pumps",
+        "45213000 Construction work for commercial buildings, warehouses and industrial buildings, buildings relating to transport",
+        "45251000 Construction works for power plants and heating plants",
+        "45251100 Construction work for power plant",
+        "45310000 Electrical installation work",
+        "45331000 Heating, ventilation and air-conditioning installation work",
+        "45331230 Installation work of cooling equipment",
+        "65300000 Electricity distribution and related services",
+        "65310000 Electricity distribution",
+        "65400000 Other sources of energy supplies and distribution",
+        "71314000 Energy and related services",
+        "71314200 Energy-management services",
+        "71314300 Energy-efficiency consultancy services",
+        "72317000 Data storage services",
+        "72514000 Computer facilities management services",
+        "72514100 Facilities management services involving computer operation"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "This Dynamic Market enables public sector bodies to establish supply contracts for energy generated on or adjacent to their sites, including low-carbon electricity generation and waste heat recovery from data centres. While designed to accommodate the specific Defence requirements, the Dynamic Market remains fully accessible to all public sector users.\nIt offers flexible routes to market, accommodating both capital expenditure (capex) models and public-private partnership arrangements, such as direct-wire Power Purchase Agreements (PPAs) and heat offtake agreements.\nPlease note any indicative contract end dates specified within this notice are included solely to fulfill mandatory system fields and should be disregarded.",
+      "engagement_deadline": null,
+      "enquiry_deadline": null,
+      "expected_tender_date": "2027-07-07T23:59:59+01:00",
+      "framework_or_dps": false,
+      "id": "121081-2026",
+      "lots": [
+        {
+          "contract_end": "2033-08-17T23:59:59+01:00",
+          "contract_start": "2027-08-18T00:00:00+01:00",
           "deadline": null,
           "description": null,
           "id": "1",
@@ -860,26 +664,577 @@
         }
       ],
       "matched_cpvs": [
-        "48445000"
+        "72317000",
+        "72514000",
+        "72514100"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d839",
+      "planning_notice": "UK1 pipeline",
+      "procedure": null,
+      "publication_date": "2026-12-21T16:33:11Z",
+      "stage": "planning",
+      "status": "planned",
+      "submission_details": null,
+      "title": "Dynamic Market for Onsite and Private Wire Energy and Associated Service",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121081-2026",
+      "value": "GBP 5,000,000,000"
+    },
+    {
+      "buyer": "NHS Lanarkshire",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "32421000 Network cabling",
+        "45314300 Installation of cable infrastructure",
+        "72700000 Computer network services"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "NHS Lanarkshire intends to undertake a procurement for structured cabling and associated passive network infrastructure services across its estate, supporting routine operational needs, maintenance, upgrades, refurbishment and future development.\nNHS Lanarkshire welcomes feedback through the accompanying Market Engagement Questionnaire to help inform the final requirements and procurement approach, including opportunities to encourage SME participation.\nThis Prior Information Notice is issued for advance information only and does not constitute a call for competition.",
+      "engagement_deadline": null,
+      "enquiry_deadline": null,
+      "expected_tender_date": "2027-03-08T00:00:00Z",
+      "framework_or_dps": false,
+      "id": "121072-2026",
+      "lots": [
+        {
+          "contract_end": null,
+          "contract_start": null,
+          "deadline": null,
+          "description": "NHS Lanarkshire is planning a competitive procurement for the provision of structured cabling and associated passive network infrastructure services across its acute, primary care, community and corporate estate.\nThe anticipated requirement may include planning, coordination, surveys, design, supply, installation, modification, testing, certification, maintenance, repair, remediation, decommissioning, removal and appropriate disposal of existing infrastructure. This may encompass copper and fibre cabling, internal and external backbone connectivity, outlets, patching, containment, communications cabinets, node rooms, datacentre cabling and associated passive infrastructure, together with related enabling works, infrastructure reorganisation, digital documentation, warranties and technical support.\nThe procurement is expected to support routine operational requirements, infrastructure upgrades, refurbishment and development projects, and other planned or emerging requirements across the NHS Lanarkshire estate.\nThe scope outlined is indicative and not exhaustive. The final scope, estimated value, contract duration and procurement structure, including potential operational, geographic or contract value-based lots and/or multi-supplier arrangements, remain subject to further development and approval.\nNHS Lanarkshire welcomes feedback through the accompanying Market Engagement Questionnaire to help inform the final requirements and procurement approach, including opportunities to ",
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [
+        "72700000"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d834",
+      "planning_notice": null,
+      "procedure": null,
+      "publication_date": "2026-12-21T16:18:15Z",
+      "stage": "planning",
+      "status": "planned",
+      "submission_details": null,
+      "title": "NHSL415-27 Provision of Structured Cabling and Associated Passive Network Infrastructure Services",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121072-2026",
+      "value": "GBP 1,000,000"
+    },
+    {
+      "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "72000000 IT services: consulting, software development, Internet and support"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "NHS Scotland are exploring options for a single Environmental Sustainability IT solution that will ensure consistent application across all 21 NHS Scotland Boards while maintaining a national overview. This will replace the existing standalone systems currently used nationally, across NHS Scotland Boards.",
+      "engagement_deadline": null,
+      "enquiry_deadline": null,
+      "expected_tender_date": "2027-07-01T00:00:00+01:00",
+      "framework_or_dps": false,
+      "id": "121071-2026",
+      "lots": [
+        {
+          "contract_end": null,
+          "contract_start": null,
+          "deadline": null,
+          "description": "NHS Scotland are exploring options for a single Environmental Sustainability IT solution that will ensure consistent application across all 21 NHS Scotland Boards while maintaining a national overview. This will replace the existing standalone systems currently used nationally, across NHS Scotland Boards.",
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [
+        "72000000"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d833",
+      "planning_notice": null,
+      "procedure": null,
+      "publication_date": "2026-12-21T16:17:43Z",
+      "stage": "planning",
+      "status": "planned",
+      "submission_details": null,
+      "title": "Environmental Management System",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121071-2026",
+      "value": null
+    },
+    {
+      "buyer": "mhs homes group",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000 Software package and information systems",
+        "72000000 IT services: consulting, software development, Internet and support"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "mhs homes are undertaking preliminary market engagement to understand the capabilities of currently available asset management software solutions.\nWe are interested in established, configurable solutions that support effective asset management, property compliance, building safety and long-term investment planning.\nWe recognise that our requirements may be delivered through a single integrated platform, a modular solution or a combination of complementary specialist systems.\nWe welcome engagement from suppliers offering comprehensive asset management platforms, specialist solutions or integrated technology ecosystems.\nData, reporting, and integrations:\n- Retain a complete register of residential, non-residential, communal and building safety assets managed by mhs.\n- Support the management of these assets, including sustainability, energy and contracts management; and inform cost modelling and component accounting.\n- Support building safety and compliance processes, including risk management, inspections, works, and assurance by property.\n- Cover the core statutory safety areas of fire, gas, electrical, water, asbestos and lifts; it must also support the requirements of Awaab’s Law and Decent Homes standard.\n- Offer accurate and timely historic and projected reporting, including financial reporting.\n- Provide visibility of repairs, planned works, programmes, contracts, contractors, orders and payments.\n- Record contracts and approved contractor information, including scope, value, responsible lead, location or coverage, timeframe and required assurance documents.\nOperational use and data control:\n- Role-based access to data, configurable by module or task.\n- Data retention and deletion controls.\n- Support documents and information held in PDFs and photographs.\n- Present data clearly and legibly across multiple platforms.\n- Support an agreed asset hierarchy and component structure.\n- Workflows for creating, assigning, monitoring and completing jobs, programmed works and compliance actions.\n- Ability to use stock-condition and component lifecycle data to support long-term investment planning, programmes and budgets.\nSecurity and Continuity:\n- The solution must be delivered as a fully managed, cloud-hosted service that minimises the organisation's requirement to manage, maintain or support the underlying technical infrastructure.\n- The solution must support secure integration with mhs homes' existing technology environment, including cloud-hosted and, where required, on-premises systems.\n- Be supported by robust business continuity arrangements.\n- Protect the security and integrity of data.\n- Support effective asset inventory and management.\nImplementation, testing, and training\n- System testing, integration testing and user acceptance testing.\n- Administrator training\n- Training materials and user guidance\n- Defined rollback arrangements\nSupport incl. service levels and licensing\n- Defined support models and service level agreements.\n- Managed upgrade and release processes.\n- Internal system administration, including the associated capabilities and responsibilities.",
+      "engagement_deadline": "2027-01-11T23:59:59Z",
+      "enquiry_deadline": null,
+      "expected_tender_date": "2027-03-31T23:59:59+01:00",
+      "framework_or_dps": false,
+      "id": "121046-2026",
+      "lots": [
+        {
+          "contract_end": "2032-05-31T23:59:59+01:00",
+          "contract_start": "2027-06-01T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [
+        "48000000",
+        "72000000"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d825",
+      "planning_notice": "UK2 preliminary market engagement",
+      "procedure": null,
+      "publication_date": "2026-12-21T15:45:33Z",
+      "stage": "planning",
+      "status": "planning",
+      "submission_details": null,
+      "title": "Asset Management System",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121046-2026",
+      "value": null
+    },
+    {
+      "buyer": "ORDNANCE SURVEY LIMITED",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "34711110 Fixed-wing aircrafts",
+        "34711400 Special-purpose aircraft",
+        "38200000 Geological and geophysical instruments",
+        "38295000 Topography equipment",
+        "38296000 Surveying instruments",
+        "38651000 Cameras",
+        "48326000 Mapping software package",
+        "48326100 Digital mapping system",
+        "48328000 Image-processing software package",
+        "60424100 Hire of aircraft with crew",
+        "60424110 Hire of fixed-wing aircraft with crew",
+        "60444000 Aircraft-operation services",
+        "60445000 Aircraft operating services",
+        "71351810 Topographical services",
+        "71354000 Map-making services",
+        "71354100 Digital mapping services",
+        "71354200 Aerial mapping services",
+        "71355000 Surveying services",
+        "71355100 Photogrammetry services",
+        "72310000 Data-processing services",
+        "79962000 Photograph processing services"
+      ],
+      "days_left": 84,
+      "deadline": "2027-03-16T23:59:59+00:00",
+      "deadline_type": "tender submission",
+      "description": "Ordnance Survey (OS) is providing advance notice of a planned procurement to support the delivery of its future aerial remote sensing programme. The procurement will support OS's continued acquisition, processing and delivery of remotely sensed data used to maintain and enhance the National Map of Great Britain. OS intends to undertake a competitive flexible procedure under the Procurement Act 2023, using the Government Commercial Agency's Space Technology Solutions Dynamic Market (RM6370).\nThe proposed procurement will comprise three lots detailed in this notice. The contracts are expected to commence during 2027, allowing for mobilisation and implementation ahead of operational data capture commencing in March 2028. The procurement remains in the planning stage and OS reserves the right to amend the scope, structure, procurement route, timescales and requirements prior to issuing any formal procurement documentation. Publication of this notice does not commit OS to commence a procurement or award a contract. Further information will be provided through future procurement notices and procurement documentation.\nOrdnance Survey intends to conduct this procurement through the Space Technology Solutions Dynamic Market (RM6370). Suppliers interested in participating in the forthcoming competition are encouraged to apply for admission to the Dynamic Market as soon as possible. Suppliers who are not currently appointed to RM6370, or who are not appointed to the relevant categories, should submit an application through the Government Commercial Agency's Dynamic Market registration process.\nSuppliers can apply to join RM6370 here:\nhttps://supplierregistration.cabinetoffice.gov.uk/dm/RM6370?nav=0\nAdmission to the Dynamic Market is managed by the Government Commercial Agency and is subject to the applicable conditions of membership. Suppliers should allow sufficient time for their applications to be assessed and approved ahead of the forthcoming competition. Suppliers should direct technical registration issues to the Government Commercial Agency, for questions about the relevant RM6370 categories or participation in Ordnance Survey's forthcoming procurement, please contact tony.fay@os.uk.\nOS anticipates publishing its Tender Notice in February 2027, subject to confirmation. Further information on the procurement, including the relevant Dynamic Market categories, tender requirements and submission arrangements, will be provided when the formal competition is launched.",
+      "engagement_deadline": null,
+      "enquiry_deadline": null,
+      "expected_tender_date": "2027-02-09T23:59:59+00:00",
+      "framework_or_dps": false,
+      "id": "121045-2026",
+      "lots": [
+        {
+          "contract_end": "2032-03-31T23:59:59+01:00",
+          "contract_start": "2028-04-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "Ordnance Survey is seeking a supplier to provide a fully managed aerial data capture and processing service across Great Britain. The requirement will involve flying designated geographic areas, specified by Ordnance Survey, to acquire aerial imagery, LiDAR and associated remotely sensed data. This may include the capture of nadir and oblique imagery, elevation data and other geospatial information required to support Ordnance Survey's national mapping programme. The geographic areas, capture volumes and technical requirements will be defined through the contract and associated delivery instructions.\nThe appointed supplier will be responsible for delivering the complete service, including survey planning, aircraft and sensor provision, flight operations, data capture, processing, quality assurance and delivery. Processing activities will include the generation of the required imagery and LiDAR-derived products, together with any associated geospatial datasets and metadata. All outputs must meet Ordnance Survey's specified requirements for accuracy, resolution, completeness, consistency and delivery timescales.",
+          "id": "1",
+          "title": "Lot 1: Managed Sensed Data Capture and Processing Services",
+          "value": "GBP 18,000,000"
+        },
+        {
+          "contract_end": "2032-03-31T23:59:59+01:00",
+          "contract_start": "2028-04-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "Ordnance Survey is seeking a supplier to provide aircraft and associated flying services to support its ongoing aerial data capture operations across Great Britain. The requirement includes the provision of a suitably equipped aircraft, qualified flight crews and the operational support necessary to undertake aerial survey activities safely, efficiently and reliably. These services will support Ordnance Survey's national mapping programme and the continued acquisition of high-quality aerial imagery and other remotely sensed data.\nThe appointed supplier will be responsible for providing and managing the aircraft, flight operations, maintenance and engineering support, hangarage, operational accommodation and associated infrastructure required to deliver the service. Ordnance Survey will provide its own airborne sensor equipment and Air Camera Operators, who will work alongside the supplier's flight crews to undertake planned data capture activities. The supplier will be expected to provide a flexible and dependable service capable of responding to Ordnance Survey's operational priorities, seasonal flying requirements and changing data capture needs throughout the contract period.",
+          "id": "2",
+          "title": "Lot 2: Supply of Aircraft and Flying Services",
+          "value": "GBP 5,000,000"
+        },
+        {
+          "contract_end": "2032-03-31T23:59:59+01:00",
+          "contract_start": "2028-04-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "Ordnance Survey is seeking a supplier to provide an integrated airborne sensor and software solution to support its future aerial data capture operations across Great Britain. The requirement includes advanced sensor technology capable of simultaneously acquiring LiDAR, nadir imagery and oblique imagery, enabling the efficient collection of high-quality remotely sensed data. The solution will support Ordnance Survey's national mapping programme and its ongoing requirements for accurate, consistent and reliable geospatial information.\nThe appointed supplier will be responsible for the supply and integration of the airborne sensor equipment, associated software and licensing, together with the technical expertise and support necessary to ensure the solution can be operated effectively. This will include installation and commissioning support, training, maintenance, technical assistance and ongoing software support. The supplier will be expected to provide a reliable, fully supported solution that meets Ordnance Survey's technical and operational requirements and supports the continued development of its aerial data capture capabilities.",
+          "id": "3",
+          "title": "Lot 3: Supply of Airborne Sensors and Associated Software",
+          "value": "GBP 3,000,000"
+        }
+      ],
+      "matched_cpvs": [
+        "48326000",
+        "48326100",
+        "48328000",
+        "72310000"
       ],
       "matched_keywords": [
-        "dashboard*"
+        "software solution"
       ],
       "matched_via": [
         "cpv",
         "keyword"
       ],
       "notice_type": "planning",
-      "ocid": "ocds-h6vhtk-07d75d",
+      "ocid": "ocds-h6vhtk-07d824",
+      "planning_notice": "UK3 planned procurement",
+      "procedure": "Competitive flexible procedure",
+      "publication_date": "2026-12-21T15:45:17Z",
+      "stage": "planning",
+      "status": "planned",
+      "submission_details": "Suppliers will need to register on the OS Intend portal to access the tender documents and participate - https://supplier.in-tend.co.uk/os/home",
+      "title": "Ordnance Survey Aerial Survey and Remote Sensing Programme",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121045-2026",
+      "value": "GBP 26,000,000"
+    },
+    {
+      "buyer": "Regional Business Services Organisation Procurement and Logistics Service",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000 Software package and information systems",
+        "48310000 Document creation software package",
+        "48311000 Document management software package",
+        "72260000 Software-related services",
+        "72263000 Software implementation services",
+        "72267000 Software maintenance and repair services",
+        "72268000 Software supply services"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "The Business Services Organisation (BSO), Procurement and Logistics Service (PaLS), on behalf of the Children’s Court Guardian Agency for Northern Ireland (CCGANI), is undertaking Preliminary Market Engagement to inform a potential procurement for the provision, implementation and ongoing support of a replacement Case Management System.\nThe proposed solution will support CCGANI’s operational requirements, including referral management, case allocation, court proceedings, document and records management, workflow management, reporting and integration with existing systems.\nThe requirement is expected to include software licensing, system configuration, data migration, implementation, training, technical support and ongoing maintenance.",
+      "engagement_deadline": "2027-01-27T23:59:59+00:00",
+      "enquiry_deadline": null,
+      "expected_tender_date": null,
+      "framework_or_dps": false,
+      "id": "121041-2026",
+      "lots": [
+        {
+          "contract_end": "2033-03-31T23:59:59+01:00",
+          "contract_start": "2027-04-01T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [
+        "48000000",
+        "48310000",
+        "48311000",
+        "72260000",
+        "72263000",
+        "72267000",
+        "72268000"
+      ],
+      "matched_keywords": [
+        "case management"
+      ],
+      "matched_via": [
+        "cpv",
+        "keyword"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d821",
       "planning_notice": "UK2 preliminary market engagement",
       "procedure": null,
-      "publication_date": "2026-12-21T08:56:57Z",
+      "publication_date": "2026-12-21T15:37:23Z",
       "stage": "planning",
       "status": "planning",
       "submission_details": null,
-      "title": "Soft Market Testing - Southampton Partnership Management Platform (CRM)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/120659-2026",
-      "value": "GBP 0"
+      "title": "Case Management Solution supporting the operational requirements of CCGANI",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121041-2026",
+      "value": null
+    },
+    {
+      "buyer": "Adra (Tai) Cyf",
+      "category": "works",
+      "country": "United Kingdom",
+      "cpv": [
+        "45000000 Construction work"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "Mae Ffrâm24, drwy Adra, yn edrych i sefydlu fframwaith aml-gontractwr ar gyfer gwaith adeiladu a gwella. Fydd y fframwaith yn agored i bob Cymdeithasau Tai, Awdurdodau Lleol, a'r sector cyhoeddus ehangach sydd â heiddo yng ngogledd Cymru a gogledd Powys. \nDros y pedair blynedd nesaf, disgwylir i gymdeithasau tai ac awdurdodau lleol ledled Cymru wneud buddsoddiad sylweddol yn eu cartrefi wrth iddynt weithio i fodloni Safon Ansawdd Tai Cymru 2023 (WHQS23) a thorri allyriadau carbon. Mae'r Fframwaith Contractwyr Ffrâm24 arfaethedig wedi'i gynllunio i helpu i gyflawni'r gwelliannau hyn yng Ngogledd Cymru a Gogledd Powys. Mae cyfleoedd posibl yn amrywio o gwaith llai i raglenni mwy sy'n cwmpasu cartrefi lluosog.\nByddai'r fframwaith arfaethedig yn cwmpasu: \n1.\tRhaglenni gwaith mewnol \n2.\tRhaglenni gwaith allanol \n3.\tRhaglenni cynhesrwydd a gwresogi fforddiadwy \n4.\tDatgarboneiddio a thechnolegau ynni \n5.\tAddasiadau a rhaglenni hygyrchedd \nYn ogystal â'r prif lotiau uchod, bydd yna hefyd is-lotiau a fydd yn cynnwys gwaith fel plastro, sgaffaldiau, gwaith trydanol, toi, a phaentio ac addurno.\nBydd y prif lotiau a'r is-lotiau yn cael eu rhannu ymhellach yn 3 band yn seiliedig ar gwerthoedd contract; \n1. hyd at £250,000 \n2. £250-000 - £2million \n3. £2 miliwn ac uwch \nY tri pharth daearyddol arfaethedig yw Gwynedd, Môn a Chonwy; Sir Ddinbych, Sir y Fflint a Wrecsam; a Gogledd Powys. \nGweler y lotiau arfaethedig ofewn Atodiad 1 i'r hysbysiad hwn. \nRydym yn croesawu adborth gan bob contractwr sydd â diddordeb, gan gynnwys mentrau bach a chanolig (BBaChau).\nCwrdd â'r Prynwr \nEr mwyn cefnogi'r ymgysylltiad â'r farchnad, byddwn yn cynnal digwyddiadau Cwrdd a’r Prynwr. Bydd y sesiynau hyn yn gyfle i gontractwyr ddeall y cyfleoedd sydd ar gael drwy'r fframwaith, sut i gyflwyno cynnig ac i ymgysylltu ag Adra a phrynwyr eraill a fydd yn defnyddio fframwaith Ffram24. \nBydd Busnes Cymru yno hefyd i gefnogi'r digwyddiadau ac egluro pa gymorth tendro sydd ar gael. \nDydd Mawrth 12/01/2027: Ty Gwyrddfai, LL54 6DB \nDydd Mercher 13/01/2027: Holiday Inn A55, CH7 6HB \nDydd Iau 14/01/2027: Eglwys Hope, SY16 1JD \nI gofrestru: Cofrestrwch drwy dilyn y linc yma - Business Wales Events Finder - Ffrâm24 Contractors Framework - Supplier engagement.\nSut i roi adborth?\nGallwch gyfrannu yn y digwyddiad neu roi adborth erbyn 12pm ddydd Gwener 22 Ionawr 2027. Yn benoddol, hoffem wybod: \n•\tPa fathau o waith a ardaloedd daearyddol y gallai eich sefydliad eu cyflawni?\n•\tPa lotiau a gwerthoedd arfaethedig fyddai gennych ddiddordeb/medru rhoi cais ar gyfer?\n•\tPa wybodaeth neu gymorth fyddai ei hangen arnoch i baratoi eich cais?\nStatws yr hysbysiad hwn \nMae'r hysbysiad hwn ar gyfer ymgysylltu rhagarweiniol â'r farchnad yn unig. Nid yw'n alwad am gystadleuaeth nac yn wahoddiad i dendro. Mae cymryd rhan yn wirfoddol, nid yw'n rhoi mantais mewn unrhyw gaffael dilynol ac nid yw'n amod ar gyfer tendro. Bydd gwybodaeth berthnasol a rhannir yn ystod ycyfnod ymgysylltu ar gael i bidwyr os bydd y caffael yn mynd ymlaen. Rydym yn gobeithio cyhoeddi'r hysbysiad tendr ym mis Chwefror 2027, er mwyn i'r fframwaith fod yn barod erbyn Mehefin 2027.\nUK2 Preliminary Market Engagement Notice: Ffrâm24 Contractors Framework\nFfrâm24, through Adra, is establishing a multi-contractor framework for construction and improvement works. The framework will be open for all Housing Associations, Local Authorities, and the wider public sector that have properties within north Wales and north of Powys.\nOver the next four years, housing associations and local authorities across Wales are expected to make substantial investment in their homes as they work to meet the Welsh Housing Quality Standard 2023 (WHQS23) and cut carbon emissions. The proposed Ffrâm24 Contractors Framework is designed to help deliver these improvements in North Wales and North Powys. Potential opportunities range from smaller works to larger programmes covering multiple homes.\nThe proposed framework would cover:\n1.\tInternal works progra",
+      "engagement_deadline": "2027-01-22T23:59:59+00:00",
+      "enquiry_deadline": null,
+      "expected_tender_date": "2027-02-01T23:59:59+00:00",
+      "framework_or_dps": true,
+      "id": "121035-2026",
+      "lots": [
+        {
+          "contract_end": "2031-05-31T23:59:59+01:00",
+          "contract_start": "2027-06-01T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [],
+      "matched_keywords": [
+        "AML"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "planningUpdate",
+      "ocid": "ocds-h6vhtk-07d81c",
+      "planning_notice": "UK2 preliminary market engagement",
+      "procedure": null,
+      "publication_date": "2026-12-21T15:32:34Z",
+      "stage": "planning",
+      "status": "planning",
+      "submission_details": null,
+      "title": "Ffram24 - Fframwaith Contractwyr / Contractor Framework",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121035-2026",
+      "value": "GBP 500,000,000"
+    },
+    {
+      "buyer": "NHS Business Services Authority",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000 Software package and information systems",
+        "48517000 IT software package",
+        "72000000 IT services: consulting, software development, Internet and support",
+        "72212218 License management software development services",
+        "72212517 IT software development services",
+        "72222300 Information technology services",
+        "72262000 Software development services",
+        "72263000 Software implementation services",
+        "72268000 Software supply services"
+      ],
+      "days_left": 65,
+      "deadline": "2027-02-26T12:00:00Z",
+      "deadline_type": "tender submission",
+      "description": "This notice is published as a Qualifying Planned Procurement Notice in accordance with section 15 of the Procurement Act 2023 and regulation 16 of the Procurement Regulations 2024, at least 40 calendar days (and no more than 12 months) prior to the estimated publication date of the Tender Notice (UK4). It is published for the purpose of giving early notice to the market and, where applicable and appropriate, enabling the NHSBSA to rely on the reduced minimum tendering periods permitted under section 54(4) of the Procurement Act 2023.\nNHSBSA, as digital delivery partner to NIHR, is managing the Research Delivery Data and Intelligence (RDDI) project which aims to create a new digital service, to provide a real-time overview of the delivery status of health and care research nationally. This service will provide information to patients, the public and key stakeholders including industry and health research.  This will provide deeper insights into research performance, capability and capacity in research host organisations to the UK Government and other stakeholders.   \nRDDI will provide digital capability that supports research study management, research delivery management, performance monitoring, reporting, interoperability and information exchange whilst enabling national, regional and local organisations to operate within a common framework.\nThe Research Delivery Data and Intelligence requirement is for the provision of a Solution that will provide:-\nScalable workflow capability so that research data needs and activities can be managed in a secure, user- based, real time UK wide environment.\nData integration & transformation capability to allow data to be easily integrated and de-duplicated/transformed through APIs into and out-of the RDDI Solution.\nA UK wide solution across the 4 nations.\nBI/AI capability providing a real time data reporting and analytical insight to support a wide user base across four health and care administrations within the UK with tailored reporting needs. \nNo action is required from suppliers at this stage.  This Planned Procurement Notice is issued for advance information purposes only and does not constitute an invitation to tender or a request for expressions of interest.\nSuppliers are responsible for monitoring the Find a Tender service for any subsequent UK04 Tender Notice.\nShould NHSBSA proceed with the procurement, details of how suppliers may register their interest and participate will be provided in the UK04 Tender Notice. Procurement communications will be managed through the Family Health Portal.\nPrior Published Notices:\nThe NHSBSA has previously carried our Pre-Market Engagement and terminated a procurement for RDDI.  Notices can be found here https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05e37f\nFurther to the termination of the previous procurement exercise in August 2026, the NHSBSA has also conducted Pre-Market Engagement (PME) through Lot 4 of the NHS SBS Could Solutions 2 Framework.",
+      "engagement_deadline": null,
+      "enquiry_deadline": null,
+      "expected_tender_date": "2027-02-01T23:59:59Z",
+      "framework_or_dps": false,
+      "id": "121016-2026",
+      "lots": [
+        {
+          "contract_end": "2032-12-29T23:59:59Z",
+          "contract_start": "2027-06-30T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": "GBP 30,000,000"
+        }
+      ],
+      "matched_cpvs": [
+        "48000000",
+        "48517000",
+        "72000000",
+        "72212218",
+        "72212517",
+        "72222300",
+        "72262000",
+        "72263000",
+        "72268000"
+      ],
+      "matched_keywords": [
+        "API*",
+        "data integration"
+      ],
+      "matched_via": [
+        "cpv",
+        "keyword"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d816",
+      "planning_notice": "UK3 planned procurement",
+      "procedure": "Competitive flexible procedure",
+      "publication_date": "2026-12-21T15:14:13Z",
+      "stage": "planning",
+      "status": "planned",
+      "submission_details": "Interested parties are not required to register an interest at this stage. A future Tender Notice (UK04) will be published (estimated 01 February 2027) for interested parties to respond to via the Health Family Portal.\nIn preparation for the future tender interested parties should create an account via https://health-family.force.com/s/Welcome\nSupplier may also wish to register in the Central Digi",
+      "title": "Research Delivery Data and Intelligence (RDDI)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121016-2026",
+      "value": "GBP 30,000,000"
+    },
+    {
+      "buyer": "Birmingham City Council",
+      "category": "goods",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000 Software package and information systems"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "Birmingham City Council is seeking to explore the market for an enterprise Master Data Management (MDM) capability. The Council wishes to understand available product and delivery-model options, core MDM functionality, Microsoft Fabric and wider integration compatibility, implementation approaches and skills, information-governance and security controls, support arrangements, indicative whole-life costs, licensing models and realistic delivery timescales. Findings from this Preliminary Market Engagement will inform requirements, an options appraisal, the data transformation business case and decisions on any future procurement exercise.\nProduct vendors, resellers and implementation partners able to provide or deliver enterprise MDM capability are invited to participate by completing the questionnaire document available at the link below. \nThe Council will be using its e-tendering system (in-tend) for the administration of this Preliminary Market Engagement and providers must register with the system to be able to access the Preliminary Market Engagement Questionnaire. The web address is: https://in-tendhost.co.uk/birminghamcc \nThe closing date is 12 noon on the 29th January 2027.",
+      "engagement_deadline": "2027-01-29T23:59:59+00:00",
+      "enquiry_deadline": null,
+      "expected_tender_date": "2027-05-01T23:59:59+01:00",
+      "framework_or_dps": false,
+      "id": "121011-2026",
+      "lots": [
+        {
+          "contract_end": "2031-08-31T23:59:59+01:00",
+          "contract_start": "2027-09-01T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [
+        "48000000"
+      ],
+      "matched_keywords": [],
+      "matched_via": [
+        "cpv"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d813",
+      "planning_notice": "UK2 preliminary market engagement",
+      "procedure": null,
+      "publication_date": "2026-12-21T15:08:42Z",
+      "stage": "planning",
+      "status": "planning",
+      "submission_details": null,
+      "title": "Preliminary Market Engagement for a Enterprise Master Data Management Capability",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121011-2026",
+      "value": null
+    },
+    {
+      "buyer": "Government Commercial Agency",
+      "category": "goods",
+      "country": "United Kingdom",
+      "cpv": [
+        "22000000 Printed matter and related products"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "The RM6420 Print Management, Digital Communications and Print Marketplace framework agreement will replace the following GCA print framework agreements:\nRM6297 Print and Digital Communications\nRM6371 Print Marketplace 2\nRM6389 NHS Notify Printed Communications and Related Services\nPrint Management and Digital Communications:\nThe provision of managed, end to end print services including operational print, transactional print, security print, direct mail, storage, fulfilment and distribution, digital asset management, digital solutions, scanning, pre-production services, media duplication and Official Papers (Command and House Papers).\nPrint Marketplace:\nA self-service, end-to-end, instant quote digital platform for buying printed material all over the UK, particularly low value / high volume requirements including brochures, flyers, leaflets, business cards, letterheads and other transactional print.  \nNHS Notify Printed Communications:\nPrinted letters and postal mail for both standard letters and accessible letters on behalf of the NHS and health authorities, sending communications such as, but not limited to: invitations for vaccinations, cancer screening, vaccination appointment booking, secondary care referral appointment booking. Also including (but not limited to): braille, large print, multiple languages, audio CD and easy read.\nWhen contacting GCA regarding this agreement, please ensure that you reference the agreement details in all correspondence.",
+      "engagement_deadline": "2027-08-31T23:59:59+01:00",
+      "enquiry_deadline": null,
+      "expected_tender_date": "2028-01-05T23:59:59+00:00",
+      "framework_or_dps": true,
+      "id": "120987-2026",
+      "lots": [
+        {
+          "contract_end": "2032-12-15T23:59:59+00:00",
+          "contract_start": "2028-06-07T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [],
+      "matched_keywords": [
+        "digital asset*",
+        "digital platform"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07786b",
+      "planning_notice": "UK2 preliminary market engagement",
+      "procedure": null,
+      "publication_date": "2026-12-21T14:48:05Z",
+      "stage": "planning",
+      "status": "planned",
+      "submission_details": null,
+      "title": "Print Management, Digital Communications and Print Marketplace",
+      "url": "https://www.find-tender.service.gov.uk/Notice/120987-2026",
+      "value": "GBP 1,724,000,000"
+    },
+    {
+      "buyer": "HM Revenue & Customs",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "48000000 Software package and information systems",
+        "72212730 Security software development services",
+        "72316000 Data analysis services"
+      ],
+      "days_left": null,
+      "deadline": null,
+      "deadline_type": null,
+      "description": "HMRC is undertaking preliminary market engagement to explore established products, specialist services and potential delivery approaches that could support the development of a comprehensive, enterprise-wide identity fraud prevention capability, strengthening its ability to identify, assess and prevent identity-enabled fraud across customer interactions while minimising disruption to legitimate customers.\nThe proposed capability is intended to support a continuous and adaptive approach to fraud risk assessment, combining real-time detection, contextual intelligence, proactive threat identification, and proportionate preventative interventions.\nAreas of interest include:\n•\tOnline fraud detection: Continuous assessment of identity fraud risk throughout digital customer journeys, including account takeover, impersonation, suspicious behaviour, and session compromise.\n•\tBot management: Identification and differentiation of legitimate, authorised, and malicious automated activity, including emerging AI-enabled threats.\n•\tBehavioural and device intelligence: Analysis of behavioural, device, network, and interaction data to identify potentially fraudulent activity.\n•\tFraud intelligence and network analysis: Proactive identification of emerging threats, suspicious relationships and coordinated fraudulent activity across customers, accounts, and services.\n•\tFraud risk assessment and decisioning: Provision of timely, explainable fraud risk assessments, recommendations and decisioning capabilities to support proportionate preventative interventions, while maintaining HMRC control over policy and customer outcomes.\n•\tIntegration and interoperability: Integration with HMRC's existing and emerging technology environment, including strategic customer platforms and legacy services, supporting both real-time and asynchronous information exchange.\n•\tSpecialist services and continuous improvement: Access to established fraud detection models, specialist expertise, emerging threat intelligence, and ongoing capability development.\nHMRC is particularly interested in mature, commercially available products and services that can deliver meaningful fraud prevention benefits without requiring extensive bespoke development.\nThrough this engagement, HMRC wishes to understand the capabilities and maturity of available solutions, potential implementation approaches, integration and data requirements, delivery models, operational dependencies, and indicative commercial arrangements.\nHMRC welcomes engagement from individual product providers, specialist technology suppliers, systems integrators, and managed service providers. Suppliers are not expected to deliver every capability identified and are encouraged to propose innovative or alternative approaches.\nThe findings will inform HMRC's future requirements, delivery model assessment, and procurement strategy.\nThis notice is for preliminary market engagement purposes only. HMRC has not finalised its requirements, delivery model or procurement approach. Participation does not constitute a commitment to undertake a procurement or award a contract.",
+      "engagement_deadline": "2027-01-22T23:59:59Z",
+      "enquiry_deadline": null,
+      "expected_tender_date": null,
+      "framework_or_dps": false,
+      "id": "120951-2026",
+      "lots": [
+        {
+          "contract_end": "2030-05-31T23:59:59+01:00",
+          "contract_start": "2027-06-01T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": null
+        }
+      ],
+      "matched_cpvs": [
+        "48000000",
+        "72212730",
+        "72316000"
+      ],
+      "matched_keywords": [
+        "fraud*",
+        "network analysis"
+      ],
+      "matched_via": [
+        "cpv",
+        "keyword"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-07d7f1",
+      "planning_notice": "UK2 preliminary market engagement",
+      "procedure": null,
+      "publication_date": "2026-12-21T14:14:41Z",
+      "stage": "planning",
+      "status": "planning",
+      "submission_details": null,
+      "title": "Online Fraud Detection and Prevention Capabilities",
+      "url": "https://www.find-tender.service.gov.uk/Notice/120951-2026",
+      "value": null
     }
   ]
 }
