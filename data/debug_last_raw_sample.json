@@ -1,27 +1,26 @@
 {
   "buyer": {
-    "id": "GB-PPON-PHBZ-5546-NZBQ",
-    "name": "Sleaford Town Council"
+    "id": "GB-PPON-PRPQ-4584-WLPQ",
+    "name": "Worcestershire County Council"
   },
   "buyerID": [],
-  "date": "2026-12-22T12:41:55Z",
-  "id": "121373-2026",
+  "date": "2026-12-23T12:18:00Z",
+  "id": "121900-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07d8e4",
+  "ocid": "ocds-h6vhtk-07d9cb",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Sleaford",
-        "postalCode": "NG34 7TW",
-        "region": "UKF30",
-        "streetAddress": "The Town Hall"
+        "locality": "Worcester",
+        "postalCode": "WR5 2NP",
+        "region": "UKG12",
+        "streetAddress": "County Hall, Spetchley Road"
       },
       "contactPoint": {
-        "email": "enquiries@sleaford.gov.uk",
-        "name": "Rob Oliver"
+        "email": "procurement@worcestershire.gov.uk"
       },
       "details": {
         "classifications": [
@@ -30,57 +29,75 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ]
+        ],
+        "url": "https://www.worcestershire.gov.uk/"
       },
-      "id": "GB-PPON-PHBZ-5546-NZBQ",
+      "id": "GB-PPON-PRPQ-4584-WLPQ",
       "identifier": {
-        "id": "PHBZ-5546-NZBQ",
+        "id": "PRPQ-4584-WLPQ",
         "scheme": "GB-PPON"
       },
-      "name": "Sleaford Town Council",
+      "name": "Worcestershire County Council",
       "roles": [
         "buyer"
       ]
     }
   ],
+  "planning": {
+    "documents": [
+      {
+        "datePublished": "2026-12-23T12:18:00Z",
+        "description": "Planned procurement notice on Find a Tender",
+        "documentType": "plannedProcurementNotice",
+        "format": "text/html",
+        "id": "121900-2026",
+        "noticeType": "UK3",
+        "url": "https://www.find-tender.service.gov.uk/Notice/121900-2026"
+      }
+    ]
+  },
   "tag": [
-    "tender"
+    "planningUpdate"
   ],
   "tender": {
     "aboveThreshold": true,
-    "awardPeriod": {
-      "endDate": "2027-02-17T23:59:59Z"
-    },
-    "description": "The supply, manufacture, fitting out, delivery, off-loading and positioning of two prefabricated modular units at Boston Road Recreation Ground, Sleaford: one café/kiosk unit and one public toilet block.\nThe café/kiosk unit must include a kitchen and food preparation area, customer seating area and serving facilities. The toilet block must provide two accessible unisex toilets and three standard unisex toilets, including appropriate sanitaryware, wash hand basins, mirrors, fittings and a baby-changing facility within one accessible toilet.\nTenderers must provide detailed design proposals and plans for both units, including floor plans, approximate dimensions, external elevations, materials, finishes and specifications. The successful supplier must manufacture and fully fit out both units, then deliver, off-load and position them at the site.\nThe supplier must also provide final dimensions, weights and bearing loads (where available), foundation requirements and details of all required service connections, including electricity, water and drainage, to enable the Council to arrange the necessary foundations, groundworks and external service connections separately.\nThe estimated contract value is £102,000 excluding VAT (£122,400 including VAT).\nFoundations, groundworks and external service connections are expressly excluded from this procurement and will be arranged separately by the Council.",
-    "documents": [
+    "amendments": [
       {
-        "description": "Not published",
-        "documentType": "conflictOfInterest",
-        "id": "conflictOfInterest"
-      },
-      {
-        "documentType": "biddingDocuments",
-        "format": "application/pdf",
-        "id": "A-28172",
-        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28172"
-      },
-      {
-        "datePublished": "2026-12-22T12:41:55Z",
-        "description": "Tender notice on Find a Tender",
-        "documentType": "tenderNotice",
-        "format": "text/html",
-        "id": "121373-2026",
-        "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/121373-2026"
+        "description": "Total lifetime contract value amended to £500,000.00 excl Vat",
+        "id": "121900-2026"
       }
     ],
-    "id": "ocds-h6vhtk-07d8e4",
+    "awardPeriod": {
+      "endDate": "2027-04-29T23:59:59+01:00"
+    },
+    "communication": {
+      "futureNoticeDate": "2027-02-22T23:59:59Z"
+    },
+    "description": "Worcestershire County Council is seeking to appoint a suitably qualified and experienced contractor to undertake the installation and replacement of bridges on the Public Rights of Way network across Worcestershire.\nThe works will include the installation of footbridges and bridle bridges of varying sizes and specifications, together with associated site preparation, excavation, groundworks, construction of abutments, removal of existing structures where required, and reinstatement of affected areas.\nWorks will be undertaken at various locations across the county, including sites with restricted or challenging access. Contractors must have the necessary equipment, resources and expertise to undertake the works safely and effectively.\nThe contract will operate on an as-required basis, with individual works instructed by the Council throughout the contract period. The quantity, location and nature of works will depend on operational requirements, and no minimum volume of work is guaranteed.\nThe contractor will be required to carry out all works in accordance with the Council's specification, relevant health and safety requirements and agreed timescales.",
+    "documents": [
+      {
+        "description": "The tender documents, including the specification, pricing schedule and associated information, will be available free of charge via the Council's In-tend e-tendering portal. Suppliers may be required to register on the portal to access the documents and submit a tender. Registration is free and open to all interested suppliers.",
+        "documentType": "biddingDocuments",
+        "id": "L-1",
+        "url": "https://supplier.in-tend.co.uk/worcestershire/home"
+      }
+    ],
+    "enquiryPeriod": {
+      "endDate": "2027-03-12T23:59:00Z"
+    },
+    "hasRecurrence": true,
+    "id": "PL0424",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Prefabricated buildings",
-            "id": "44211000",
+            "description": "Agricultural, farming, fishing, forestry and related products",
+            "id": "03000000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Construction work for bridges",
+            "id": "45221100",
             "scheme": "CPV"
           }
         ],
@@ -88,7 +105,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UK"
+            "region": "UKG"
           }
         ],
         "id": "1",
@@ -102,85 +119,53 @@
     },
     "lots": [
       {
-        "awardCriteria": {
+        "contractPeriod": {
+          "endDate": "2030-05-31T23:59:59+01:00",
+          "maxExtentDate": "2032-05-31T23:59:59+01:00",
+          "startDate": "2027-06-01T00:00:00+01:00"
+        },
+        "description": null,
+        "hasRenewal": true,
+        "id": "1",
+        "renewal": {
+          "description": "The Council reserves the right to extend the contract for the period(s) specified, subject to satisfactory contractor performance, continued operational requirements and the availability of funding. Any extension will be at the Council's discretion and confirmed in writing prior to the expiry of the current contract period."
+        },
+        "selectionCriteria": {
           "criteria": [
             {
-              "description": "Total fixed price for the supply, delivery and installation of the modular café unit, including all associated costs. The quotation must clearly identify VAT, exclusions and any additional charges.",
-              "name": "Price",
-              "numbers": [
-                {
-                  "number": 40,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "price"
+              "description": "Tenderers must demonstrate that they have the necessary legal and financial capacity to undertake the contract. The Council reserves the right to undertake proportionate financial and legal checks prior to contract award.\nThe successful tenderer will be required to provide evidence of appropriate insurance cover before commencement of the contract.",
+              "type": "economic"
             },
             {
-              "description": "Quality and suitability of the proposed design, including the detailed plans submitted with the quotation, internal layout, external appearance, materials, finishes, kitchen and serving facilities, and overall functionality.",
-              "name": "Quality and proposed design",
-              "numbers": [
-                {
-                  "number": 35,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Relevant experience in supplying and installing similar modular buildings or café units, including examples of previous projects and evidence of the contractor's ability to deliver the proposed scheme.",
-              "name": "Experience and capability",
-              "numbers": [
-                {
-                  "number": 15,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
-            },
-            {
-              "description": "Proposed delivery and installation timescale, project management arrangements, warranties, aftercare and ongoing support.",
-              "name": "Delivery, installation and aftercare",
-              "numbers": [
-                {
-                  "number": 10,
-                  "weight": "percentageExact"
-                }
-              ],
-              "type": "quality"
+              "description": "Tenderers must demonstrate that they have the necessary technical ability, experience, resources and competence to undertake the installation and replacement of Public Rights of Way bridges, including associated groundworks and construction activities.\nTenderers should have relevant experience of undertaking similar works, including projects involving restricted site access and challenging ground conditions.\nTenderers must demonstrate that they have access to appropriately trained and competent personnel, suitable equipment and the necessary health and safety arrangements to deliver the works safely.\nEquivalent qualifications, certifications and standards will be accepted where they demonstrate an equivalent level of competence.",
+              "type": "technical"
             }
           ]
         },
-        "contractPeriod": {
-          "endDate": "2027-06-30T23:59:59+01:00",
-          "maxExtentDate": "2027-12-30T23:59:59Z",
-          "startDate": "2027-02-18T00:00:00Z"
-        },
-        "description": null,
-        "hasOptions": true,
-        "hasRenewal": true,
-        "id": "1",
-        "options": {
-          "description": "unseen items"
-        },
-        "renewal": {
-          "description": "Depending on time scales"
-        },
-        "status": "active",
+        "status": "planned",
         "suitability": {
-          "sme": true
+          "sme": true,
+          "vcse": true
         },
         "value": {
-          "amount": 102000,
-          "amountGross": 122400,
+          "amount": 50000000,
+          "amountGross": 60000000,
           "currency": "GBP"
         }
       }
     ],
-    "mainProcurementCategory": "goods",
+    "mainProcurementCategory": "works",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Open procedure",
-    "status": "active",
-    "submissionMethodDetails": "https://www.sleaford.gov.uk/\nenquiries@sleaford.gov.uk\nNOTE: The Council's Standing Orders require a hard copy of submissions but we would also welcome an accompanying electronic copy\nThe Town Clerk\nSleaford Town Council\nQuayside House\nNavigation House\nSleaford\nLincolnshire\nNG34 7TW",
+    "procurementMethodDetails": "Competitive flexible procedure",
+    "recurrence": {
+      "dates": [
+        {
+          "startDate": "2031-01-01T23:59:59Z"
+        }
+      ]
+    },
+    "status": "planned",
+    "submissionMethodDetails": "https://supplier.in-tend.co.uk/worcestershire/home",
     "submissionTerms": {
       "electronicSubmissionPolicy": "allowed",
       "languages": [
@@ -188,12 +173,12 @@
       ]
     },
     "tenderPeriod": {
-      "endDate": "2027-01-29T15:30:00Z"
+      "endDate": "2027-03-24T23:59:00Z"
     },
-    "title": "Supply, Delivery and Installation of Modular Café/Kiosk and Public Toilet Facilities at Boston Road Recreation Ground, Sleaford",
+    "title": "Installation of Public Rights of Way Bridge Kits Worcestershire 2027",
     "value": {
-      "amount": 102000,
-      "amountGross": 122400,
+      "amount": 50000000,
+      "amountGross": 60000000,
       "currency": "GBP"
     }
   }
