@@ -1,26 +1,31 @@
 {
   "buyer": {
-    "id": "GB-PPON-PRPQ-4584-WLPQ",
-    "name": "Worcestershire County Council"
+    "id": "GB-COH-12517649",
+    "name": "BlueLight Commercial Limited"
   },
-  "buyerID": [],
-  "date": "2026-12-23T12:18:00Z",
-  "id": "121900-2026",
+  "date": "2026-12-24T12:20:43Z",
+  "id": "122351-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07d9cb",
+  "ocid": "ocds-h6vhtk-07db04",
   "parties": [
     {
+      "additionalIdentifiers": [
+        {
+          "id": "PHNR-1637-NVGV",
+          "scheme": "GB-PPON"
+        }
+      ],
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Worcester",
-        "postalCode": "WR5 2NP",
-        "region": "UKG12",
-        "streetAddress": "County Hall, Spetchley Road"
+        "locality": "London",
+        "postalCode": "SW1P 3JS",
+        "region": "UKI32",
+        "streetAddress": "Lower Ground 5-8 The Sanctuary"
       },
       "contactPoint": {
-        "email": "procurement@worcestershire.gov.uk"
+        "email": "uniform@bluelight.police.uk"
       },
       "details": {
         "classifications": [
@@ -30,14 +35,14 @@
             "scheme": "UK_CA_TYPE"
           }
         ],
-        "url": "https://www.worcestershire.gov.uk/"
+        "url": "https://atamis-7459.my.site.com/s/Welcome"
       },
-      "id": "GB-PPON-PRPQ-4584-WLPQ",
+      "id": "GB-COH-12517649",
       "identifier": {
-        "id": "PRPQ-4584-WLPQ",
-        "scheme": "GB-PPON"
+        "id": "12517649",
+        "scheme": "GB-COH"
       },
-      "name": "Worcestershire County Council",
+      "name": "BlueLight Commercial Limited",
       "roles": [
         "buyer"
       ]
@@ -46,58 +51,46 @@
   "planning": {
     "documents": [
       {
-        "datePublished": "2026-12-23T12:18:00Z",
-        "description": "Planned procurement notice on Find a Tender",
-        "documentType": "plannedProcurementNotice",
+        "datePublished": "2026-12-24T12:20:43Z",
+        "description": "Preliminary market engagement notice on Find a Tender",
+        "documentType": "marketEngagementNotice",
         "format": "text/html",
-        "id": "121900-2026",
-        "noticeType": "UK3",
-        "url": "https://www.find-tender.service.gov.uk/Notice/121900-2026"
+        "id": "122351-2026",
+        "noticeType": "UK2",
+        "url": "https://www.find-tender.service.gov.uk/Notice/122351-2026"
+      }
+    ],
+    "milestones": [
+      {
+        "description": "Please view 'Market Engagement Event PSU' Document",
+        "dueDate": "2027-03-01T23:59:59Z",
+        "id": "engagement",
+        "status": "scheduled",
+        "type": "engagement"
       }
     ]
   },
   "tag": [
-    "planningUpdate"
+    "planning"
   ],
   "tender": {
     "aboveThreshold": true,
-    "amendments": [
-      {
-        "description": "Total lifetime contract value amended to £500,000.00 excl Vat",
-        "id": "121900-2026"
-      }
-    ],
-    "awardPeriod": {
-      "endDate": "2027-04-29T23:59:59+01:00"
-    },
     "communication": {
-      "futureNoticeDate": "2027-02-22T23:59:59Z"
+      "futureNoticeDate": "2027-05-01T23:59:59+01:00"
     },
-    "description": "Worcestershire County Council is seeking to appoint a suitably qualified and experienced contractor to undertake the installation and replacement of bridges on the Public Rights of Way network across Worcestershire.\nThe works will include the installation of footbridges and bridle bridges of varying sizes and specifications, together with associated site preparation, excavation, groundworks, construction of abutments, removal of existing structures where required, and reinstatement of affected areas.\nWorks will be undertaken at various locations across the county, including sites with restricted or challenging access. Contractors must have the necessary equipment, resources and expertise to undertake the works safely and effectively.\nThe contract will operate on an as-required basis, with individual works instructed by the Council throughout the contract period. The quantity, location and nature of works will depend on operational requirements, and no minimum volume of work is guaranteed.\nThe contractor will be required to carry out all works in accordance with the Council's specification, relevant health and safety requirements and agreed timescales.",
-    "documents": [
-      {
-        "description": "The tender documents, including the specification, pricing schedule and associated information, will be available free of charge via the Council's In-tend e-tendering portal. Suppliers may be required to register on the portal to access the documents and submit a tender. Registration is free and open to all interested suppliers.",
-        "documentType": "biddingDocuments",
-        "id": "L-1",
-        "url": "https://supplier.in-tend.co.uk/worcestershire/home"
-      }
-    ],
-    "enquiryPeriod": {
-      "endDate": "2027-03-12T23:59:00Z"
-    },
-    "hasRecurrence": true,
-    "id": "PL0424",
+    "description": "BLC is seeking market intelligence to inform the scope, specification, lotting and commercial structure of a potential replacement framework. Any future technical requirements, including applicable Home Office or BS standards, will be determined following stakeholder consultation and market engagement. \nAs part of the development of the replacement framework, BLC is seeking to engage with the supplier market to understand current market capabilities, emerging technologies, product developments and potential opportunities to enhance the scope and structure of the future commercial arrangement. \nThe final scope, lotting structure and procurement approach will be informed by market engagement and stakeholder requirements.",
+    "id": "C29897",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Agricultural, farming, fishing, forestry and related products",
-            "id": "03000000",
+            "description": "Police uniforms",
+            "id": "35811200",
             "scheme": "CPV"
           },
           {
-            "description": "Construction work for bridges",
-            "id": "45221100",
+            "description": "Public law and order services",
+            "id": "75242000",
             "scheme": "CPV"
           }
         ],
@@ -105,7 +98,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKG"
+            "region": "UK"
           }
         ],
         "id": "1",
@@ -120,65 +113,25 @@
     "lots": [
       {
         "contractPeriod": {
-          "endDate": "2030-05-31T23:59:59+01:00",
-          "maxExtentDate": "2032-05-31T23:59:59+01:00",
-          "startDate": "2027-06-01T00:00:00+01:00"
+          "endDate": "2031-12-19T23:59:59Z",
+          "startDate": "2027-12-20T00:00:00Z"
         },
-        "description": null,
-        "hasRenewal": true,
         "id": "1",
-        "renewal": {
-          "description": "The Council reserves the right to extend the contract for the period(s) specified, subject to satisfactory contractor performance, continued operational requirements and the availability of funding. Any extension will be at the Council's discretion and confirmed in writing prior to the expiry of the current contract period."
-        },
-        "selectionCriteria": {
-          "criteria": [
-            {
-              "description": "Tenderers must demonstrate that they have the necessary legal and financial capacity to undertake the contract. The Council reserves the right to undertake proportionate financial and legal checks prior to contract award.\nThe successful tenderer will be required to provide evidence of appropriate insurance cover before commencement of the contract.",
-              "type": "economic"
-            },
-            {
-              "description": "Tenderers must demonstrate that they have the necessary technical ability, experience, resources and competence to undertake the installation and replacement of Public Rights of Way bridges, including associated groundworks and construction activities.\nTenderers should have relevant experience of undertaking similar works, including projects involving restricted site access and challenging ground conditions.\nTenderers must demonstrate that they have access to appropriately trained and competent personnel, suitable equipment and the necessary health and safety arrangements to deliver the works safely.\nEquivalent qualifications, certifications and standards will be accepted where they demonstrate an equivalent level of competence.",
-              "type": "technical"
-            }
-          ]
-        },
-        "status": "planned",
+        "status": "planning",
         "suitability": {
-          "sme": true,
-          "vcse": true
-        },
-        "value": {
-          "amount": 50000000,
-          "amountGross": 60000000,
-          "currency": "GBP"
+          "sme": true
         }
       }
     ],
-    "mainProcurementCategory": "works",
-    "procurementMethod": "open",
-    "procurementMethodDetails": "Competitive flexible procedure",
-    "recurrence": {
-      "dates": [
-        {
-          "startDate": "2031-01-01T23:59:59Z"
-        }
-      ]
+    "mainProcurementCategory": "goods",
+    "status": "planning",
+    "techniques": {
+      "hasFrameworkAgreement": true
     },
-    "status": "planned",
-    "submissionMethodDetails": "https://supplier.in-tend.co.uk/worcestershire/home",
-    "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed",
-      "languages": [
-        "en"
-      ]
-    },
-    "tenderPeriod": {
-      "endDate": "2027-03-24T23:59:00Z"
-    },
-    "title": "Installation of Public Rights of Way Bridge Kits Worcestershire 2027",
+    "title": "BLCCPR00027 - General PSU Clothing and Equipment - PME",
     "value": {
-      "amount": 50000000,
-      "amountGross": 60000000,
+      "amount": 10000000.0,
+      "amountGross": 12000000.0,
       "currency": "GBP"
     }
   }
