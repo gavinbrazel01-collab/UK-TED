@@ -2,10 +2,10 @@
   "dropped_closed_or_cancelled": 2,
   "lookback_days": 5,
   "new_notices": [],
-  "releases_scanned": 401,
-  "run_date": "2026-12-25",
+  "releases_scanned": 356,
+  "run_date": "2026-12-26",
   "source": "UK Find a Tender Service",
-  "total_matches_this_run": 37,
-  "total_planning_matches_this_run": 40,
+  "total_matches_this_run": 35,
+  "total_planning_matches_this_run": 35,
   "upcoming_notices": []
 }
