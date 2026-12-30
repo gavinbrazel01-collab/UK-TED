@@ -1,27 +1,28 @@
 {
   "buyer": {
-    "id": "GB-PPON-PWYH-3898-LDQR",
-    "name": "Medway Council"
+    "id": "GB-PPON-PYWD-7577-BTGP",
+    "name": "Maldon Town Council"
   },
   "buyerID": [],
-  "date": "2026-12-29T13:01:07Z",
-  "id": "122509-2026",
+  "date": "2026-12-30T12:38:49Z",
+  "id": "122638-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07db6f",
+  "ocid": "ocds-h6vhtk-07d11f",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Chatham",
-        "postalCode": "ME4 4TR",
-        "region": "UKJ41",
-        "streetAddress": "Gun Wharf, Dock Road"
+        "locality": "Maldon",
+        "postalCode": "CM9 4RL",
+        "region": "UKH36",
+        "streetAddress": "Town Hall, Market Hill"
       },
       "contactPoint": {
-        "email": "Vincent.webb@medway.gov.uk",
-        "telephone": "01634306000"
+        "email": "environment@maldontowncouncil.gov.uk",
+        "name": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+        "telephone": "01621857373"
       },
       "details": {
         "classifications": [
@@ -30,56 +31,141 @@
             "id": "publicAuthoritySubCentralGovernment",
             "scheme": "UK_CA_TYPE"
           }
-        ]
+        ],
+        "url": "https://www.maldontowncouncil.gov.uk/"
       },
-      "id": "GB-PPON-PWYH-3898-LDQR",
+      "id": "GB-PPON-PYWD-7577-BTGP",
       "identifier": {
-        "id": "PWYH-3898-LDQR",
+        "id": "PYWD-7577-BTGP",
         "scheme": "GB-PPON"
       },
-      "name": "Medway Council",
+      "name": "Maldon Town Council",
       "roles": [
         "buyer"
       ]
     }
   ],
   "tag": [
-    "tender"
+    "tenderUpdate"
   ],
   "tender": {
-    "aboveThreshold": false,
-    "description": "The Contractor shall provide the operational delivery of the household clinical waste collection, transportation, treatment and disposal service throughout the Medway administrative area, including scheduling and completing collection instructions issued by the Council.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.kentbusinessportal.org.uk/tenders/UK-UK-Chatham:-Medical-waste-services./5EGW2B5536\nTo respond to this opportunity, please click here: \nhttps://www.kentbusinessportal.org.uk/respond/5EGW2B5536",
+    "aboveThreshold": true,
+    "amendments": [
+      {
+        "description": "The associated tender documents have been updated following further enquiries received from prospective tenderers.\nTender Clarifications Version 1.5 (30 December 2026) supersedes Version 1.4 and incorporates two additional clarifications concerning the existing contract value and scope (Clarification 032) and conditional tenders and subcontractor evidence requirements (Clarification 033).\nThe interim response to Clarification 025 concerning hanging baskets remains unchanged pending receipt of additional photographs and technical information. A supplementary response will be issued once this information is available.\nNo amendments have been made to the Pricing Schedules. Tenderers must continue to use Pricing Schedules Version 1.2 dated 24 December 2026.\nThe Contract and Specification, evaluation criteria, weightings, tender clarification deadline and tender submission deadline remain unchanged.",
+        "id": "122638-2026"
+      }
+    ],
+    "awardPeriod": {
+      "endDate": "2027-03-08T23:59:59Z"
+    },
+    "contractTerms": {
+      "financialTerms": "Payment terms are as set out in the Contract and Specification. Valid, undisputed invoices will be paid within 30 days."
+    },
+    "description": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging baskets, mangers, troughs, tubs and fixed planters.\n- Maintenance of 21 High Street perennial planters and the two-tiered Maldon Town Sign.\n- Protection of heritage assets, promotion of biodiversity and implementation of environmentally sustainable grounds maintenance practices.\nThe procurement comprises a single contract with two award scenarios:\n**Scenario A - Core Services Only**\nMaintenance of the sites and assets identified as Core Services within the tender documentation.\n**Scenario B - Core Services plus Optional Managed Areas**\nCore Services together with additional maintenance activities on the Poets Estate and Managed Grass Verges and Open Spaces currently maintained by the Town Council under existing arrangements.\nTenderers are required to submit prices for both scenarios, with separate pricing for the Core Services and Optional Managed Areas as specified in the Pricing Workbook.\nThe inclusion of the Optional Managed Areas in the final contract is subject to satisfactory written arrangements being secured for full funding of the associated maintenance costs. The Council reserves the right to award the contract under either scenario. The final scope will be determined prior to contract award, independently of the relative ranking of tenderers.\nTenders will be evaluated to identify the Most Advantageous Tender, based on 60% price and 40% quality, in accordance with the published evaluation methodology.\nFull details of the service requirements, locations, quantities, maintenance frequencies, contractual conditions and tender submission arrangements are provided in the accompanying tender documentation.\nThe estimated contract value is based on the provision of both Core Services and Optional Managed Areas over the maximum five-year contract period, including the optional two-year extension. It does not represent a commitment to expenditure.",
     "documents": [
       {
-        "datePublished": "2026-12-29T13:01:07Z",
+        "description": "Not published",
+        "documentType": "conflictOfInterest",
+        "id": "conflictOfInterest"
+      },
+      {
+        "description": "Instructions to tenderers and evaluation methodology",
+        "documentType": "biddingDocuments",
+        "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "id": "A-27476",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27476"
+      },
+      {
+        "description": "Contract conditions and specification of works",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-27477",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27477"
+      },
+      {
+        "description": "Core Services - location and extent of areas to be maintained.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-27480",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27480"
+      },
+      {
+        "description": "Optional Managed Areas - location and extent of areas subject to separate pricing.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-27481",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27481"
+      },
+      {
+        "description": "Floral Displays - locations of floral assets to be maintained.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-27482",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27482"
+      },
+      {
+        "description": "Tender Clarifications - Version 1.1 (15 December 2026) has been uploaded, replacing Version 1.0.\nThe document retains Clarifications 001-003 and includes additional Clarifications 004-014, covering subcontracting arrangements, technical ability and references, waste carrier registration, supporting documentation, existing budget information, site access, commercial introduction fees and pricing of the Optional Managed Areas.\nThe original tender documents, submission requirements and published deadlines remain unchanged.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-27650",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27650"
+      },
+      {
+        "description": "Tender Clarifications - Version 1.2 has been uploaded, replacing Version 1.1, in response to a further clarification enquiry received.\nThe document retains Clarifications 001-014 and includes additional Clarification 015 regarding the extent of subcontracting and whether there is a requirement for services to be undertaken directly by the main contractor's own employees.\nThe original tender documents, evaluation criteria, submission requirements and published deadlines remain unchanged.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-28018",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28018"
+      },
+      {
+        "description": "Tender Clarifications - Version 1.3 (22 December 2026), superseding Version 1.2. Incorporates Clarifications 016-024 covering estimated contract value, TUPE, corrections to the Pricing Schedules, floral assets, mounting arrangements, seasonal storage and initial handover arrangements. Tenderers must use the revised Pricing Schedules - Version 1.1. All tender deadlines remain unchanged.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-28242",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28242"
+      },
+      {
+        "description": "Tender Clarifications Version 1.4 - 24 December 2026.\nUpdated cumulative clarifications incorporating Questions 001-031, including an interim response to Clarification 025 and details of amendments to the Pricing Schedules.\nThis document supersedes Version 1.3 dated 22 December 2026 and should be read in conjunction with Pricing Schedules Version 1.2.\nThe existing tender clarification and submission deadlines remain unchanged.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-28310",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28310"
+      },
+      {
+        "description": "Pricing workbook to be completed by tenderers.\nRevised Pricing Schedules - Version 1.2 (24 December 2026), superseding all previous versions.\nFurther amendments to SM-4, WC-6, AS-14, AS-7, B-2 and B-3, as detailed in Tender Clarifications Version 1.4.\nTenderers must use this revised workbook when preparing and submitting their tender.",
+        "documentType": "biddingDocuments",
+        "format": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "id": "A-28311",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28311"
+      },
+      {
+        "description": "Tender Clarifications Version 1.5 - 30 December 2026.\nUpdated cumulative clarifications incorporating Questions 001-033, including further responses concerning the existing contract value and scope, conditional tenders and subcontractor evidence.\nThe interim response to Clarification 025 remains unchanged pending receipt of additional photographs and technical information.\nThis document supersedes Version 1.4 dated 24 December 2026 and should be read in conjunction with Pricing Schedules Version 1.2, which remains unchanged.\nThe existing tender clarification and submission deadlines remain unchanged.",
+        "documentType": "biddingDocuments",
+        "format": "application/pdf",
+        "id": "A-28329",
+        "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-28329"
+      },
+      {
+        "datePublished": "2026-12-30T12:38:49Z",
         "description": "Tender notice on Find a Tender",
         "documentType": "tenderNotice",
         "format": "text/html",
-        "id": "122509-2026",
+        "id": "122638-2026",
         "noticeType": "UK4",
-        "url": "https://www.find-tender.service.gov.uk/Notice/122509-2026"
+        "url": "https://www.find-tender.service.gov.uk/Notice/122638-2026"
       }
     ],
     "enquiryPeriod": {
-      "endDate": "2027-01-22T12:00:00+00:00"
+      "endDate": "2027-01-06T17:00:00Z"
     },
-    "id": "ocds-h6vhtk-07db6f",
+    "id": "MTC-GM-2027",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Medical waste services",
-            "id": "90524000",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Clinical-waste collection services",
-            "id": "90524100",
-            "scheme": "CPV"
-          },
-          {
-            "description": "Clinical-waste disposal services",
-            "id": "90524200",
+            "description": "Grounds maintenance services",
+            "id": "77314000",
             "scheme": "CPV"
           }
         ],
@@ -87,7 +173,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKJ41"
+            "region": "UKH"
           }
         ],
         "id": "1",
@@ -99,22 +185,27 @@
       "scheme": "UKPGA",
       "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
     },
+    "lotDetails": {
+      "noLotsDivisionRationale": "The Council has considered dividing the contract into lots but considers that a single contract offers greater operational efficiency and value for money. The services are interrelated, and delivery through a single contractor will ensure coordinated maintenance, efficient deployment of staff and equipment, consistent service standards and clear accountability, whilst reducing contract administration and management costs."
+    },
     "lots": [
       {
         "awardCriteria": {
           "criteria": [
             {
-              "name": "Techical questions",
+              "description": "Total three-year contract price, excluding VAT, evaluated separately under Scenarios A and B using lowest-price proportionality. Daywork and hourly rates will not form part of the weighted price score",
+              "name": "Price & Commercial Value",
               "numbers": [
                 {
-                  "number": 50,
+                  "number": 60,
                   "weight": "percentageExact"
                 }
               ],
-              "type": "quality"
+              "type": "price"
             },
             {
-              "name": "Social Value",
+              "description": "Suitability and adequacy of the proposed staffing structure, staff qualifications and experience, equipment and operational resources for delivery of the contract.",
+              "name": "Staffing, Qualifications & Equipment (2A)",
               "numbers": [
                 {
                   "number": 10,
@@ -124,54 +215,100 @@
               "type": "quality"
             },
             {
-              "name": "Price",
+              "description": "Site scheduling, protection of heritage assets, identification and reporting of invasive weeds, pests and diseases, and monthly performance reporting.",
+              "name": "Service Delivery, Scheduling & Heritage Protection (2B)",
               "numbers": [
                 {
-                  "number": 40,
+                  "number": 10,
                   "weight": "percentageExact"
                 }
               ],
-              "type": "price"
+              "type": "quality"
+            },
+            {
+              "description": "Delivery and maintenance of high-quality seasonal floral displays, effective watering regimes and a minimum of 70% perennial planting in permanent flower beds, working towards 100% over the contract period.",
+              "name": "Floral Displays, Watering & Perennial Planting (2C)",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Practical commitment to peat-free horticulture, biodegradable eco-liners, No-Dig bed management, low-emission equipment, non-chemical weed control and wildlife protection.",
+              "name": "Sustainability & Net Zero Alignment (3)",
+              "numbers": [
+                {
+                  "number": 10,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
             }
           ]
         },
         "contractPeriod": {
-          "endDate": "2030-03-29T23:59:59+00:00",
-          "maxExtentDate": "2032-03-29T23:59:59+01:00",
+          "endDate": "2030-03-31T23:59:59+01:00",
+          "maxExtentDate": "2032-03-31T23:59:59+01:00",
           "startDate": "2027-04-01T00:00:00+01:00"
         },
         "description": null,
+        "hasOptions": true,
         "hasRenewal": true,
         "id": "1",
+        "options": {
+          "description": "The contract includes the optional provision of maintenance services for the Poets Estate and Managed Grass Verges and Open Spaces, as identified in the tender documentation.\nTenderers are required to price these services separately from the Core Services.\nThe Council reserves the right to include or exclude the Optional Managed Areas from the final contract, subject to satisfactory written arrangements being secured for full funding of the associated maintenance costs.\nThe final contract scope will be determined prior to contract award, independently of the relative ranking of tenderers, in accordance with the published tender evaluation methodology."
+        },
         "renewal": {
-          "description": "2 x 12 months"
+          "description": "The initial three-year contract may be extended by a further 12 months or up to 24 months, subject to satisfactory contractor performance and mutual agreement. The maximum contract duration is five years, ending on 31 March 2032."
+        },
+        "selectionCriteria": {
+          "criteria": [
+            {
+              "description": "Tenderers must demonstrate their ability to meet the contractual insurance requirements of:\nPublic Liability Insurance - minimum £10 million.\nEmployers' Liability Insurance - minimum £5 million (or such higher statutory minimum as applies).\nTenderers are not required to hold these levels of insurance at the time of tender submission but must demonstrate their ability and commitment to obtain the required cover before contract commencement if successful.\nTenderers must comply with applicable statutory and regulatory requirements.",
+              "type": "economic"
+            },
+            {
+              "description": "Tenderers must demonstrate relevant technical ability and experience proportionate to the nature, scale and complexity of the services being procured.\nMandatory requirements include:\nTwo client references for comparable services delivered within the last three years, or equivalent evidence of relevant technical ability and experience.\nUpper Tier Waste Carrier registration.\nAppropriate health and safety documentation, including risk assessments, method statements and COSHH documentation.\nAppropriately qualified and experienced personnel, with equivalent qualifications and standards accepted.\nFull details of the requirements and assessment methodology are provided in the Invitation to Tender and Questionnaire.",
+              "type": "technical"
+            }
+          ]
         },
         "status": "active",
         "suitability": {
           "sme": true
         },
         "value": {
-          "amount": 72000.0,
-          "amountGross": 86400.0,
+          "amount": 315000,
+          "amountGross": 378000,
           "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Below threshold - open competition",
+    "procurementMethodDetails": "Open procedure",
+    "riskDetails": "Changes to third-party funding or maintenance arrangements may affect the inclusion or continued maintenance of Optional Managed Areas, subject to the terms of the Contract and applicable procurement legislation.",
+    "specialRegime": [
+      "defenceSecurity"
+    ],
     "status": "active",
-    "submissionMethodDetails": "https://www.kentbusinessportal.org.uk/respond/5EGW2B5536",
+    "submissionMethodDetails": "Tenders must be submitted electronically by email as a password-protected ZIP file to tenders@maldontowncouncil.gov.uk.\nTenderers must comply with the submission instructions set out in the Invitation to Tender (ITT).\nCouncil website: https://www.maldontowncouncil.gov.uk/",
     "submissionTerms": {
-      "electronicSubmissionPolicy": "allowed"
+      "electronicSubmissionPolicy": "allowed",
+      "languages": [
+        "en"
+      ]
     },
     "tenderPeriod": {
-      "endDate": "2027-01-29T12:00:00+00:00"
+      "endDate": "2027-01-15T12:00:00Z"
     },
-    "title": "Clinical Waste",
+    "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
     "value": {
-      "amount": 72000.0,
-      "amountGross": 86400.0,
+      "amount": 315000,
+      "amountGross": 378000,
       "currency": "GBP"
     }
   }
