@@ -1,11 +1,379 @@
 {
   "dropped_closed_or_cancelled": 0,
   "lookback_days": 5,
-  "new_notices": [],
-  "releases_scanned": 32,
-  "run_date": "2026-12-30",
+  "new_notices": [
+    {
+      "buyer": "Nest Corporation",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "79412000 Financial management consultancy services"
+      ],
+      "days_left": 45,
+      "deadline": "2027-02-15T12:00:00Z",
+      "deadline_type": "tender submission",
+      "description": "Operational Due Diligence (ODD) consultancy services to support Nest Invest's oversight of external investment managers and associated fund structures. The services include:\nbespoke ODD reviews of prospective managers\nperiodic and event-driven monitoring of existing managers\nprovision of existing ODD reports\ntargeted and thematic reviews\nattendance at governance meetings\nReviews cover priority risk areas: cyber security and technology, valuation, AI and automation, fraud and financial crime, regulatory compliance, and operational resilience. Reports must be evidence-based, give residual-risk ratings that map to Nest's internal ODD ratings, and set out recommendations and actions. The services do not include a review of Nest's own internal processes. Nest intends to appoint up to two suppliers per Lot to a framework agreement. The framework runs for 3 years with an option to extend by 12 months. Work is commissioned at Nest's sole discretion, with no guaranteed volume or value",
+      "enquiry_deadline": "2027-02-01T12:00:00Z",
+      "framework_or_dps": true,
+      "id": "122748-2026",
+      "lots": [
+        {
+          "contract_end": "2030-05-02T23:59:59+01:00",
+          "contract_start": "2027-05-03T00:00:00+01:00",
+          "deadline": null,
+          "description": "ODD services covering listed equities, fixed income and credit managers and their associated fund structures.",
+          "id": "1",
+          "title": "Public Markets",
+          "value": "GBP 250,000"
+        },
+        {
+          "contract_end": "2030-05-02T23:59:59+01:00",
+          "contract_start": "2027-05-03T00:00:00+01:00",
+          "deadline": null,
+          "description": "ODD services covering property and real estate, private equity, private credit and direct lending, infrastructure, timberland and natural capital, and other relevant strategies. This includes complex structures such as segregated mandates, co-investments and direct investments.",
+          "id": "2",
+          "title": "Private Markets",
+          "value": "GBP 250,000"
+        }
+      ],
+      "matched_cpvs": [],
+      "matched_keywords": [
+        "financial crime",
+        "fraud*"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07dbfe",
+      "procedure": "Competitive flexible procedure",
+      "publication_date": "2026-12-31T12:47:34Z",
+      "stage": "tender",
+      "status": "active",
+      "submission_details": "enders must be submitted via the Nest e tendering site https://nesttenders.bravosolution.co.uk. if you are not already registered on the site you will need to register first",
+      "title": "Operational Due Diligence Consultancy Services",
+      "url": "https://www.find-tender.service.gov.uk/Notice/122748-2026",
+      "value": "GBP 500,000"
+    },
+    {
+      "buyer": "Home Office",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "35125110 Biometric sensors",
+        "48517000 IT software package",
+        "72000000 IT services: consulting, software development, Internet and support",
+        "72212517 IT software development services",
+        "72222300 Information technology services",
+        "72261000 Software support services"
+      ],
+      "days_left": 26,
+      "deadline": "2027-01-26T17:00:00+00:00",
+      "deadline_type": "request to participate",
+      "description": "The Authority invites tenders for the provision of a secure, scalable, and resilient Generic Identity Verification Service. \nThe Authority encourages as many suppliers as possible to participate in this procurement. Participation and progression through the procurement are subject to the requirements and procedures set out in this Notice and the associated procurement documents.   \nThe service will provide remote identity capture and verification capabilities for users globally and at high volume, including (but not limited to): \nidentity document capture and verification \nbiometric matching and liveness detection \nfraud and presentation‑attack prevention \nintegration into end‑to‑end digital application journeys \noperational monitoring, reporting, and service management \nThe service is business‑critical, operates continuously, and must maintain high levels of performance, security, and integrity while supporting ongoing evolution in user journeys, policy, technology, and threat landscape. \nSuppliers will be expected to propose, integrate and maintain solutions that meet the Authority’s bespoke requirements over the full contract lifecycle.\nThe Authority intends to ensure continuity of service at commencement.\nTransition and mobilisation will depend on factors including:\ncooperation and information availability from the incumbent supplier\ntimely engagement from stakeholders\nassurance, testing, and security approvals\nFurther information will be set out in the procurement documents. Transition assumptions and plans will be requested from bidders after PSQ stage.",
+      "enquiry_deadline": null,
+      "framework_or_dps": false,
+      "id": "122702-2026",
+      "lots": [
+        {
+          "contract_end": "2033-01-02T23:59:59+00:00",
+          "contract_start": "2028-01-03T00:00:00+00:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": "GBP 175,000,000"
+        }
+      ],
+      "matched_cpvs": [
+        "48517000",
+        "72000000",
+        "72212517",
+        "72222300",
+        "72261000"
+      ],
+      "matched_keywords": [
+        "fraud*"
+      ],
+      "matched_via": [
+        "cpv",
+        "keyword"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-0543a1",
+      "procedure": "Competitive flexible procedure",
+      "publication_date": "2026-12-30T18:01:43Z",
+      "stage": "tender",
+      "status": "active",
+      "submission_details": "All expressions of interest, submissions and procurement communications must be made electronically through the Home Office eSourcing Portal (Jaggaer): https://homeoffice.app.jaggaer.com/\nSuppliers must register their interest and complete the Non-Disclosure Agreement (NDA) and Supplier Advantage and Conflict Assessment (SACA) process before progressing to Conditions of Participation and accessing",
+      "title": "Generic Identity Verification Service (GIDV)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/122702-2026",
+      "value": "GBP 175,000,000"
+    },
+    {
+      "buyer": "Orbit Group Limited",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "45262640 Environmental improvement works",
+        "66130000 Brokerage and related securities and commodities services",
+        "66150000 Financial markets administration services",
+        "66171000 Financial consultancy services",
+        "66180000 Foreign exchange services",
+        "66190000 Loan brokerage services",
+        "66520000 Pension services",
+        "66600000 Treasury services",
+        "70000000 Real estate services",
+        "71220000 Architectural design services",
+        "71240000 Architectural, engineering and planning services",
+        "71241000 Feasibility study, advisory service, analysis",
+        "71244000 Calculation of costs, monitoring of costs",
+        "71300000 Engineering services",
+        "71311000 Civil engineering consultancy services",
+        "71313000 Environmental engineering consultancy services",
+        "71314000 Energy and related services",
+        "71315210 Building services consultancy services",
+        "71315300 Building surveying services",
+        "71317100 Fire and explosion protection and control consultancy services",
+        "71320000 Engineering design services",
+        "71324000 Quantity surveying services",
+        "71334000 Mechanical and electrical engineering services",
+        "71351914 Archaeological services",
+        "71355000 Surveying services",
+        "71356000 Technical services",
+        "71420000 Landscape architectural services",
+        "71541000 Construction project management services",
+        "71800000 Consulting services for water-supply and waste consultancy",
+        "72224000 Project management consultancy services",
+        "73210000 Research consultancy services",
+        "75251110 Fire-prevention services",
+        "77000000 Agricultural, forestry, horticultural, aquacultural and apicultural services",
+        "79000000 Business services: law, marketing, consulting, recruitment, printing and security",
+        "79200000 Accounting, auditing and fiscal services",
+        "79400000 Business and management consultancy and related services",
+        "79710000 Security services",
+        "79900000 Miscellaneous business and business-related services",
+        "80540000 Environmental training services",
+        "90700000 Environmental services"
+      ],
+      "days_left": 32,
+      "deadline": "2027-02-02T10:00:00+00:00",
+      "deadline_type": "tender submission",
+      "description": "Orbit wish to procure a framework of suitable suppliers to provide Professional Services requirements across its group. This is a closed framework for a term of 4 years. \nOrbit intends to make the Framework Agreement accessible to other eligible public sector organisations to call off contracts from upon commencement of the Framework. \nThe Lots available under this framework are as follows:\nLot 1 - Financial, Audit & Specialist Advisory Services \nLot 2 - People Services \nLot 3 - Civil and Structural Engineering \nLot 4 - Building Services Engineering (M&E)\n           Sub-Lot 4a - Mechanical and Electrical Core Services \n           Sub-Lot 4b - Fire, Compliance and Security Services \n           Sub-Lot 4c - Public Health Engineering Services \n           Sub-Lot 4d - Lift Engineering Consultancy and Audit Services \n           Sub-Lot 4e - Funding and Bid Support Services \nLot 5 - Architectural Design & Planning Services\n           Sub-Lot 5a – Architectural Design Services \n           Sub-Lot 5b – Specialist Services \n           Sub-Lot 5c – Master Planning Services \n           Sub-Lot 5d – Town & Country Planning Services \nLot 6 - Project Management & Technical Assurance Services\n           Sub-Lot 6a – Project & Programme Leadership \n           Sub-Lot 6b – Technical Inspection, Assurance & Clerk of Works \n           Sub-Lot 6c – Design, Feasibility & Principal Designer Services \n           Sub-Lot 6d – Commercial & Cost Management \nLot 7 - Decarbonisation Retrofit for Dwellings - PAS 2035 (2023) Services\n           Sub-Lot 7a – Domestic Retrofit Consultancy Services \n           Sub-Lot 7b – EPC and Energy Assessment Services \nLot 8 - Landscape Architecture, Arboricultural and Ecology Design Services\nLot 9 - Sustainability & Environmental Consultancy\n           Sub-Lot 9a - Sustainability, Carbon & Building Performance \n           Sub-Lot 9b - Environmental Impact, Planning & Technical Assessments\n           Sub-Lot 9c - Ecology, Water & Geo-environmental Services \n           Sub-Lot 9d - Heritage & Archaeology \n           Sub-Lot 9e - Corporate Sustainability, Reporting, Training & Climate Risk \n           Sub-Lot 9f - Sustainability Assurance, Verification & Certification \nLot 10 - Fire Engineering Services including EWS1 & FRAEW Surveys \nLot 11 – Surveying Services\n\t      Sub-Lot 11a – Core Property and Building Surveys \n\t      Sub-Lot 11b – Land, Measured and Utility-related Surveys \n\t      Sub-Lot 11c – Property Lifecycle Surveys \nLot 12 – Valuation Services \nLot 13 – Customer Insight and Community Investment Services \nSuppliers are able to bid for more than one Lot.",
+      "enquiry_deadline": "2027-01-22T10:00:00+00:00",
+      "framework_or_dps": true,
+      "id": "122696-2026",
+      "lots": [
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This Lot covers the provision of specialist financial, audit, treasury, tax, pensions, fraud and risk advisory services to support Orbit in maintaining strong financial governance, regulatory compliance, and effective risk management. Suppliers will provide expert assurance, advisory, and analytical services across a range of financial disciplines, ensuring transparency, accountability, and robust decision making.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "1",
+          "title": "Financial, Audit & Specialist Advisory Services",
+          "value": "GBP 12,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This Lot provides Orbit with access to specialist people services that support the development, engagement, wellbeing and effectiveness of its colleagues and the delivery of its wider organisational objectives. Requirements may range from discrete assignments and independent reviews to multi-stage transformation programmes or temporary specialist capacity. Suppliers will be expected to provide practical, evidence-based and inclusive solutions, work collaboratively with Orbit and its stakeholders, transfer knowledge where appropriate, and demonstrate measurable improvements in colleague experience, organisational capability, compliance and service outcomes.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "2",
+          "title": "People Services",
+          "value": "GBP 10,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This Lot covers the provision of professional Civil and Structural Engineering consultancy services to support the planning, design, and delivery of new build housing developments, regeneration schemes, estate infrastructure and existing housing assets. Suppliers will provide expert technical input across all project stages, to help ensure that proposals are safe, compliant, buildable, maintainable and cost-effective, while supporting Orbit in meeting its statutory, regulatory, operational and strategic objectives. \nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "3",
+          "title": "Civil and Structural Engineering",
+          "value": "GBP 12,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 4a - Mechanical and Electrical Core Services, is a sub-lot under Lot 4 - Building Services Engineering (M&E)\nLot 4 covers the provision of professional building services engineering and related technical consultancy services to support planning, assessment, design, compliance, advice, technical review, audit, inspection and assurance activities across new-build, refurbishment, and existing residential properties. Suppliers will provide consultancy and advisory services in accordance with applicable legislation, standards, and good industry practice.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "4a",
+          "title": "Mechanical and Electrical Core Services",
+          "value": "GBP 1,600,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 4b - Fire, Compliance and Security Services, is a sub-lot under Lot 4 - Building Services Engineering (M&E)\nLot 4 covers the provision of professional building services engineering and related technical consultancy services to support planning, assessment, design, compliance, advice, technical review, audit, inspection and assurance activities across new-build, refurbishment, and existing residential properties. Suppliers will provide consultancy and advisory services in accordance with applicable legislation, standards, and good industry practice.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "4b",
+          "title": "Fire, Compliance and Security Services",
+          "value": "GBP 6,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 4c - Public Health Engineering, is a sub-lot under Lot 4 - Building Services Engineering (M&E)\nLot 4 covers the provision of professional building services engineering and related technical consultancy services to support planning, assessment, design, compliance, advice, technical review, audit, inspection and assurance activities across new-build, refurbishment, and existing residential properties. Suppliers will provide consultancy and advisory services in accordance with applicable legislation, standards, and good industry practice.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "4c",
+          "title": "Public Health Engineering",
+          "value": "GBP 2,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 4d - Lift Engineering Consultancy and Audit Services, is a sub-lot under Lot 4 - Building Services Engineering (M&E)\nLot 4 covers the provision of professional building services engineering and related technical consultancy services to support planning, assessment, design, compliance, advice, technical review, audit, inspection and assurance activities across new-build, refurbishment, and existing residential properties. Suppliers will provide consultancy and advisory services in accordance with applicable legislation, standards, and good industry practice.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "4d",
+          "title": " Lift Engineering Consultancy and Audit Services",
+          "value": "GBP 3,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 4e - Funding and Bid Support Services, is a sub-lot under Lot 4 - Building Services Engineering (M&E)\nLot 4 covers the provision of professional building services engineering and related technical consultancy services to support planning, assessment, design, compliance, advice, technical review, audit, inspection and assurance activities across new-build, refurbishment, and existing residential properties. Suppliers will provide consultancy and advisory services in accordance with applicable legislation, standards, and good industry practice.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "4e",
+          "title": "Funding and Bid Support Services",
+          "value": "GBP 1,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 5a - Architectural Design Services, is a sub-lot under Lot 5 - Architectural Design and Planning Services\nLot 5 covers the provision of architectural services to support the Contracting Authority in the planning, design, and delivery of new build, refurbishment, and regeneration projects. Suppliers will provide creative, technical, and regulatory expertise across all stages of the design process, ensuring that schemes are high-quality, buildable, compliant, and aligned with the Contracting Authority's strategic objectives.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "5a",
+          "title": "Architectural Design Services",
+          "value": "GBP 7,500,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 5b - Specialist / Technical Services, is a sub-lot under Lot 5 - Architectural Design and Planning Services\nLot 5 covers the provision of architectural services to support the Contracting Authority in the planning, design, and delivery of new build, refurbishment, and regeneration projects. Suppliers will provide creative, technical, and regulatory expertise across all stages of the design process, ensuring that schemes are high-quality, buildable, compliant, and aligned with the Contracting Authority's strategic objectives.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "5b",
+          "title": "Specialist / Technical Services",
+          "value": "GBP 3,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 5c - Master Planning Services, is a sub-lot under Lot 5 - Architectural Design and Planning Services\nLot 5 covers the provision of architectural services to support the Contracting Authority in the planning, design, and delivery of new build, refurbishment, and regeneration projects. Suppliers will provide creative, technical, and regulatory expertise across all stages of the design process, ensuring that schemes are high-quality, buildable, compliant, and aligned with the Contracting Authority's strategic objectives.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "5c",
+          "title": "Master Planning Services",
+          "value": "GBP 2,250,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 5d - Town and Country Planning Services, is a sub-lot under Lot 5 - Architectural Design and Planning Services\nLot 5 covers the provision of architectural services to support the Contracting Authority in the planning, design, and delivery of new build, refurbishment, and regeneration projects. Suppliers will provide creative, technical, and regulatory expertise across all stages of the design process, ensuring that schemes are high-quality, buildable, compliant, and aligned with the Contracting Authority's strategic objectives.\nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "5d",
+          "title": "Town and Country Planning Services",
+          "value": "GBP 2,250,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 6a - Project and Programme Leadership, is a sub-lot under Lot 6 - Project Management & Technical Assurance Services\nLot 6 covers the provision of Project Management and Technical Assurance Services, including Employer's Agent duties, project and programme management, preconstruction inspections, review of drawings and specifications, and ongoing inspection of materials and construction works to ensure compliance, quality, and value for money. \nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "6a",
+          "title": "Project and Programme Leadership",
+          "value": "GBP 7,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 6b - Technical Inspection, Assurance and Clerk of Works, is a sub-lot under Lot 6 - Project Management & Technical Assurance Services\nLot 6 covers the provision of Project Management and Technical Assurance Services, including Employer's Agent duties, project and programme management, preconstruction inspections, review of drawings and specifications, and ongoing inspection of materials and construction works to ensure compliance, quality, and value for money. \nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "6b",
+          "title": "Technical Inspection, Assurance and Clerk of Works",
+          "value": "GBP 6,000,000"
+        },
+        {
+          "contract_end": "2031-09-30T23:59:59+01:00",
+          "contract_start": "2027-10-01T00:00:00+01:00",
+          "deadline": null,
+          "description": "This 6c - Design, Feasibility and Principal Designer Services, is a sub-lot under Lot 6 - Project Management & Technical Assurance Services\nLot 6 covers the provision of Project Management and Technical Assurance Services, including Employer's Agent duties, project and programme management, preconstruction inspections, review of drawings and specifications, and ongoing inspection of materials and construction works to ensure compliance, quality, and value for money. \nFurther details can be found in the procurement Specification document on ProContract.",
+          "id": "6c",
+          "title": "Design, Feasibility and Principal Designer Services",
+          "value": "GBP 4,000,000"
+        }
+      ],
+      "matched_cpvs": [
+        "72224000"
+      ],
+      "matched_keywords": [
+        "fraud*"
+      ],
+      "matched_via": [
+        "cpv",
+        "keyword"
+      ],
+      "notice_type": "tender",
+      "ocid": "ocds-h6vhtk-07dbe3",
+      "procedure": "Competitive flexible procedure",
+      "publication_date": "2026-12-30T16:13:40Z",
+      "stage": "tender",
+      "status": "active",
+      "submission_details": "Tender responses must be submited via the Proactis e-procurement portal, 'ProContract' https://procontract.due-north.com/Login \nPlease note that this Notice is linked to the previous published notices\nUK2 -  Preliminary Market Engagement Notice - 2026/S 000-024192\nProcurement identifier OCID - ocds h6vhtk 0514b0\nUK3 - Planned Procurement Notice - 2026/S 000-023734\nProcurement identifier OCID - ocd",
+      "title": "Professional Services Framework",
+      "url": "https://www.find-tender.service.gov.uk/Notice/122696-2026",
+      "value": "GBP 169,000,000"
+    }
+  ],
+  "releases_scanned": 48,
+  "run_date": "2026-12-31",
   "source": "UK Find a Tender Service",
-  "total_matches_this_run": 3,
-  "total_planning_matches_this_run": 0,
-  "upcoming_notices": []
+  "total_matches_this_run": 6,
+  "total_planning_matches_this_run": 1,
+  "upcoming_notices": [
+    {
+      "buyer": "Ministry of Justice",
+      "category": "services",
+      "country": "United Kingdom",
+      "cpv": [
+        "71620000 Analysis services",
+        "71900000 Laboratory services"
+      ],
+      "days_left": 98,
+      "deadline": "2027-04-09T12:00:00+01:00",
+      "deadline_type": "tender submission",
+      "description": "This procurement relates to a service to provide forensic analysis of seized items from all prisons and approved premises across England and Wales.  The service will provide an independent and accredited means of identifying substances found within establishments, enabling HMPPS to build an accurate understanding of drug prevalence, patterns of use and methods of conveyance.  At the time of publishing this Notice, it is anticipated the service requirement would be for approximately 108 Public Prisons and 105 Approved Premises across England & Wales, with a estimation of approximately 6000 item submissions per annum.  This is a guide only and is subject to change - no volumes will be guaranteed under the Contract\nIt is anticipated that this contract will provide laboratory analysis of seized items (liquid or solid) to identify the presence of: \n(i)       Controlled drugs under the Misuse of Drugs Act 1971\n(ii)       Substances under the Psychoactive Substances Act 2016\n(iii)      Prescription and pharmacy medicines\n(iv)      Emerging drug threats\nThe provider will maintain a comprehensive drugs library, enabling confirmation of substances where the certified standards exist, and where possible, identification of other detected substances.  The identification of substances will assist in tackling the conveyance and abuse of drugs inside prisons and approved premises and provide an evidential basis for adjudication proceedings",
+      "engagement_deadline": null,
+      "enquiry_deadline": "2027-03-22T12:00:00+00:00",
+      "expected_tender_date": "2027-03-01T23:59:59+00:00",
+      "framework_or_dps": false,
+      "id": "122727-2026",
+      "lots": [
+        {
+          "contract_end": "2033-03-31T23:59:59+01:00",
+          "contract_start": "2028-04-01T00:00:00+01:00",
+          "deadline": null,
+          "description": null,
+          "id": "1",
+          "title": null,
+          "value": "GBP 10,000,000"
+        }
+      ],
+      "matched_cpvs": [],
+      "matched_keywords": [
+        "forensic*"
+      ],
+      "matched_via": [
+        "keyword"
+      ],
+      "notice_type": "planning",
+      "ocid": "ocds-h6vhtk-04fe70",
+      "planning_notice": "UK3 planned procurement",
+      "procedure": "Open procedure",
+      "publication_date": "2026-12-31T10:54:44Z",
+      "stage": "planning",
+      "status": "planned",
+      "submission_details": "https://ministryofjusticecommercial.bravosolution.co.uk/web/login.html",
+      "title": "Forensic analysis of seized items in HMPPS settings",
+      "url": "https://www.find-tender.service.gov.uk/Notice/122727-2026",
+      "value": "GBP 10,000,000"
+    }
+  ]
 }
