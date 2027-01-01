@@ -1,80 +1,90 @@
 {
   "buyer": {
-    "id": "GB-PPON-PLVH-3287-JWJV",
-    "name": "Bath & North East Somerset Council"
+    "id": "GB-PPON-PYDQ-9172-CNVV",
+    "name": "Thanet District Council"
   },
   "buyerID": [],
-  "date": "2026-12-31T13:06:40Z",
-  "id": "122754-2026",
+  "date": "2026-12-31T17:48:34Z",
+  "id": "122789-2026",
   "initiationType": "tender",
   "language": "en",
-  "ocid": "ocds-h6vhtk-07dc01",
+  "ocid": "ocds-h6vhtk-07ccbe",
   "parties": [
     {
       "address": {
         "country": "GB",
         "countryName": "United Kingdom",
-        "locality": "Bath",
-        "postalCode": "BA1 5AW",
-        "region": "UKK12",
-        "streetAddress": "The Guildhall"
+        "locality": "Margate",
+        "postalCode": "CT9 1XZ",
+        "region": "UKJ44",
+        "streetAddress": "Thanet District Council, PO BOX 9, Cecil Street"
       },
       "contactPoint": {
-        "email": "procurement@bathnes.gov.uk"
+        "email": "procurement@thanet.gov.uk",
+        "name": "Miss Gemma Paul"
       },
       "details": {
         "classifications": [
           {
-            "description": "Public authority - sub-central government",
-            "id": "publicAuthoritySubCentralGovernment",
+            "description": "Public undertaking",
+            "id": "publicUndertaking",
             "scheme": "UK_CA_TYPE"
           }
         ]
       },
-      "id": "GB-PPON-PLVH-3287-JWJV",
+      "id": "GB-PPON-PYDQ-9172-CNVV",
       "identifier": {
-        "id": "PLVH-3287-JWJV",
+        "id": "PYDQ-9172-CNVV",
         "scheme": "GB-PPON"
       },
-      "name": "Bath & North East Somerset Council",
+      "name": "Thanet District Council",
       "roles": [
         "buyer"
       ]
     }
   ],
-  "planning": {
-    "documents": [
-      {
-        "datePublished": "2026-12-31T13:06:40Z",
-        "description": "Planned procurement notice on Find a Tender",
-        "documentType": "plannedProcurementNotice",
-        "format": "text/html",
-        "id": "122754-2026",
-        "noticeType": "UK3",
-        "url": "https://www.find-tender.service.gov.uk/Notice/122754-2026"
-      }
-    ]
-  },
   "tag": [
-    "planning"
+    "tenderUpdate"
   ],
   "tender": {
-    "aboveThreshold": true,
-    "awardPeriod": {
-      "endDate": "2027-04-01T23:59:59+01:00"
+    "aboveThreshold": false,
+    "description": "Thanet District Council is seeking an experienced multidisciplinary Exhibition and Interpretation Design team to transform the Ramsgate Clock House into an engaging and inspiring exhibition space that brings its rich museum collection to life, telling its unique stories. As a Grade II* Listed landmark and a vital catalyst for local heritage-led regeneration, the Clock House has been through a refurbishment, including sensitive restoration. This next phase of robust community co-curation, and exceptional design standards across RIBA Stages 2 to 7 will reactivate this iconic harbourside building into a sustainable, accessible, and vibrant cultural hub for residents and visitors.\nThanet District Council is now seeking to appoint an Exhibition Design and Interpretation Consultant to develop designs for permanent and temporary gallery spaces, including spatial design, interpretative strategy, concepts for interactives (physical and digital), proposals for digital media and graphic development for all the museum gallery spaces. \nThe Contract is anticipated to commence upon 8 March 2027 and will continue for a period of two years and 11 months, unless terminated in accordance with the Conditions of the Contract. (12 Months for the Development Stage, with 1 year 11 months for the Delivery Phase, commencing in August 2028 and finishing in January 2030).  \nPlease note that part of this contract is subject to National Heritage Lottery Fund award and timescales, and a break clause has been included at the end of RIBA Stage 3. Progression from the Development Phase (RIBA Stages 2–3) to the Delivery Phase (RIBA Stages 4–7) is subject to the successful submission and approval of the Round Two application to the National Lottery Heritage Fund (NLHF) and receipt of formal permission to start. The council reserves the right to exercise a break clause between the end of February and August 2028, following the completion of RIBA Stage 3. This break clause allows the council to review project costs, confirm listed building consent requirements, and secure formal NLHF delivery stage confirmation. Subsequent RIBA Stages 4 to 7 are entirely dependent upon the Consultant's receipt of a written Notice to Proceed from the council. Should funding or formal project approval not be secured within this window, the contract relating to the Delivery Phase shall cease, and no further works or associated fees for Stages 4 to 7 shall be incurred.\nImportant Information: All procurement documents are attached to this notice and available for suppliers to download and complete according to instructions contained.\nThe procurement process will be undertaken on the basis of formal quotations. Evaluation will be on the basis of criteria and methodology as set out in the Invitation to Tender document. \nAny clarifications or questions must be submitted via the Message area of the Kent Business Portal by no later than 14.00hrs on 13 January 2027.\nCompleted tender documents must be submitted electronically via the Kent Business Portal by no later than 14.00hrs on 20 January 2027.",
+    "documents": [
+      {
+        "datePublished": "2026-12-31T17:48:34Z",
+        "description": "Tender notice on Find a Tender",
+        "documentType": "tenderNotice",
+        "format": "text/html",
+        "id": "122789-2026",
+        "noticeType": "UK4",
+        "url": "https://www.find-tender.service.gov.uk/Notice/122789-2026"
+      }
+    ],
+    "enquiryPeriod": {
+      "endDate": "2027-01-13T14:00:00+00:00"
     },
-    "communication": {
-      "futureNoticeDate": "2027-01-15T23:59:59Z"
-    },
-    "description": "Bath & North East Somerset Council is seeking to appoint a suitably qualified and experienced security contractor to provide comprehensive security services at the Roman Baths and Pump Room, internationally significant heritage attractions welcoming over one million visitors annually.\nThe contract will include the provision of appropriately trained and licensed security personnel to deliver:\n•\tStatic guarding and customer-facing security services.\n•\tVisitor entry security, including bag checks and access control.\n•\tCCTV monitoring, security patrols and alarm response.\n•\tIncident management, emergency response and support for evacuation procedures.\n•\tSecurity provision for events, functions and extended opening hours.\n•\tOut-of-hours security support and response.\nThe successful contractor will be expected to provide a professional, reliable and responsive service that protects visitors, staff, contractors, collections and historic assets whilst contributing positively to the visitor experience.\nParticular emphasis will be placed on customer service, equality and accessibility, staff training, operational resilience and preparedness for emerging security requirements, including the Terrorism (Protection of Premises) Act 2025 (Martyn's Law).\nThe contractor will work closely with the Council's operational management teams and contribute to maintaining the high standards expected of a nationally recognised visitor attraction.\nThe Council intends to award the contract following an open tender procurement process, assessing both service quality and value for money.",
-    "hasRecurrence": true,
-    "id": "ocds-h6vhtk-07dc01",
+    "id": "T691",
     "items": [
       {
         "additionalClassifications": [
           {
-            "description": "Security services",
-            "id": "79710000",
+            "description": "Signage",
+            "id": "34928470",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Design consultancy services",
+            "id": "79415200",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Fair and exhibition organisation services",
+            "id": "79956000",
+            "scheme": "CPV"
+          },
+          {
+            "description": "Museum-exhibition services",
+            "id": "92521100",
             "scheme": "CPV"
           }
         ],
@@ -82,7 +92,7 @@
           {
             "country": "GB",
             "countryName": "United Kingdom",
-            "region": "UKK1"
+            "region": "UKJ44"
           }
         ],
         "id": "1",
@@ -96,53 +106,65 @@
     },
     "lots": [
       {
-        "contractPeriod": {
-          "endDate": "2032-04-30T23:59:59+01:00",
-          "maxExtentDate": "2034-04-30T23:59:59+01:00",
-          "startDate": "2027-05-01T00:00:00+01:00"
-        },
-        "description": null,
-        "hasRenewal": true,
-        "id": "1",
-        "renewal": {
-          "description": "Option to extend for up to two additional years (24 months), subject to satisfactory contractor performance, continued service requirements and availability of budget."
-        },
-        "selectionCriteria": {
+        "awardCriteria": {
           "criteria": [
             {
-              "description": "The Council welcomes interest from SMEs with the necessary experience, professional accreditation, staffing capacity and operational resilience to deliver security services at a high-profile heritage attraction.\nTenderers will need to demonstrate their ability to provide suitably licensed personnel, effective supervision, appropriate contingency arrangements and consistent service delivery across the contract period.",
-              "type": "technical"
+              "description": "Quality",
+              "name": "Criterion 1",
+              "numbers": [
+                {
+                  "number": 60,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "quality"
+            },
+            {
+              "description": "Price",
+              "name": "Criterion 2",
+              "numbers": [
+                {
+                  "number": 40,
+                  "weight": "percentageExact"
+                }
+              ],
+              "type": "price"
             }
           ]
         },
-        "status": "planned",
+        "contractPeriod": {
+          "endDate": "2030-01-31T23:59:59+00:00",
+          "startDate": "2027-03-08T00:00:00+00:00"
+        },
+        "description": null,
+        "id": "1",
+        "status": "active",
         "suitability": {
           "sme": true
+        },
+        "value": {
+          "amount": 148949.0,
+          "amountGross": 178738.0,
+          "currency": "GBP"
         }
       }
     ],
     "mainProcurementCategory": "services",
     "procurementMethod": "open",
-    "procurementMethodDetails": "Open procedure",
-    "recurrence": {
-      "dates": [
-        {
-          "startDate": "2032-01-01T23:59:59Z"
-        }
-      ]
-    },
-    "specialRegime": [
-      "lightTouch"
-    ],
-    "status": "planned",
+    "procurementMethodDetails": "Below threshold - open competition",
+    "status": "active",
+    "submissionMethodDetails": "https://www.kentbusinessportal.org.uk/respond/HZUH3HR3S3",
     "submissionTerms": {
-      "languages": [
-        "en"
-      ]
+      "electronicSubmissionPolicy": "allowed"
     },
     "tenderPeriod": {
-      "endDate": "2027-02-12T12:00:00Z"
+      "endDate": "2027-01-20T14:00:00+00:00"
     },
-    "title": "Provision of Security Services for Heritage Services, Roman Baths and Pump Room, Bath."
+    "title": "Ramsgate Clock House Fit out Design and Interpretation Consultant",
+    "value": {
+      "amount": 148949.0,
+      "amountGross": 178738.0,
+      "currency": "GBP"
+    }
   }
 }
