@@ -1,103 +1,11 @@
 {
   "dropped_closed_or_cancelled": 0,
   "lookback_days": 5,
-  "new_notices": [
-    {
-      "buyer": "London Borough of Barking and Dagenham",
-      "category": "services",
-      "country": "United Kingdom",
-      "cpv": [
-        "90511000 Refuse collection services",
-        "90512000 Refuse transport services"
-      ],
-      "days_left": 23,
-      "deadline": "2027-01-25T12:00:00+00:00",
-      "deadline_type": "tender submission",
-      "description": "The Council intends to appoint a suitable specialist Contractor to provide waste and recycling collection services from Underground Refuse Storage (URS) systems on the Gascoigne Estate, Barking, and the Envac pneumatic waste collection system at Barking Riverside. The Contractor will provide all specialist vehicles, equipment, labour and management needed to deliver a safe, efficient and compliant service in line with relevant legislation and Council requirements. The contract will commence on 1 March 2027 for a period of one (1) year, and the service must be flexible enough to accommodate new sites, changes in waste volumes and additional collection frequencies.\nFurther information and tender documents are available on our e-tendering portal https://lbbd.bravosolution.co.uk/web/login.shtml and central digital platform Suppliers: How to register your organisation and first administrator on Find a Tender in three easy steps (HTML) - GOV.UK. Any questions regarding the tender should be addressed through the portal in the messaging section\nClosing date for this tender is no later than noon on 25th January 2027",
-      "enquiry_deadline": "2027-01-15T12:00:00+00:00",
-      "framework_or_dps": false,
-      "id": "122778-2026",
-      "lots": [
-        {
-          "contract_end": "2028-02-29T23:59:59+00:00",
-          "contract_start": "2027-03-01T00:00:00+00:00",
-          "deadline": null,
-          "description": null,
-          "id": "1",
-          "title": null,
-          "value": "GBP 280,000"
-        }
-      ],
-      "matched_cpvs": [],
-      "matched_keywords": [
-        "digital platform"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "tender",
-      "ocid": "ocds-h6vhtk-07dc12",
-      "procedure": "Open procedure",
-      "publication_date": "2026-12-31T15:58:22Z",
-      "stage": "tender",
-      "status": "active",
-      "submission_details": "Further information and tender documents are available on our e-tendering portal https://lbbd.bravosolution.co.uk/web/login.shtml and central digital platform Suppliers: How to register your organisation and first administrator on Find a Tender in three easy steps (HTML) - GOV.UK. Any questions regarding the tender should be addressed through the portal in the messaging section",
-      "title": "URS and Envac Waste & Recycling Collection Services",
-      "url": "https://www.find-tender.service.gov.uk/Notice/122778-2026",
-      "value": "GBP 280,000"
-    }
-  ],
+  "new_notices": [],
   "releases_scanned": 56,
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "source": "UK Find a Tender Service",
   "total_matches_this_run": 7,
   "total_planning_matches_this_run": 2,
-  "upcoming_notices": [
-    {
-      "buyer": "NHS Blood and Transplant",
-      "category": "goods",
-      "country": "United Kingdom",
-      "cpv": [
-        "33100000 Medical equipments"
-      ],
-      "days_left": null,
-      "deadline": null,
-      "deadline_type": null,
-      "description": "The Clinical Biotechnology Centre at NHS Blood and Transplant is an MHRA-licensed facility for the manufacture of investigational medicinal products, including advanced therapy medicinal products (ATMPs) and other biotechnology products such as plasmid DNA, viral vectors, and therapeutic proteins. The organisation intends to initiate a procurement process for the purchase and installation new GMP-benchtop Process Control System (PCS) for microbial fermentation in a cleanroom environment. CBC has been manufacturing GMP grade plasmid DNA products for over 20 years, and the new PCS will support with uninterrupted manufacturing of pDNA products and optimisation of the process.\nThe benchtop fermenter system must be compatible with third party single use fermenter (SUF) vessels that have been customised for CBC use and can accommodate flexibility if any changes were to be introduced. The system needs to have the ability to run 2x 30L SUFs simultaneously with working volume of > 15L. In addition to SUFs, the system needs to also be able to support autoclavable glass vessel fermentation of similar capacity. It is essential that third party probes (e.g. DO probes, pH probes, absorbance, temperature probes) can be integrated into the PCS system. The system must have servomotor with sufficient power to drive the rotors on the SUFs at the desired RPM suitable for microbial fermentation. It is imperative that the controller is capable of advanced feed regimes and can offer precise monitoring and control of pH, O2, temperature, etc. To support that, mass flow meter or mass flow control for gassing is a must.\nAs a system suitable for GMP use, the PCS needs to be provided with a 21 CFR compliant software with supporting relevant documents available. The fermenter system is intended for a cleanroom environment and therefore, the new system needs to be suitable for cleanroom use. Suppliers must be able to offer guidance around cleaning to prevent damage and corrosion to the system. It is vital that the supplier can provide Installation Qualification/ Operational Qualification (IQ/OQ) services for the PCS or equivalent (e.g. Installation Verification/ Operational Verification). The supplier must be able to provide technical as well as quality support throughout the implementation process of the new PCS. A key requirement is the availability of reliable and prompt technical support and servicing to ensure CBC can manufacture with no operational challenges. Opportunities for collaboration to improve processes would be desirable.",
-      "engagement_deadline": "2027-01-29T23:59:59Z",
-      "enquiry_deadline": null,
-      "expected_tender_date": "2027-04-01T23:59:59+01:00",
-      "framework_or_dps": false,
-      "id": "122766-2026",
-      "lots": [
-        {
-          "contract_end": "2028-09-01T23:59:59+01:00",
-          "contract_start": "2027-09-01T00:00:00+01:00",
-          "deadline": null,
-          "description": null,
-          "id": "1",
-          "title": null,
-          "value": null
-        }
-      ],
-      "matched_cpvs": [],
-      "matched_keywords": [
-        "investigat*"
-      ],
-      "matched_via": [
-        "keyword"
-      ],
-      "notice_type": "planning",
-      "ocid": "ocds-h6vhtk-07dc0a",
-      "planning_notice": "UK2 preliminary market engagement",
-      "procedure": null,
-      "publication_date": "2026-12-31T15:09:14Z",
-      "stage": "planning",
-      "status": "planning",
-      "submission_details": null,
-      "title": "Benchtop Fermenter System",
-      "url": "https://www.find-tender.service.gov.uk/Notice/122766-2026",
-      "value": "GBP 160,000"
-    }
-  ]
+  "upcoming_notices": []
 }
